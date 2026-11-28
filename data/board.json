@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 6,
- "generatedAt": "2026-11-28T14:29:38.900Z",
+ "generatedAt": "2026-11-28T22:45:21.256Z",
  "researchAsOf": "2026-10-18T14:48:04.940Z",
  "oddsFetchedAt": "2026-10-18T14:48:04.303Z",
  "oddsCredits": {
@@ -33,7 +33,7 @@
   "note": "Game lines come free from ESPN. Tuesday openers (about 16), Friday full bundle after designations (about 64), Sunday pre-kick ATD refresh (about 16): roughly 96 a week, 415 a month, leaving the rest for manual game-day pulls."
  },
  "linesSource": null,
- "injuriesFetchedAt": "2026-11-28T14:29:37.561Z",
+ "injuriesFetchedAt": "2026-11-28T22:45:15.167Z",
  "notes": "Researched one game at a time, then validated for de-vigged win probability, implied team points and board depth before assembly. Anytime-TD prices marked \"verify\" could not be confirmed at a live sportsbook and must be checked before they are played.",
  "completed": [
   {
@@ -110,18 +110,6 @@
       "best": -150,
       "bestBook": "draftkings",
       "consensus": -152
-     }
-    },
-    {
-     "name": "Davante Adams",
-     "team": "LAR",
-     "price": -135,
-     "implied": 0.574,
-     "status": null,
-     "live": {
-      "best": -135,
-      "bestBook": "draftkings",
-      "consensus": -135
      }
     },
     {
@@ -396,35 +384,6 @@
      "status": null
     },
     {
-     "name": "Davante Adams",
-     "team": "LAR",
-     "pos": "WR",
-     "price": -135,
-     "implied": 0.574,
-     "est": 0.4,
-     "why": "Four touchdowns on 45 targets, including two scores last week with Nacua on the field, and the team lead in red-zone targets through Week 4. Arizona gave up eight touchdowns to receivers in the first four games and has the league's worst opponent passer rating (117.3). The read is 40% (fair +150) against -135 at both books (57.4%), 17 points short. The touchdown role is near the goal line, which is why his yardage projection sits under the book.",
-     "live2": null,
-     "live": {
-      "best": -135,
-      "bestBook": "draftkings",
-      "consensus": -135,
-      "books": {
-       "draftkings": -135,
-       "fanduel": -135
-      },
-      "links": {
-       "draftkings": "https://sportsbook.draftkings.com/?outcomes=0QA378229561%232317816402_13L88808Q1-1719984573Q20",
-       "fanduel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.616225575&selectionId=8882932"
-      },
-      "implied": 0.5745,
-      "open": null,
-      "move": null,
-      "fetchedAt": "2026-10-18T14:48:04.303Z"
-     },
-     "edge": -0.174,
-     "status": null
-    },
-    {
      "name": "Puka Nacua",
      "team": "LAR",
      "pos": "WR",
@@ -617,9 +576,14 @@
    "live": null,
    "scratched": [
     {
+     "name": "Davante Adams",
+     "team": "LAR",
+     "status": "Injured Reserve"
+    },
+    {
      "name": "Davis Allen",
      "team": "LAR",
-     "status": "Doubtful"
+     "status": "Injured Reserve"
     }
    ],
    "liveBoard": [
@@ -1243,14 +1207,6 @@
     ],
     "home": [
      {
-      "name": "Bill Murray",
-      "pos": "G",
-      "status": "Out",
-      "type": "out",
-      "detail": "Murray suffered a torn Achilles in Wednesday's win over the Packers, Jeremy Fowler of ESPN.com reports.",
-      "date": "2026-11-28T02:35Z"
-     },
-     {
       "name": "Ty Simpson",
       "pos": "QB",
       "status": "Out",
@@ -1299,23 +1255,39 @@
       "date": "2026-11-26T00:01Z"
      },
      {
-      "name": "Davis Allen",
-      "pos": "TE",
-      "status": "Doubtful",
-      "type": "doubtful",
-      "detail": "Allen is dealing with a high-ankle sprain, according to sources, Ian Rapoport of NFL Network reports.",
-      "date": "2026-11-27T20:01Z"
-     },
-     {
       "name": "Tyler Higbee",
       "pos": "TE",
       "status": "Questionable",
       "type": "questionable",
-      "detail": "Higbee (chest) is considered week-to-week, though it's too early to tell if he may be available Thursday, Dec. 3, against the Chiefs, Adam Schefter of ESPN reports Friday.",
-      "date": "2026-11-27T19:53Z"
+      "detail": "Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't be known until Wednesday, Adam Grosbard of The Orange County Register reports.",
+      "date": "2026-11-28T16:48Z"
+     },
+     {
+      "name": "Davis Allen",
+      "pos": "TE",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "The Rams placed Allen (ankle) on injured reserve Saturday.",
+      "date": "2026-11-28T20:47Z"
+     },
+     {
+      "name": "Davante Adams",
+      "pos": "WR",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports.",
+      "date": "2026-11-28T16:40Z"
+     },
+     {
+      "name": "Bill Murray",
+      "pos": "G",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Murray suffered a torn Achilles in Wednesday's win over the Packers, Jeremy Fowler of ESPN.com reports.",
+      "date": "2026-11-28T02:35Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    },
    "fiveLeg": {
     "game": "ari-lar",
@@ -2541,17 +2513,9 @@
       "type": "questionable",
       "detail": "Boston (quadriceps) wasn't present for Friday's practice, Mary Kay Cabot of the Cleveland Plain Dealerreports.",
       "date": "2026-11-27T17:13Z"
-     },
-     {
-      "name": "Raheim Sanders",
-      "pos": "RB",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Sanders (hip) is questionable for Sunday's game against the Raiders, Mary Kay Cabot of the Cleveland Plain Dealer reports.",
-      "date": "2026-11-27T18:31Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    },
    "fiveLeg": {
     "game": "bal-cle",
@@ -3686,20 +3650,12 @@
     ],
     "home": [
      {
-      "name": "Tim Keenan III",
-      "pos": "DT",
+      "name": "Darrell Luter Jr.",
+      "pos": "CB",
       "status": "Out",
       "type": "out",
-      "detail": "Keenan (knee) has been ruled out for Sunday's game against the Browns, Scott Petrak of the Elyria Chronicle-Telegram reports.",
-      "date": "2026-11-28T02:31Z"
-     },
-     {
-      "name": "Jackson Powers-Johnson",
-      "pos": "G",
-      "status": "Out",
-      "type": "out",
-      "detail": "Powers-Johnson (Achiles) has been ruled out for Sunday's game against the Browns, Sam Warren of The Athletic reports.",
-      "date": "2026-11-28T02:28Z"
+      "detail": "out",
+      "date": "2026-11-28T21:38Z"
      },
      {
       "name": "Adam Butler",
@@ -3718,12 +3674,12 @@
       "date": "2026-11-28T01:03Z"
      },
      {
-      "name": "Darrell Luter Jr.",
-      "pos": "CB",
+      "name": "Patrick Johnson",
+      "pos": "DE",
       "status": "Questionable",
       "type": "questionable",
       "detail": "questionable",
-      "date": "2026-11-27T21:58Z"
+      "date": "2026-11-28T21:14Z"
      },
      {
       "name": "JJ Pegues",
@@ -3742,15 +3698,23 @@
       "date": "2026-11-27T20:47Z"
      },
      {
-      "name": "Patrick Johnson",
-      "pos": "DE",
+      "name": "Tim Keenan III",
+      "pos": "DT",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "The Raiders designated Johnson (neck) to return from injured reserve Wednesday.",
-      "date": "2026-11-26T03:07Z"
+      "detail": "Keenan (knee) has been ruled out for Sunday's game against the Browns, Scott Petrak of the Elyria Chronicle-Telegram reports.",
+      "date": "2026-11-28T02:31Z"
+     },
+     {
+      "name": "Jackson Powers-Johnson",
+      "pos": "G",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Powers-Johnson (Achiles) has been ruled out for Sunday's game against the Browns, Sam Warren of The Athletic reports.",
+      "date": "2026-11-28T02:28Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    },
    "fiveLeg": {
     "game": "buf-lv",
@@ -3906,7 +3870,7 @@
      "team": "CAR",
      "price": 200,
      "implied": 0.333,
-     "status": "Questionable",
+     "status": null,
      "live": {
       "best": 200,
       "bestBook": "draftkings",
@@ -3954,7 +3918,7 @@
      "team": "CAR",
      "price": 380,
      "implied": 0.208,
-     "status": "Questionable",
+     "status": null,
      "live": {
       "best": 380,
       "bestBook": "draftkings",
@@ -4026,7 +3990,7 @@
      "team": "CAR",
      "price": 800,
      "implied": 0.111,
-     "status": "Questionable",
+     "status": null,
      "live": {
       "best": 800,
       "bestBook": "draftkings",
@@ -4127,7 +4091,7 @@
       "fetchedAt": "2026-10-18T14:48:04.303Z"
      },
      "edge": -0.036,
-     "status": "Questionable"
+     "status": null
     },
     {
      "name": "Dameon Pierce",
@@ -4793,6 +4757,22 @@
    "injuryReport": {
     "away": [
      {
+      "name": "Patrick Jones II",
+      "pos": "LB",
+      "status": "Out",
+      "type": "out",
+      "detail": "out",
+      "date": "2026-11-28T17:37Z"
+     },
+     {
+      "name": "Bobby Okereke",
+      "pos": "LB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Okereke (foot) did not participate at practice Friday.",
+      "date": "2026-11-28T00:11Z"
+     },
+     {
       "name": "Feleipe Franks",
       "pos": "TE",
       "status": "Questionable",
@@ -4801,63 +4781,7 @@
       "date": "2026-11-28T00:14Z"
      },
      {
-      "name": "Bobby Okereke",
-      "pos": "LB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Okereke (foot) did not participate at practice Friday.",
-      "date": "2026-11-28T00:11Z"
-     },
-     {
-      "name": "Mitchell Evans",
-      "pos": "TE",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Evans (Achilles) was a limited participant at practice Friday.",
-      "date": "2026-11-27T20:57Z"
-     },
-     {
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Tremble (knee) remained a limited participant at practice Friday.",
-      "date": "2026-11-27T20:51Z"
-     },
-     {
-      "name": "Darren Waller",
-      "pos": "TE",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Waller (knee) practiced in a limited fashion Friday.",
-      "date": "2026-11-27T20:26Z"
-     },
-     {
-      "name": "Tetairoa McMillan",
-      "pos": "WR",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "McMillan (foot) was not in uniform for the team stretch portion of Friday's practice, but he did suit up afterward, Joe Person of The Athletic reports.",
-      "date": "2026-11-27T18:33Z"
-     },
-     {
-      "name": "Jaelan Phillips",
-      "pos": "LB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "questionable",
-      "date": "2026-11-26T21:36Z"
-     },
-     {
       "name": "Jackson Kuwatch",
-      "pos": "LB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "questionable",
-      "date": "2026-11-26T21:35Z"
-     },
-     {
-      "name": "Patrick Jones II",
       "pos": "LB",
       "status": "Questionable",
       "type": "questionable",
@@ -4869,8 +4793,8 @@
       "pos": "RB",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "Brooks (groin) practiced without limitations Friday.",
-      "date": "2026-11-27T20:49Z"
+      "detail": "Brooks (groin) is listed as questionable for Monday's game against the Buccaneers, Sheena Quick of Fox Sports Radio 1340 reports.",
+      "date": "2026-11-28T17:43Z"
      },
      {
       "name": "Thomas Incoom",
@@ -4887,6 +4811,14 @@
       "type": "Injured Reserve",
       "detail": "Christensen (hamstring) reverted to season-ending injured reserve after his 21-day practice window closed Tuesday, Mike Kaye of ESPN.com reports.",
       "date": "2026-11-25T02:01Z"
+     },
+     {
+      "name": "Jaycee Horn",
+      "pos": "CB",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Horn is progressing well in his recovery from a quadriceps injury, Joe Person of The Athletic reports.",
+      "date": "2026-11-23T21:53Z"
      }
     ],
     "home": [
@@ -4987,7 +4919,7 @@
       "date": "2026-11-26T22:08Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    },
    "fiveLeg": {
     "game": "car-phi",
@@ -6203,8 +6135,8 @@
       "pos": "TE",
       "status": "Doubtful",
       "type": "doubtful",
-      "detail": "Loveland (knee) is slated to get a second opinion on his knee injury and won't be placed on injured reserve for now, though he is considered week-to-week, Adam Schefter of ESPN reports.",
-      "date": "2026-11-27T18:04Z"
+      "detail": "Loveland (knee) is expected to avoid being placed on injured reserve and is considered week-to-week, Adam Schefter of ESPN reports.",
+      "date": "2026-11-28T18:18Z"
      },
      {
       "name": "Caleb Williams",
@@ -6257,7 +6189,7 @@
       "date": "2026-11-27T17:51Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    },
    "fiveLeg": {
     "game": "chi-atl",
@@ -7563,7 +7495,7 @@
       "date": "2026-11-26T03:09Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    },
    "fiveLeg": {
     "game": "dal-gb",
@@ -8881,7 +8813,7 @@
       "date": "2026-11-28T02:18Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    },
    "fiveLeg": {
     "game": "hou-jax",
@@ -10093,7 +10025,7 @@
       "date": "2026-11-24T21:28Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    }
   },
   {
@@ -11071,12 +11003,28 @@
     ],
     "home": [
      {
+      "name": "Elijah Campbell",
+      "pos": "S",
+      "status": "Out",
+      "type": "out",
+      "detail": "out",
+      "date": "2026-11-28T19:16Z"
+     },
+     {
       "name": "Shelby Harris",
       "pos": "DT",
       "status": "Out",
       "type": "out",
       "detail": "Harris (illness) has been ruled out for Sunday's game against the Colts.",
       "date": "2026-11-28T00:57Z"
+     },
+     {
+      "name": "Dru Phillips",
+      "pos": "CB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Phillips (illness) does not carry an injury designation into Sunday's game against the Colts.",
+      "date": "2026-11-28T00:55Z"
      },
      {
       "name": "Greg Newsome II",
@@ -11087,7 +11035,7 @@
       "date": "2026-11-25T00:42Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    }
   },
   {
@@ -11377,7 +11325,7 @@
     {
      "name": "A.J. Brown",
      "team": "NE",
-     "status": "Out"
+     "status": "Injured Reserve"
     },
     {
      "name": "Romeo Doubs",
@@ -12008,16 +11956,8 @@
       "pos": "DT",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "Onyemata (abdomen) is questionable for Sunday's game against the Dolphins.",
-      "date": "2026-11-28T02:11Z"
-     },
-     {
-      "name": "T'Vondre Sweat",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Sweat (knee) is questionable for Sunday's game against the Dolphins.",
-      "date": "2026-11-28T00:37Z"
+      "detail": "Onyemata (abdomen) is listed as questionable for Sunday's game against Miami, but the veteran defensive tackle told reporters Friday that he expects to be activated from injured reserve and be available for Week 12, Howie Kussoy of the New York Post reports.",
+      "date": "2026-11-28T15:13Z"
      }
     ],
     "home": [
@@ -12030,20 +11970,20 @@
       "date": "2026-11-27T23:29Z"
      },
      {
-      "name": "A.J. Brown",
-      "pos": "WR",
-      "status": "Out",
-      "type": "out",
-      "detail": "Brown (hamstring) has been ruled out for Sunday's game against the Chargers, Doug Kyed of the Boston Herald reports.",
-      "date": "2026-11-27T18:18Z"
-     },
-     {
       "name": "Drake Maye",
       "pos": "QB",
       "status": "Out",
       "type": "out",
       "detail": "For now, Maye -- who suffered a fractured right fibula during a Week 10 loss to the Lions -- remains on the Patriots' 53-man roster rather than injured reserve, with coach Mike Vrabel citing the \"balance\" the team is hoping to strike with regard to managing its remaining designated to return from IR slots, Mike Reiss of ESPN.com reports.",
       "date": "2026-11-23T20:26Z"
+     },
+     {
+      "name": "Alijah Vera-Tucker",
+      "pos": "G",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "questionable",
+      "date": "2026-11-28T21:08Z"
      },
      {
       "name": "Walter Rouse",
@@ -12070,23 +12010,23 @@
       "date": "2026-11-28T00:46Z"
      },
      {
+      "name": "A.J. Brown",
+      "pos": "WR",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports.",
+      "date": "2026-11-28T21:12Z"
+     },
+     {
       "name": "Romeo Doubs",
       "pos": "WR",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
       "detail": "Doubs (shoulder), who remains on injured reserve, has been ruled out for Sunday's game against the Chargers.",
       "date": "2026-11-27T19:43Z"
-     },
-     {
-      "name": "Alijah Vera-Tucker",
-      "pos": "G",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "The Patriots designated Vera-Tucker (hamstring) for return from injured reserve Monday.",
-      "date": "2026-11-24T01:00Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    }
   },
   {
@@ -13056,20 +12996,12 @@
     ],
     "home": [
      {
-      "name": "Benjamin Morrison",
-      "pos": "CB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Morrison (hamstring) did not practice Friday.",
-      "date": "2026-11-28T00:38Z"
-     },
-     {
       "name": "Antoine Winfield Jr.",
       "pos": "S",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Winfield (ankle) did not participate in Friday's practice.",
-      "date": "2026-11-28T00:34Z"
+      "status": "Out",
+      "type": "out",
+      "detail": "out",
+      "date": "2026-11-28T17:13Z"
      },
      {
       "name": "Tez Johnson",
@@ -13096,12 +13028,20 @@
       "date": "2026-11-24T00:56Z"
      },
      {
+      "name": "Benjamin Morrison",
+      "pos": "CB",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "ir",
+      "date": "2026-11-28T21:08Z"
+     },
+     {
       "name": "Jalen McMillan",
       "pos": "WR",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "McMillan (knee/calf) was limited at Friday's practice.",
-      "date": "2026-11-27T20:51Z"
+      "detail": "McMillan (knee) is listed as questionable for Monday's game against the Panthers, Scott Smith of the Buccaneers' official site reports.",
+      "date": "2026-11-28T18:09Z"
      },
      {
       "name": "Christian Rozeboom",
@@ -13112,7 +13052,7 @@
       "date": "2026-11-26T02:46Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    }
   },
   {
@@ -14092,20 +14032,20 @@
       "date": "2026-11-27T18:33Z"
      },
      {
+      "name": "Cam Taylor-Britt",
+      "pos": "CB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Taylor-Britt (groin) is questionable for Sunday's game against the Giants.",
+      "date": "2026-11-28T00:40Z"
+     },
+     {
       "name": "Drew Ogletree",
       "pos": "TE",
       "status": "Questionable",
       "type": "questionable",
       "detail": "Ogletree (knee) is officially listed as questionable for Sunday's game versus the Giants.",
       "date": "2026-11-28T00:35Z"
-     },
-     {
-      "name": "Cam Taylor-Britt",
-      "pos": "CB",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Taylor-Britt (groin) is questionable for Sunday's game against the Giants.",
-      "date": "2026-11-28T00:40Z"
      },
      {
       "name": "Caden Curry",
@@ -14124,7 +14064,7 @@
       "date": "2026-11-25T18:36Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    }
   },
   {
@@ -14994,14 +14934,6 @@
       "date": "2026-11-26T02:31Z"
      },
      {
-      "name": "Austen Pleasants",
-      "pos": "OT",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Pleasants (knee) is questionable for Sunday's game against Seattle.",
-      "date": "2026-11-28T02:34Z"
-     },
-     {
       "name": "Colton McKivitz",
       "pos": "OT",
       "status": "Injured Reserve",
@@ -15026,7 +14958,7 @@
       "date": "2026-11-25T20:43Z"
      }
     ],
-    "fetchedAt": "2026-11-28T14:29:37.561Z"
+    "fetchedAt": "2026-11-28T22:45:15.167Z"
    }
   }
  ],
@@ -15460,37 +15392,6 @@
    "kickoff": "2026-10-18T17:00Z"
   },
   {
-   "name": "Davante Adams",
-   "team": "LAR",
-   "pos": "WR",
-   "price": -135,
-   "implied": 0.574,
-   "est": 0.4,
-   "why": "Four touchdowns on 45 targets, including two scores last week with Nacua on the field, and the team lead in red-zone targets through Week 4. Arizona gave up eight touchdowns to receivers in the first four games and has the league's worst opponent passer rating (117.3). The read is 40% (fair +150) against -135 at both books (57.4%), 17 points short. The touchdown role is near the goal line, which is why his yardage projection sits under the book.",
-   "live2": null,
-   "live": {
-    "best": -135,
-    "bestBook": "draftkings",
-    "consensus": -135,
-    "books": {
-     "draftkings": -135,
-     "fanduel": -135
-    },
-    "links": {
-     "draftkings": "https://sportsbook.draftkings.com/?outcomes=0QA378229561%232317816402_13L88808Q1-1719984573Q20",
-     "fanduel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.616225575&selectionId=8882932"
-    },
-    "implied": 0.5745,
-    "open": null,
-    "move": null,
-    "fetchedAt": "2026-10-18T14:48:04.303Z"
-   },
-   "edge": -0.174,
-   "status": null,
-   "gameId": "ari-lar",
-   "kickoff": "2026-10-18T20:05:00Z"
-  },
-  {
    "name": "Brock Bowers",
    "team": "LV",
    "pos": "TE",
@@ -15697,6 +15598,37 @@
    "status": null,
    "gameId": "ari-lar",
    "kickoff": "2026-10-18T20:05:00Z"
+  },
+  {
+   "name": "Cam Skattebo",
+   "team": "NYG",
+   "pos": "RB",
+   "price": 125,
+   "implied": 0.444,
+   "est": 0.373,
+   "why": "Quick build: one of the three likeliest scorers by the posted price, 37% after the calibration haircut. Role not hand-checked; confirm at inactives.",
+   "live2": null,
+   "live": {
+    "best": 125,
+    "bestBook": "fanduel",
+    "consensus": 118,
+    "books": {
+     "draftkings": 110,
+     "fanduel": 125
+    },
+    "links": {
+     "draftkings": "https://sportsbook.draftkings.com/?outcomes=0QA378209599%232317730688_13L88808Q1-477446093Q20",
+     "fanduel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.616123024&selectionId=78488478"
+    },
+    "implied": 0.4587,
+    "open": null,
+    "move": null,
+    "fetchedAt": "2026-10-18T14:48:04.303Z"
+   },
+   "edge": -0.086,
+   "status": null,
+   "gameId": "no-nyg",
+   "kickoff": "2026-10-18T17:00Z"
   }
  ],
  "slateValue": [
@@ -16070,7 +16002,7 @@
     "fetchedAt": "2026-10-18T14:48:04.303Z"
    },
    "edge": -0.036,
-   "status": "Questionable",
+   "status": null,
    "gameId": "car-phi",
    "kickoff": "2026-10-18T17:00:00Z"
   }
@@ -16129,7 +16061,7 @@
   }
  ],
  "results": {
-  "gradedAt": "2026-11-28T14:29:38.820Z",
+  "gradedAt": "2026-11-28T22:45:21.158Z",
   "finals": 13,
   "games": 13,
   "summary": {
@@ -17663,7 +17595,7 @@
  },
  "record": {
   "season": 2026,
-  "updatedAt": "2026-11-28T14:29:38.822Z",
+  "updatedAt": "2026-11-28T22:45:21.161Z",
   "weeks": [
    {
     "week": 1,
@@ -18378,7 +18310,7 @@
   }
  },
  "parlays": {
-  "builtAt": "2026-11-28T14:29:38.901Z",
+  "builtAt": "2026-11-28T22:45:21.258Z",
   "books": [
    "FD",
    "DK",
@@ -18482,7 +18414,7 @@
   ]
  },
  "topTen": {
-  "builtAt": "2026-11-28T14:29:38.901Z",
+  "builtAt": "2026-11-28T22:45:21.258Z",
   "note": "Sides, totals and moneylines are priced from the projected score with the simulator’s spreads (13.4 margin, 10.6 total). Touchdown lists use the desk’s role-built estimates. Prop leans are not graded by a probability and are listed by kickoff.",
   "categories": [
    {
