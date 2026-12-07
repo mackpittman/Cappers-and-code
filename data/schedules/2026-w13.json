@@ -1,69 +1,48 @@
 {
- "fetchedAt": "2026-12-06T23:18:30.386Z",
+ "fetchedAt": "2026-12-07T17:31:12.776Z",
  "season": 2026,
  "week": 13,
  "games": [
   {
-   "espnId": "401873103",
-   "kickoff": "2026-12-06T21:05Z",
-   "name": "MIA @ DEN",
-   "status": "STATUS_IN_PROGRESS",
-   "statusDetail": "2:42 - 3rd",
+   "espnId": "401873108",
+   "kickoff": "2026-12-08T01:15Z",
+   "name": "DAL @ SEA",
+   "status": "STATUS_SCHEDULED",
+   "statusDetail": "12/7 - 8:15 PM EST",
    "home": {
-    "abbr": "DEN",
-    "score": 34
+    "abbr": "SEA",
+    "score": 0
    },
    "away": {
-    "abbr": "MIA",
-    "score": 3
+    "abbr": "DAL",
+    "score": 0
    },
-   "espnLine": null
+   "espnLine": {
+    "provider": "Draft Kings",
+    "details": "SEA -6",
+    "spreadHome": -6,
+    "total": 51.5,
+    "ml": {
+     "home": -274,
+     "away": 225,
+     "openHome": -225,
+     "openAway": 185
+    }
+   }
   },
   {
-   "espnId": "401873104",
-   "kickoff": "2026-12-06T21:05Z",
-   "name": "PHI @ ARI",
-   "status": "STATUS_IN_PROGRESS",
-   "statusDetail": "1:41 - 3rd",
+   "espnId": "401873096",
+   "kickoff": "2026-12-04T01:15Z",
+   "name": "KC @ LAR",
+   "status": "STATUS_FINAL",
+   "statusDetail": "Final",
    "home": {
-    "abbr": "ARI",
-    "score": 27
-   },
-   "away": {
-    "abbr": "PHI",
-    "score": 35
-   },
-   "espnLine": null
-  },
-  {
-   "espnId": "401873106",
-   "kickoff": "2026-12-06T21:25Z",
-   "name": "CAR @ MIN",
-   "status": "STATUS_IN_PROGRESS",
-   "statusDetail": "10:36 - 3rd",
-   "home": {
-    "abbr": "MIN",
-    "score": 20
-   },
-   "away": {
-    "abbr": "CAR",
-    "score": 3
-   },
-   "espnLine": null
-  },
-  {
-   "espnId": "401873105",
-   "kickoff": "2026-12-06T21:25Z",
-   "name": "BUF @ NE",
-   "status": "STATUS_IN_PROGRESS",
-   "statusDetail": "9:36 - 3rd",
-   "home": {
-    "abbr": "NE",
-    "score": 20
-   },
-   "away": {
-    "abbr": "BUF",
+    "abbr": "LAR",
     "score": 10
+   },
+   "away": {
+    "abbr": "KC",
+    "score": 17
    },
    "espnLine": null
   },
@@ -180,74 +159,84 @@
    "espnLine": null
   },
   {
-   "espnId": "401873107",
-   "kickoff": "2026-12-07T01:20Z",
-   "name": "HOU @ PIT",
-   "status": "STATUS_SCHEDULED",
-   "statusDetail": "12/6 - 8:20 PM EST",
-   "home": {
-    "abbr": "PIT",
-    "score": 0
-   },
-   "away": {
-    "abbr": "HOU",
-    "score": 0
-   },
-   "espnLine": {
-    "provider": "Draft Kings",
-    "details": "HOU -2.5",
-    "spreadHome": 2.5,
-    "total": 36.5,
-    "ml": {
-     "home": 111,
-     "away": -131,
-     "openHome": -102,
-     "openAway": -118
-    }
-   }
-  },
-  {
-   "espnId": "401873096",
-   "kickoff": "2026-12-04T01:15Z",
-   "name": "KC @ LAR",
+   "espnId": "401873103",
+   "kickoff": "2026-12-06T21:05Z",
+   "name": "MIA @ DEN",
    "status": "STATUS_FINAL",
    "statusDetail": "Final",
    "home": {
-    "abbr": "LAR",
-    "score": 10
+    "abbr": "DEN",
+    "score": 41
    },
    "away": {
-    "abbr": "KC",
+    "abbr": "MIA",
+    "score": 10
+   },
+   "espnLine": null
+  },
+  {
+   "espnId": "401873104",
+   "kickoff": "2026-12-06T21:05Z",
+   "name": "PHI @ ARI",
+   "status": "STATUS_FINAL",
+   "statusDetail": "Final",
+   "home": {
+    "abbr": "ARI",
+    "score": 39
+   },
+   "away": {
+    "abbr": "PHI",
+    "score": 38
+   },
+   "espnLine": null
+  },
+  {
+   "espnId": "401873106",
+   "kickoff": "2026-12-06T21:25Z",
+   "name": "CAR @ MIN",
+   "status": "STATUS_FINAL",
+   "statusDetail": "Final",
+   "home": {
+    "abbr": "MIN",
+    "score": 30
+   },
+   "away": {
+    "abbr": "CAR",
     "score": 17
    },
    "espnLine": null
   },
   {
-   "espnId": "401873108",
-   "kickoff": "2026-12-08T01:15Z",
-   "name": "DAL @ SEA",
-   "status": "STATUS_SCHEDULED",
-   "statusDetail": "12/7 - 8:15 PM EST",
+   "espnId": "401873105",
+   "kickoff": "2026-12-06T21:25Z",
+   "name": "BUF @ NE",
+   "status": "STATUS_FINAL",
+   "statusDetail": "Final",
    "home": {
-    "abbr": "SEA",
-    "score": 0
+    "abbr": "NE",
+    "score": 26
    },
    "away": {
-    "abbr": "DAL",
-    "score": 0
+    "abbr": "BUF",
+    "score": 24
    },
-   "espnLine": {
-    "provider": null,
-    "details": "SEA -7",
-    "spreadHome": -7,
-    "total": 51.5,
-    "ml": {
-     "home": -329,
-     "away": 265,
-     "openHome": -225,
-     "openAway": 185
-    }
-   }
+   "espnLine": null
+  },
+  {
+   "espnId": "401873107",
+   "kickoff": "2026-12-07T01:20Z",
+   "name": "HOU @ PIT",
+   "status": "STATUS_FINAL",
+   "statusDetail": "Final",
+   "home": {
+    "abbr": "PIT",
+    "score": 13
+   },
+   "away": {
+    "abbr": "HOU",
+    "score": 10
+   },
+   "espnLine": null
   }
  ]
 }
