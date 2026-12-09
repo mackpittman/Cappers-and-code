@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 6,
- "generatedAt": "2026-12-08T17:09:25.577Z",
+ "generatedAt": "2026-12-09T02:32:47.495Z",
  "researchAsOf": "2026-10-18T14:48:04.940Z",
  "oddsFetchedAt": "2026-10-18T14:48:04.303Z",
  "oddsCredits": {
@@ -33,7 +33,7 @@
   "note": "Game lines come free from ESPN. Tuesday openers (about 16), Friday full bundle after designations (about 64), Sunday pre-kick ATD refresh (about 16): roughly 96 a week, 415 a month, leaving the rest for manual game-day pulls."
  },
  "linesSource": null,
- "injuriesFetchedAt": "2026-12-08T17:09:23.898Z",
+ "injuriesFetchedAt": "2026-12-09T02:32:46.223Z",
  "notes": "Researched one game at a time, then validated for de-vigged win probability, implied team points and board depth before assembly. Anytime-TD prices marked \"verify\" could not be confirmed at a live sportsbook and must be checked before they are played.",
  "completed": [
   {
@@ -1215,19 +1215,11 @@
     ],
     "home": [
      {
-      "name": "Ethan Evans",
-      "pos": "P",
-      "status": "Out",
-      "type": "out",
-      "detail": "Rams head coach Sean McVay said Monday that Evans sustained a subluxed patella in Thursday's 17-10 loss to the Rams and will be placed on injured reserve, Adam Grosbard of The Orange County Register reports.",
-      "date": "2026-12-08T00:45Z"
-     },
-     {
       "name": "Omar Speights",
       "pos": "LB",
       "status": "Doubtful",
       "type": "doubtful",
-      "detail": "Speights (knee) will probably not practice during Week 14 prep, Adam Grosbard of The Orange County Register reported Monday.",
+      "detail": "Speights (knee) isn't expected to practice during Week 14 prep, Adam Grosbard of The Orange County Register reported Monday.",
       "date": "2026-12-08T01:00Z"
      },
      {
@@ -1263,6 +1255,14 @@
       "date": "2026-12-04T21:45Z"
      },
      {
+      "name": "Ethan Evans",
+      "pos": "P",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "The Rams placed Evans (kneecap) on injured reserve Tuesday.",
+      "date": "2026-12-08T19:40Z"
+     },
+     {
       "name": "Davante Adams",
       "pos": "WR",
       "status": "Injured Reserve",
@@ -1271,7 +1271,7 @@
       "date": "2026-12-07T17:30Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    },
    "fiveLeg": {
     "game": "ari-lar",
@@ -2485,14 +2485,6 @@
     ],
     "home": [
      {
-      "name": "Carson Schwesinger",
-      "pos": "LB",
-      "status": "Out",
-      "type": "out",
-      "detail": "Head coach Todd Monken announced after the Browns' 27-10 win over the Bengals that Schwesinger will undergo season-ending surgery later Sunday to repair a fractured right fibula and tibia.",
-      "date": "2026-12-06T23:36Z"
-     },
-     {
       "name": "Malachi Corley",
       "pos": "WR",
       "status": "Questionable",
@@ -2517,6 +2509,14 @@
       "date": "2026-12-06T21:03Z"
      },
      {
+      "name": "Carson Schwesinger",
+      "pos": "LB",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "The Browns placed Schwesinger (fibula/tibia) on injured reserve Tuesday.",
+      "date": "2026-12-08T19:54Z"
+     },
+     {
       "name": "Deshaun Watson",
       "pos": "QB",
       "status": "Injured Reserve",
@@ -2525,7 +2525,7 @@
       "date": "2026-12-06T15:21Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    },
    "fiveLeg": {
     "game": "bal-cle",
@@ -3716,7 +3716,7 @@
       "date": "2026-11-29T01:46Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    },
    "fiveLeg": {
     "game": "buf-lv",
@@ -4825,7 +4825,7 @@
       "date": "2026-12-05T21:16Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    },
    "fiveLeg": {
     "game": "car-phi",
@@ -6130,7 +6130,7 @@
       "date": "2026-12-06T01:15Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    },
    "fiveLeg": {
     "game": "chi-atl",
@@ -6262,7 +6262,7 @@
      "team": "DAL",
      "price": -200,
      "implied": 0.667,
-     "status": null,
+     "status": "Questionable",
      "live": {
       "best": -185,
       "bestBook": "betmgm",
@@ -6298,7 +6298,7 @@
      "team": "DAL",
      "price": 120,
      "implied": 0.455,
-     "status": null,
+     "status": "Questionable",
      "live": {
       "best": 120,
       "bestBook": "draftkings",
@@ -6405,7 +6405,7 @@
       "fetchedAt": "2026-10-18T14:48:04.303Z"
      },
      "edge": -0.107,
-     "status": null
+     "status": "Questionable"
     },
     {
      "name": "MarShawn Lloyd",
@@ -6527,7 +6527,7 @@
       "fetchedAt": "2026-10-18T14:48:04.303Z"
      },
      "edge": -0.083,
-     "status": null
+     "status": "Questionable"
     },
     {
      "name": "George Pickens",
@@ -7322,6 +7322,22 @@
       "date": "2026-12-08T12:16Z"
      },
      {
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Williams emerged from Monday's loss to the Seahawks with an ankle injury but is expected to suit up for the Cowboys' game against the Rams on Dec. 20, Todd Archer of ESPN.com reports.",
+      "date": "2026-12-09T00:52Z"
+     },
+     {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, Todd Archer of ESPN.com reports.",
+      "date": "2026-12-09T00:43Z"
+     },
+     {
       "name": "Otito Ogbonnia",
       "pos": "DT",
       "status": "Questionable",
@@ -7342,7 +7358,7 @@
       "pos": "DT",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "The Cowboys (shoulder) placed Overton on injured reserve Monday.",
+      "detail": "The Cowboys placed Overton (shoulder) on injured reserve Monday.",
       "date": "2026-12-08T01:06Z"
      },
      {
@@ -7380,7 +7396,7 @@
       "date": "2026-12-06T02:29Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    },
    "fiveLeg": {
     "game": "dal-gb",
@@ -8666,6 +8682,14 @@
    "injuryReport": {
     "away": [
      {
+      "name": "Aireontae Ersery",
+      "pos": "OT",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Ersery suffered a Grade 2 groin strain Sunday against the Steelers, Jeremy Fowler of ESPN.com reports Tuesday.",
+      "date": "2026-12-08T19:54Z"
+     },
+     {
       "name": "Nikko Remigio",
       "pos": "WR",
       "status": "Questionable",
@@ -8696,14 +8720,6 @@
       "type": "questionable",
       "detail": "questionable",
       "date": "2026-12-08T12:17Z"
-     },
-     {
-      "name": "Aireontae Ersery",
-      "pos": "OT",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Ersery (groin) has been ruled out for the remainder of Sunday night's contest against the Steelers, Aaron Wilson of KPRC 2 Houston reports.",
-      "date": "2026-12-07T03:55Z"
      },
      {
       "name": "Jake Hummel",
@@ -8786,17 +8802,9 @@
       "type": "Injured Reserve",
       "detail": "The Jaguars placed Dickerson (undisclosed) on injured reserve Monday, Ryan O'Halloran of The Florida Times-Union reports.",
       "date": "2026-12-08T01:17Z"
-     },
-     {
-      "name": "Walker Little",
-      "pos": "OT",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "The Jaguars placed Little (knee) on injured reserve Friday.",
-      "date": "2026-12-05T02:42Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    },
    "fiveLeg": {
     "game": "hou-jax",
@@ -9958,6 +9966,14 @@
       "date": "2026-12-04T03:04Z"
      },
      {
+      "name": "L'Jarius Sneed",
+      "pos": "CB",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "The Chiefs designated Sneed (knee) for return from injured reserve Tuesday, Mike Garafolo of NFL Network reports.",
+      "date": "2026-12-09T00:22Z"
+     },
+     {
       "name": "Tyquan Thornton",
       "pos": "WR",
       "status": "Injured Reserve",
@@ -9974,7 +9990,7 @@
       "date": "2026-12-03T01:23Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    }
   },
   {
@@ -11024,7 +11040,7 @@
       "date": "2026-12-05T00:19Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    }
   },
   {
@@ -11932,20 +11948,20 @@
    "injuryReport": {
     "away": [
      {
-      "name": "Omar Cooper Jr.",
-      "pos": "WR",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "questionable",
-      "date": "2026-12-08T12:17Z"
-     },
-     {
       "name": "David Bailey",
       "pos": "LB",
       "status": "Questionable",
       "type": "questionable",
-      "detail": "Bailey's MRI on his injured knee came back clean Monday, and he's not expected to miss any time, Adam Schefter of ESPN reports.",
-      "date": "2026-12-01T00:14Z"
+      "detail": "Jets head coach Aaron Glenn said that Bailey (knee) participated in practice Tuesday, Zack Rosenblatt of The Athletic reports.",
+      "date": "2026-12-08T19:12Z"
+     },
+     {
+      "name": "Omar Cooper Jr.",
+      "pos": "WR",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Jets head coach Aaron Glenn said that Cooper (ankle/groin) will practice Tuesday, Zack Rosenblatt of The Athletic reports.",
+      "date": "2026-12-08T17:32Z"
      },
      {
       "name": "Anez Cooper",
@@ -11954,14 +11970,6 @@
       "type": "Injured Reserve",
       "detail": "The Jets opened Cooper's (shoulder) 21-day practice window Monday, Amanda Vogt of the Jets' official site reports.",
       "date": "2026-12-08T01:24Z"
-     },
-     {
-      "name": "David Onyemata",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Onyemata (abdomen, IR) has been downgraded to out for for Sunday's Week 12 battle against the Broncos.",
-      "date": "2026-11-29T00:43Z"
      }
     ],
     "home": [
@@ -11972,6 +11980,14 @@
       "type": "out",
       "detail": "out",
       "date": "2026-12-07T16:40Z"
+     },
+     {
+      "name": "DeMario Douglas",
+      "pos": "WR",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Douglas (ankle) was a limited participant in practice Tuesday.",
+      "date": "2026-12-09T00:23Z"
      },
      {
       "name": "Carlton Davis III",
@@ -11990,28 +12006,12 @@
       "date": "2026-12-08T12:17Z"
      },
      {
-      "name": "Marcus Jones",
-      "pos": "CB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Jones (ankle) was a limited participant in Monday's walkthrough practice.",
-      "date": "2026-12-08T02:06Z"
-     },
-     {
       "name": "Christian Elliss",
       "pos": "LB",
       "status": "Questionable",
       "type": "questionable",
       "detail": "Elliss (foot) was a limited participant in Monday's walkthrough practice.",
       "date": "2026-12-08T02:00Z"
-     },
-     {
-      "name": "DeMario Douglas",
-      "pos": "WR",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Douglas (ankle) was listed as limited in Monday's walkthrough, Chad Graff of The Athletic reports.",
-      "date": "2026-12-07T23:54Z"
      },
      {
       "name": "Charles Woods",
@@ -12046,7 +12046,7 @@
       "date": "2026-12-03T15:32Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    }
   },
   {
@@ -12982,9 +12982,17 @@
       "type": "Injured Reserve",
       "detail": "Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",
       "date": "2026-12-02T21:06Z"
+     },
+     {
+      "name": "Benjamin Morrison",
+      "pos": "CB",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.",
+      "date": "2026-11-29T00:07Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    }
   },
   {
@@ -14036,7 +14044,7 @@
       "date": "2026-11-26T02:48Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    }
   },
   {
@@ -14896,14 +14904,6 @@
       "date": "2026-12-08T01:22Z"
      },
      {
-      "name": "Malik Mustapha",
-      "pos": "S",
-      "status": "Out",
-      "type": "out",
-      "detail": "Head coach Kyle Shanahan stated Mustapha is expected to be sidelined for 4-6 weeks, David Lombardi of SFStandard.com reports.",
-      "date": "2026-12-08T00:12Z"
-     },
-     {
       "name": "Dominick Puni",
       "pos": "G",
       "status": "Questionable",
@@ -14920,15 +14920,15 @@
       "date": "2026-12-07T23:13Z"
      },
      {
-      "name": "De'Zhaun Stribling",
-      "pos": "WR",
+      "name": "Malik Mustapha",
+      "pos": "S",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports.",
-      "date": "2026-12-02T19:36Z"
+      "detail": "Mustapha (forearm) was placed on injured reserve Tuesday.",
+      "date": "2026-12-08T23:22Z"
      }
     ],
-    "fetchedAt": "2026-12-08T17:09:23.898Z"
+    "fetchedAt": "2026-12-09T02:32:46.223Z"
    }
   }
  ],
@@ -15065,7 +15065,7 @@
     "fetchedAt": "2026-10-18T14:48:04.303Z"
    },
    "edge": -0.107,
-   "status": null,
+   "status": "Questionable",
    "gameId": "dal-gb",
    "kickoff": "2026-10-19T00:20Z"
   },
@@ -15565,7 +15565,7 @@
     "fetchedAt": "2026-10-18T14:48:04.303Z"
    },
    "edge": -0.083,
-   "status": null,
+   "status": "Questionable",
    "gameId": "dal-gb",
    "kickoff": "2026-10-19T00:20Z"
   },
@@ -16031,7 +16031,7 @@
   }
  ],
  "results": {
-  "gradedAt": "2026-12-08T17:09:25.508Z",
+  "gradedAt": "2026-12-09T02:32:47.262Z",
   "finals": 13,
   "games": 13,
   "summary": {
@@ -17565,7 +17565,7 @@
  },
  "record": {
   "season": 2026,
-  "updatedAt": "2026-12-08T17:09:25.509Z",
+  "updatedAt": "2026-12-09T02:32:47.264Z",
   "weeks": [
    {
     "week": 1,
@@ -18280,7 +18280,7 @@
   }
  },
  "parlays": {
-  "builtAt": "2026-12-08T17:09:25.578Z",
+  "builtAt": "2026-12-09T02:32:47.497Z",
   "books": [
    "FD",
    "DK",
@@ -18384,7 +18384,7 @@
   ]
  },
  "topTen": {
-  "builtAt": "2026-12-08T17:09:25.578Z",
+  "builtAt": "2026-12-09T02:32:47.497Z",
   "note": "Sides, totals and moneylines are priced from the projected score with the simulator’s spreads (13.4 margin, 10.6 total). Touchdown lists use the desk’s role-built estimates. Prop leans are not graded by a probability and are listed by kickoff.",
   "categories": [
    {
