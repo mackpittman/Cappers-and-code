@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 6,
- "generatedAt": "2026-12-09T02:32:47.495Z",
+ "generatedAt": "2026-12-09T19:24:46.422Z",
  "researchAsOf": "2026-10-18T14:48:04.940Z",
  "oddsFetchedAt": "2026-10-18T14:48:04.303Z",
  "oddsCredits": {
@@ -33,7 +33,7 @@
   "note": "Game lines come free from ESPN. Tuesday openers (about 16), Friday full bundle after designations (about 64), Sunday pre-kick ATD refresh (about 16): roughly 96 a week, 415 a month, leaving the rest for manual game-day pulls."
  },
  "linesSource": null,
- "injuriesFetchedAt": "2026-12-09T02:32:46.223Z",
+ "injuriesFetchedAt": "2026-12-09T19:24:45.155Z",
  "notes": "Researched one game at a time, then validated for de-vigged win probability, implied team points and board depth before assembly. Anytime-TD prices marked \"verify\" could not be confirmed at a live sportsbook and must be checked before they are played.",
  "completed": [
   {
@@ -1271,7 +1271,7 @@
       "date": "2026-12-07T17:30Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    },
    "fiveLeg": {
     "game": "ari-lar",
@@ -1415,7 +1415,7 @@
      "team": "CLE",
      "price": 165,
      "implied": 0.377,
-     "status": null,
+     "status": "Questionable",
      "live": {
       "best": 165,
       "bestBook": "fanduel",
@@ -1439,7 +1439,7 @@
      "team": "CLE",
      "price": 200,
      "implied": 0.333,
-     "status": null,
+     "status": "Questionable",
      "live": {
       "best": 200,
       "bestBook": "fanduel",
@@ -1463,7 +1463,7 @@
      "team": "CLE",
      "price": 230,
      "implied": 0.303,
-     "status": null,
+     "status": "Questionable",
      "live": {
       "best": 230,
       "bestBook": "draftkings",
@@ -1770,7 +1770,7 @@
       "fetchedAt": "2026-10-18T14:48:04.303Z"
      },
      "edge": -0.033,
-     "status": null
+     "status": "Questionable"
     },
     {
      "name": "Zay Flowers",
@@ -2471,8 +2471,8 @@
       "pos": "PK",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "Head coach Jesse Minter told reporters Monday that the Ravens will make a decision after the Week 13 bye on whether to activate Loop (groin) from injured reserve, Jamison Hensley of ESPN.com reports.",
-      "date": "2026-12-01T00:28Z"
+      "detail": "Loop (groin) has been designated to return from IR by the Ravens.",
+      "date": "2026-12-09T18:47Z"
      },
      {
       "name": "Lamar Jackson",
@@ -2484,6 +2484,30 @@
      }
     ],
     "home": [
+     {
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Boston (quadriceps) will practice Wednesday, Scott Petrak of the Elyria Chronicle-Telegram reports.",
+      "date": "2026-12-09T17:36Z"
+     },
+     {
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Fannin (groin) isn't practicing Wednesday, Daniel Oyefusi of ESPN.com reports.",
+      "date": "2026-12-09T17:29Z"
+     },
+     {
+      "name": "Quinshon Judkins",
+      "pos": "RB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Judkins (concussion) isn't slated to practice Wednesday, Daniel Oyefusi of ESPN.com reports.",
+      "date": "2026-12-09T17:17Z"
+     },
      {
       "name": "Malachi Corley",
       "pos": "WR",
@@ -2525,7 +2549,7 @@
       "date": "2026-12-06T15:21Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    },
    "fiveLeg": {
     "game": "bal-cle",
@@ -3638,8 +3662,8 @@
       "pos": "WR",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "Bills coach Joe Brady said Wednesday that Palmer (hamstring) will not practice this week and remains on injured reserve, Chris Brown of the Bills Radio Network reports.",
-      "date": "2026-12-02T19:21Z"
+      "detail": "Palmer's (hamstring) practice window won't be opened this week, Chris Brown of the Bills Radio Network reports.",
+      "date": "2026-12-09T18:56Z"
      }
     ],
     "home": [
@@ -3716,7 +3740,7 @@
       "date": "2026-11-29T01:46Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    },
    "fiveLeg": {
     "game": "buf-lv",
@@ -4825,7 +4849,7 @@
       "date": "2026-12-05T21:16Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    },
    "fiveLeg": {
     "game": "car-phi",
@@ -5010,18 +5034,6 @@
       "best": 175,
       "bestBook": "draftkings",
       "consensus": 175
-     }
-    },
-    {
-     "name": "Brian Robinson Jr.",
-     "team": "ATL",
-     "price": 205,
-     "implied": 0.328,
-     "status": null,
-     "live": {
-      "best": 205,
-      "bestBook": "draftkings",
-      "consensus": 203
      }
     },
     {
@@ -5448,9 +5460,14 @@
      "status": "Out"
     },
     {
+     "name": "Brian Robinson Jr.",
+     "team": "ATL",
+     "status": "Injured Reserve"
+    },
+    {
      "name": "Michael Penix Jr.",
      "team": "ATL",
-     "status": "Out"
+     "status": "Injured Reserve"
     }
    ],
    "liveBoard": [
@@ -6024,6 +6041,14 @@
    "injuryReport": {
     "away": [
      {
+      "name": "Josh Blackwell",
+      "pos": "CB",
+      "status": "Out",
+      "type": "out",
+      "detail": "out",
+      "date": "2026-12-09T17:28Z"
+     },
+     {
       "name": "Colston Loveland",
       "pos": "TE",
       "status": "Out",
@@ -6038,14 +6063,6 @@
       "type": "questionable",
       "detail": "questionable",
       "date": "2026-12-08T12:17Z"
-     },
-     {
-      "name": "Josh Blackwell",
-      "pos": "CB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Blackwell (ankle) underwent an MRI on Monday, Courtney Cronin of ESPN.com reports.",
-      "date": "2026-12-08T00:39Z"
      },
      {
       "name": "Caleb Williams",
@@ -6073,14 +6090,6 @@
      }
     ],
     "home": [
-     {
-      "name": "Michael Penix Jr.",
-      "pos": "QB",
-      "status": "Out",
-      "type": "out",
-      "detail": "Falcons head coach Kevin Stefanski said that Penix (shoulder) will be ruled out for Sunday's game against the Browns but was unwilling to speculate if the quarterback will miss additional contests beyond that, Marc Raimondi of ESPN.com reports. \"I'll just wait until I hear from the smart people,\" Stefanski said Monday.",
-      "date": "2026-12-07T17:50Z"
-     },
      {
       "name": "Jahan Dotson",
       "pos": "WR",
@@ -6122,6 +6131,22 @@
       "date": "2026-12-06T19:01Z"
      },
      {
+      "name": "Brian Robinson Jr.",
+      "pos": "RB",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",
+      "date": "2026-12-09T18:27Z"
+     },
+     {
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Atlanta placed Penix (shoulder) on injured reserve Wednesday, Will McFadden of the Falcons' official site reports.",
+      "date": "2026-12-09T16:40Z"
+     },
+     {
       "name": "Divine Deablo",
       "pos": "LB",
       "status": "Injured Reserve",
@@ -6130,7 +6155,7 @@
       "date": "2026-12-06T01:15Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    },
    "fiveLeg": {
     "game": "chi-atl",
@@ -6322,7 +6347,7 @@
      "team": "GB",
      "price": 155,
      "implied": 0.392,
-     "status": null,
+     "status": "Questionable",
      "live": {
       "best": 155,
       "bestBook": "fanduel",
@@ -7360,17 +7385,17 @@
       "type": "Injured Reserve",
       "detail": "The Cowboys placed Overton (shoulder) on injured reserve Monday.",
       "date": "2026-12-08T01:06Z"
-     },
-     {
-      "name": "Malik Davis",
-      "pos": "RB",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Davis is progressing in his recovery from the season-ending non-contact hip injury he suffered during practice back in September, Patrik Walker of the Cowboys' official site reports.",
-      "date": "2026-12-05T00:34Z"
      }
     ],
     "home": [
+     {
+      "name": "Matthew Golden",
+      "pos": "WR",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Packers head coach Matt LaFleur said that Golden is \"doing fine\" after battling an ankle injury during Sunday's 33-20 win over the Saints, Rob Demovsky of ESPN.com reports.",
+      "date": "2026-12-09T17:52Z"
+     },
      {
       "name": "Kevin Zeitler",
       "pos": "G",
@@ -7396,7 +7421,7 @@
       "date": "2026-12-06T02:29Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    },
    "fiveLeg": {
     "game": "dal-gb",
@@ -8684,10 +8709,10 @@
      {
       "name": "Aireontae Ersery",
       "pos": "OT",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Ersery suffered a Grade 2 groin strain Sunday against the Steelers, Jeremy Fowler of ESPN.com reports Tuesday.",
-      "date": "2026-12-08T19:54Z"
+      "status": "Doubtful",
+      "type": "doubtful",
+      "detail": "doubtful",
+      "date": "2026-12-09T16:48Z"
      },
      {
       "name": "Nikko Remigio",
@@ -8720,6 +8745,14 @@
       "type": "questionable",
       "detail": "questionable",
       "date": "2026-12-08T12:17Z"
+     },
+     {
+      "name": "David Montgomery",
+      "pos": "RB",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.",
+      "date": "2026-12-09T16:55Z"
      },
      {
       "name": "Jake Hummel",
@@ -8804,7 +8837,7 @@
       "date": "2026-12-08T01:17Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    },
    "fiveLeg": {
     "game": "hou-jax",
@@ -9016,6 +9049,18 @@
      }
     },
     {
+     "name": "Jalen Royals",
+     "team": "KC",
+     "price": 480,
+     "implied": 0.172,
+     "status": null,
+     "live": {
+      "best": 480,
+      "bestBook": "fanduel",
+      "consensus": 465
+     }
+    },
+    {
      "name": "Noah Gray",
      "team": "KC",
      "price": 500,
@@ -9217,11 +9262,6 @@
    },
    "live": null,
    "scratched": [
-    {
-     "name": "Jalen Royals",
-     "team": "KC",
-     "status": "Injured Reserve"
-    },
     {
      "name": "Kimani Vidal",
      "team": "LAC",
@@ -9980,17 +10020,9 @@
       "type": "Injured Reserve",
       "detail": "Chiefs coach Andy Reid said Monday that Thornton is \"doing good\" in his recovery from a dislocated left ankle, Charles Goldman of AToZSports.com reports.",
       "date": "2026-12-07T18:41Z"
-     },
-     {
-      "name": "Jalen Royals",
-      "pos": "WR",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "The Chiefs placed Royals (ankle) on injured reserve Wednesday.",
-      "date": "2026-12-03T01:23Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    }
   },
   {
@@ -10976,6 +11008,14 @@
     ],
     "home": [
      {
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Skattebo (calf) was in uniform but working in the \"rehab area\" at Wednesday's practice, Connor Hughes of SNY.tv reports.",
+      "date": "2026-12-09T18:44Z"
+     },
+     {
       "name": "Tavierre Thomas",
       "pos": "S",
       "status": "Questionable",
@@ -10998,14 +11038,6 @@
       "type": "questionable",
       "detail": "questionable",
       "date": "2026-12-08T12:17Z"
-     },
-     {
-      "name": "Cam Skattebo",
-      "pos": "RB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Giants head coach John Harbaugh said Monday that he's \"pretty optimistic\" about Skattebo's recovery from a calf injury and hopes he'll available to play Week 14 versus the Seahawks, Dan Duggan of The Athletic reports. \"Hopefully [Skattebo's return] will be [in Week 14],\" Harbaugh said. \"That's up in the air right now.\"",
-      "date": "2026-12-07T20:54Z"
      },
      {
       "name": "Colton Hood",
@@ -11040,7 +11072,7 @@
       "date": "2026-12-05T00:19Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    }
   },
   {
@@ -11104,6 +11136,18 @@
       "best": 140,
       "bestBook": "draftkings",
       "consensus": 135
+     }
+    },
+    {
+     "name": "A.J. Brown",
+     "team": "NE",
+     "price": 140,
+     "implied": 0.417,
+     "status": null,
+     "live": {
+      "best": 140,
+      "bestBook": "draftkings",
+      "consensus": 140
      }
     },
     {
@@ -11237,6 +11281,35 @@
      },
      "edge": -0.076,
      "status": null
+    },
+    {
+     "name": "A.J. Brown",
+     "team": "NE",
+     "pos": "WR",
+     "price": 140,
+     "implied": 0.417,
+     "est": 0.35,
+     "why": "Quick build: one of the three likeliest scorers by the posted price, 35% after the calibration haircut. Role not hand-checked; confirm at inactives.",
+     "live2": null,
+     "live": {
+      "best": 140,
+      "bestBook": "draftkings",
+      "consensus": 140,
+      "books": {
+       "draftkings": 140,
+       "fanduel": 140
+      },
+      "links": {
+       "draftkings": "https://sportsbook.draftkings.com/?outcomes=0QA378230346%232323829749_13L88808Q11457589561Q20",
+       "fanduel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.616189621&selectionId=27385286"
+      },
+      "implied": 0.4167,
+      "open": null,
+      "move": null,
+      "fetchedAt": "2026-10-18T14:48:04.303Z"
+     },
+     "edge": -0.067,
+     "status": null
     }
    ],
    "value": [
@@ -11339,11 +11412,6 @@
    },
    "live": null,
    "scratched": [
-    {
-     "name": "A.J. Brown",
-     "team": "NE",
-     "status": "Injured Reserve"
-    },
     {
      "name": "Drake Maye",
      "team": "NE",
@@ -12036,17 +12104,9 @@
       "type": "questionable",
       "detail": "questionable",
       "date": "2026-12-07T23:43Z"
-     },
-     {
-      "name": "A.J. Brown",
-      "pos": "WR",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Patriots head coach Mike Vrabel was non-committal Wednesday when asked if Brown (hamstring) will return from injured reserve this season. \"We'll have to make decisions on that and see where he is and weigh who we feel can help us here down the stretch,\" Vrabel said.",
-      "date": "2026-12-03T15:32Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    }
   },
   {
@@ -12968,6 +13028,14 @@
     ],
     "home": [
      {
+      "name": "Chris Godwin Jr.",
+      "pos": "WR",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Godwin wasn't spotted on the field for the media-access portion of Wednesday's practice, according to PewterReport.com.",
+      "date": "2026-12-09T17:35Z"
+     },
+     {
       "name": "Antoine Winfield Jr.",
       "pos": "S",
       "status": "Questionable",
@@ -12982,17 +13050,9 @@
       "type": "Injured Reserve",
       "detail": "Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",
       "date": "2026-12-02T21:06Z"
-     },
-     {
-      "name": "Benjamin Morrison",
-      "pos": "CB",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.",
-      "date": "2026-11-29T00:07Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    }
   },
   {
@@ -13980,6 +14040,14 @@
     ],
     "home": [
      {
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Coach Shane Steichen's noted Wednesday that McGowan (hamstring) has a chance to practice this week, Jake Arthur of Roundtable.ioreports.",
+      "date": "2026-12-09T16:49Z"
+     },
+     {
       "name": "Jerry Tillery",
       "pos": "DT",
       "status": "Questionable",
@@ -14012,14 +14080,6 @@
       "date": "2026-12-08T12:17Z"
      },
      {
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "questionable",
-      "date": "2026-12-08T12:17Z"
-     },
-     {
       "name": "Arden Key",
       "pos": "DE",
       "status": "Questionable",
@@ -14044,7 +14104,7 @@
       "date": "2026-11-26T02:48Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    }
   },
   {
@@ -14858,8 +14918,16 @@
       "pos": "WR",
       "status": "Out",
       "type": "out",
-      "detail": "out",
-      "date": "2026-12-07T16:49Z"
+      "detail": "Commanders head coach Dan Quinn said that Williams (knee) won't be available for Sunday's game against the Texans but will avoid a stint on injured reserve, Tashan Reed of The Washington Post reports.",
+      "date": "2026-12-09T18:08Z"
+     },
+     {
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed of The Washington Post reports.",
+      "date": "2026-12-09T17:56Z"
      },
      {
       "name": "Amik Robertson",
@@ -14876,14 +14944,6 @@
       "type": "questionable",
       "detail": "questionable",
       "date": "2026-12-08T12:17Z"
-     },
-     {
-      "name": "Jayden Daniels",
-      "pos": "QB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Commanders head coach Dan Quinn said that Daniels will practice this week an MRI on his left ankle came back clean Monday, Nicki Jhabvala of The Athletic reports.",
-      "date": "2026-12-07T20:07Z"
      },
      {
       "name": "Ale Kaho",
@@ -14928,7 +14988,7 @@
       "date": "2026-12-08T23:22Z"
      }
     ],
-    "fetchedAt": "2026-12-09T02:32:46.223Z"
+    "fetchedAt": "2026-12-09T19:24:45.155Z"
    }
   }
  ],
@@ -15879,7 +15939,7 @@
     "fetchedAt": "2026-10-18T14:48:04.303Z"
    },
    "edge": -0.033,
-   "status": null,
+   "status": "Questionable",
    "gameId": "bal-cle",
    "kickoff": "2026-10-18T17:00:00Z"
   },
@@ -16031,7 +16091,7 @@
   }
  ],
  "results": {
-  "gradedAt": "2026-12-09T02:32:47.262Z",
+  "gradedAt": "2026-12-09T19:24:46.360Z",
   "finals": 13,
   "games": 13,
   "summary": {
@@ -17565,7 +17625,7 @@
  },
  "record": {
   "season": 2026,
-  "updatedAt": "2026-12-09T02:32:47.264Z",
+  "updatedAt": "2026-12-09T19:24:46.362Z",
   "weeks": [
    {
     "week": 1,
@@ -18280,7 +18340,7 @@
   }
  },
  "parlays": {
-  "builtAt": "2026-12-09T02:32:47.497Z",
+  "builtAt": "2026-12-09T19:24:46.423Z",
   "books": [
    "FD",
    "DK",
@@ -18384,7 +18444,7 @@
   ]
  },
  "topTen": {
-  "builtAt": "2026-12-09T02:32:47.497Z",
+  "builtAt": "2026-12-09T19:24:46.423Z",
   "note": "Sides, totals and moneylines are priced from the projected score with the simulator’s spreads (13.4 margin, 10.6 total). Touchdown lists use the desk’s role-built estimates. Prop leans are not graded by a probability and are listed by kickoff.",
   "categories": [
    {
