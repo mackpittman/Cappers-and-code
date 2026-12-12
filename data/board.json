@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 6,
- "generatedAt": "2026-12-12T08:43:44.591Z",
+ "generatedAt": "2026-12-12T21:01:19.762Z",
  "researchAsOf": "2026-10-18T14:48:04.940Z",
  "oddsFetchedAt": "2026-10-18T14:48:04.303Z",
  "oddsCredits": {
@@ -33,7 +33,7 @@
   "note": "Game lines come free from ESPN. Tuesday openers (about 16), Friday full bundle after designations (about 64), Sunday pre-kick ATD refresh (about 16): roughly 96 a week, 415 a month, leaving the rest for manual game-day pulls."
  },
  "linesSource": null,
- "injuriesFetchedAt": "2026-12-12T08:43:42.659Z",
+ "injuriesFetchedAt": "2026-12-12T21:01:14.483Z",
  "notes": "Researched one game at a time, then validated for de-vigged win probability, implied team points and board depth before assembly. Anytime-TD prices marked \"verify\" could not be confirmed at a live sportsbook and must be checked before they are played.",
  "completed": [
   {
@@ -1255,7 +1255,7 @@
       "date": "2026-12-07T17:30Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    },
    "fiveLeg": {
     "game": "ari-lar",
@@ -2444,6 +2444,14 @@
       "date": "2026-12-12T02:40Z"
      },
      {
+      "name": "Lamar Jackson",
+      "pos": "QB",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports.",
+      "date": "2026-12-12T14:57Z"
+     },
+     {
       "name": "Tyler Loop",
       "pos": "PK",
       "status": "Injured Reserve",
@@ -2458,14 +2466,6 @@
       "type": "Injured Reserve",
       "detail": "The Ravens designated Kone (quadriceps) to return from injured reserve Wednesday.",
       "date": "2026-12-10T01:52Z"
-     },
-     {
-      "name": "Lamar Jackson",
-      "pos": "QB",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "GM Eric DeCosta said Monday that Jackson is in the \"early stages\" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",
-      "date": "2026-11-30T20:50Z"
      }
     ],
     "home": [
@@ -2494,7 +2494,7 @@
       "date": "2026-12-08T19:54Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    },
    "fiveLeg": {
     "game": "bal-cle",
@@ -3637,7 +3637,7 @@
       "date": "2026-11-29T01:46Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    },
    "fiveLeg": {
     "game": "buf-lv",
@@ -4751,7 +4751,7 @@
       "date": "2026-12-07T22:11Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    },
    "fiveLeg": {
     "game": "car-phi",
@@ -5959,20 +5959,20 @@
       "date": "2026-12-11T19:27Z"
      },
      {
+      "name": "Hayden Large",
+      "pos": "TE",
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Large (abdomen) has been downgraded from questionable to out ahead of Sunday's game in Miami.",
+      "date": "2026-12-12T20:18Z"
+     },
+     {
       "name": "Josh Blackwell",
       "pos": "CB",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
       "detail": "The Bears placed Blackwell (ankle) on injured reserve Friday.",
       "date": "2026-12-12T01:22Z"
-     },
-     {
-      "name": "Hayden Large",
-      "pos": "TE",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Large (abdomen) has been downgraded from questionable to out for Sunday's game against the Jaguars.",
-      "date": "2026-12-06T00:42Z"
      }
     ],
     "home": [
@@ -6057,7 +6057,7 @@
       "date": "2026-12-09T18:27Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    },
    "fiveLeg": {
     "game": "chi-atl",
@@ -7339,7 +7339,7 @@
       "date": "2026-12-12T01:37Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    },
    "fiveLeg": {
     "game": "dal-gb",
@@ -7491,18 +7491,6 @@
      }
     },
     {
-     "name": "Parker Washington",
-     "team": "JAX",
-     "price": 160,
-     "implied": 0.385,
-     "status": "Questionable",
-     "live": {
-      "best": 160,
-      "bestBook": "fanduel",
-      "consensus": 155
-     }
-    },
-    {
      "name": "Nico Collins",
      "team": "HOU",
      "price": 160,
@@ -7519,7 +7507,7 @@
      "team": "JAX",
      "price": 320,
      "implied": 0.238,
-     "status": "Questionable",
+     "status": null,
      "live": {
       "best": 320,
       "bestBook": "fanduel",
@@ -7944,6 +7932,11 @@
    },
    "live": null,
    "scratched": [
+    {
+     "name": "Parker Washington",
+     "team": "JAX",
+     "status": "Out"
+    },
     {
      "name": "Kayshon Boutte",
      "team": "HOU",
@@ -8665,40 +8658,24 @@
       "type": "Injured Reserve",
       "detail": "Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.",
       "date": "2026-12-09T16:55Z"
-     },
-     {
-      "name": "Jake Hummel",
-      "pos": "LB",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "The Texans placed Hummel (abdomen) on injured reserve Saturday.",
-      "date": "2026-12-05T19:54Z"
      }
     ],
     "home": [
      {
-      "name": "Jakobi Meyers",
-      "pos": "WR",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Meyers (ankle) remained listed as limited at practice Friday.",
-      "date": "2026-12-11T21:54Z"
-     },
-     {
       "name": "Parker Washington",
       "pos": "WR",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Washington (shoulder) remained limited at practice Friday.",
-      "date": "2026-12-11T21:10Z"
+      "status": "Out",
+      "type": "out",
+      "detail": "Washington (shoulder) was on the field for Saturday's practice, Demetrius Harvey of The Florida Times-Union reports.",
+      "date": "2026-12-12T17:35Z"
      },
      {
       "name": "Bhayshul Tuten",
       "pos": "RB",
       "status": "Questionable",
       "type": "questionable",
-      "detail": "Tuten (ankle) remained a limited participant on Friday's injury report.",
-      "date": "2026-12-11T21:08Z"
+      "detail": "Tuten (ankle/foot) said Saturday he is \"feeling pretty good\" but is unsure if he will play Monday against the Steelers, John Shipley of SI.com reports.",
+      "date": "2026-12-12T18:43Z"
      },
      {
       "name": "Dennis Gardeck",
@@ -8733,7 +8710,7 @@
       "date": "2026-12-10T16:14Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    },
    "fiveLeg": {
     "game": "hou-jax",
@@ -9878,7 +9855,7 @@
       "date": "2026-12-07T18:41Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    }
   },
   {
@@ -10876,7 +10853,7 @@
       "pos": "QB",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "Giants coach John Harbaugh said Friday that it would \"be a stretch\" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.",
+      "detail": "Giants head coach John Harbaugh said Friday that it would \"be a stretch\" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.",
       "date": "2026-12-11T22:03Z"
      },
      {
@@ -10896,7 +10873,7 @@
       "date": "2026-12-06T02:41Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    }
   },
   {
@@ -11931,7 +11908,7 @@
       "date": "2026-12-11T00:16Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    }
   },
   {
@@ -12815,40 +12792,32 @@
       "pos": "CB",
       "status": "Out",
       "type": "out",
-      "detail": "Kent (knee) was a limited participant at the Steelers' practice Thursday.",
-      "date": "2026-12-11T02:25Z"
+      "detail": "Kent (knee) has been ruled out for Monday's contest at Jacksonville, Mike DeFabo of The Athletic reports.",
+      "date": "2026-12-12T20:41Z"
      },
      {
-      "name": "Robert Tonyan",
-      "pos": "TE",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Tonyan (illness) was a limited participant in Friday's practice, Teresa Varley of the Steelers' official site reports.",
-      "date": "2026-12-11T23:32Z"
+      "name": "Jack Sawyer",
+      "pos": "LB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Sawyer (knee) has been ruled out for Monday's game in Jacksonville, Mike DeFabo of The Athletic reports.",
+      "date": "2026-12-12T20:36Z"
+     },
+     {
+      "name": "Brandin Echols",
+      "pos": "CB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Echols (quadriceps) has been ruled out for Monday's game at Jacksonville, Mike DeFabo of The Athletic reports.",
+      "date": "2026-12-12T20:33Z"
      },
      {
       "name": "Rico Dowdle",
       "pos": "RB",
       "status": "Questionable",
       "type": "questionable",
-      "detail": "Dowdle (concussion) was a full participant at Friday's practice, Nick Farabaugh of PennLive.com reports.",
-      "date": "2026-12-11T20:29Z"
-     },
-     {
-      "name": "Jack Sawyer",
-      "pos": "LB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "questionable",
-      "date": "2026-12-08T12:17Z"
-     },
-     {
-      "name": "Brandin Echols",
-      "pos": "CB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "questionable",
-      "date": "2026-12-08T12:17Z"
+      "detail": "Dowdle (concussion/illness) is listed as questionable for Monday's game against the Jaguars, Mike DeFabo of The Athletic reports.",
+      "date": "2026-12-12T19:44Z"
      },
      {
       "name": "Mason McCormick",
@@ -12909,7 +12878,7 @@
       "date": "2026-12-02T21:06Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    }
   },
   {
@@ -13889,6 +13858,14 @@
     ],
     "home": [
      {
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "status": "Out",
+      "type": "out",
+      "detail": "McGowan (hamstring) has been downgraded to out for Sunday's game against the Eagles.",
+      "date": "2026-12-12T17:18Z"
+     },
+     {
       "name": "Arden Key",
       "pos": "DE",
       "status": "Out",
@@ -13911,14 +13888,6 @@
       "type": "questionable",
       "detail": "Ogletree (knee) is listed as questionable for Sunday's game against the Eagles.",
       "date": "2026-12-11T23:34Z"
-     },
-     {
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "McGowan (hamstring) is listed as questionable for Sunday's game against the Eagles after he did not practice Friday.",
-      "date": "2026-12-11T21:10Z"
      },
      {
       "name": "Micheal Clemons",
@@ -13945,7 +13914,7 @@
       "date": "2026-11-26T02:48Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    }
   },
   {
@@ -14853,7 +14822,7 @@
       "date": "2026-12-08T23:22Z"
      }
     ],
-    "fetchedAt": "2026-12-12T08:43:42.659Z"
+    "fetchedAt": "2026-12-12T21:01:14.483Z"
    }
   }
  ],
@@ -15957,7 +15926,7 @@
   }
  ],
  "results": {
-  "gradedAt": "2026-12-12T08:43:44.500Z",
+  "gradedAt": "2026-12-12T21:01:19.663Z",
   "finals": 13,
   "games": 13,
   "summary": {
@@ -17491,7 +17460,7 @@
  },
  "record": {
   "season": 2026,
-  "updatedAt": "2026-12-12T08:43:44.502Z",
+  "updatedAt": "2026-12-12T21:01:19.666Z",
   "weeks": [
    {
     "week": 1,
@@ -18206,7 +18175,7 @@
   }
  },
  "parlays": {
-  "builtAt": "2026-12-12T08:43:44.593Z",
+  "builtAt": "2026-12-12T21:01:19.764Z",
   "books": [
    "FD",
    "DK",
@@ -18310,7 +18279,7 @@
   ]
  },
  "topTen": {
-  "builtAt": "2026-12-12T08:43:44.593Z",
+  "builtAt": "2026-12-12T21:01:19.765Z",
   "note": "Sides, totals and moneylines are priced from the projected score with the simulator’s spreads (13.4 margin, 10.6 total). Touchdown lists use the desk’s role-built estimates. Prop leans are not graded by a probability and are listed by kickoff.",
   "categories": [
    {
