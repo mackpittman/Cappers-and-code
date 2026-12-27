@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-27T17:03:14.669Z",
+ "updatedAt": "2026-12-27T21:26:00.240Z",
  "weeks": [
   {
    "week": 1,
@@ -670,44 +670,44 @@
   },
   {
    "week": 16,
-   "finals": 0,
+   "finals": 5,
    "games": 10,
    "summary": {
     "all": {
-     "wins": 0,
-     "losses": 0,
+     "wins": 10,
+     "losses": 42,
      "pushes": 0,
-     "pending": 104
+     "pending": 52
     },
     "lockedIn": {
-     "wins": 0,
-     "losses": 0,
+     "wins": 2,
+     "losses": 4,
      "pushes": 0,
-     "pending": 12
+     "pending": 6
     },
     "lean": {
-     "wins": 0,
+     "wins": 1,
      "losses": 0,
      "pushes": 0,
-     "pending": 2
+     "pending": 1
     },
     "top3": {
-     "wins": 0,
-     "losses": 0,
+     "wins": 5,
+     "losses": 10,
      "pushes": 0,
-     "pending": 30
+     "pending": 15
     },
     "td2": {
      "wins": 0,
-     "losses": 0,
+     "losses": 15,
      "pushes": 0,
-     "pending": 30
+     "pending": 15
     },
     "value": {
-     "wins": 0,
-     "losses": 0,
+     "wins": 2,
+     "losses": 13,
      "pushes": 0,
-     "pending": 30
+     "pending": 15
     },
     "prop": {
      "wins": 0,
@@ -716,48 +716,106 @@
      "pending": 0
     },
     "calibration": {
-     "td2": [],
-     "top3": []
+     "td2": [
+      {
+       "band": "0-8%",
+       "n": 5,
+       "model": 0.066,
+       "actual": 0,
+       "wins": 0
+      },
+      {
+       "band": "8-15%",
+       "n": 6,
+       "model": 0.102,
+       "actual": 0,
+       "wins": 0
+      },
+      {
+       "band": "15-25%",
+       "n": 3,
+       "model": 0.206,
+       "actual": 0,
+       "wins": 0
+      },
+      {
+       "band": "25-100%",
+       "n": 1,
+       "model": 0.319,
+       "actual": 0,
+       "wins": 0
+      }
+     ],
+     "top3": [
+      {
+       "band": "0-40%",
+       "n": 8,
+       "model": 0.353,
+       "actual": 0.25,
+       "wins": 2
+      },
+      {
+       "band": "40-50%",
+       "n": 3,
+       "model": 0.448,
+       "actual": 0.333,
+       "wins": 1
+      },
+      {
+       "band": "50-60%",
+       "n": 3,
+       "model": 0.507,
+       "actual": 0.333,
+       "wins": 1
+      },
+      {
+       "band": "60-100%",
+       "n": 1,
+       "model": 0.613,
+       "actual": 1,
+       "wins": 1
+      }
+     ]
     }
    }
   }
  ],
  "season_totals": {
   "all": {
-   "wins": 402,
-   "losses": 816,
+   "wins": 412,
+   "losses": 858,
    "pushes": 4,
-   "pending": 104
+   "pending": 52
   },
   "lockedIn": {
-   "wins": 27,
-   "losses": 38,
+   "wins": 29,
+   "losses": 42,
    "pushes": 1,
-   "pending": 12
+   "pending": 6
   },
   "lean": {
-   "wins": 78,
+   "wins": 79,
    "losses": 81,
    "pushes": 3,
-   "pending": 2
+   "pending": 1
   },
   "top3": {
-   "wins": 108,
-   "losses": 162,
+   "wins": 113,
+   "losses": 172,
    "pushes": 0,
-   "pending": 30
+   "pending": 15
   },
   "td2": {
    "wins": 34,
-   "losses": 236,
+   "losses": 251,
    "pushes": 0,
-   "pending": 30
+   "pending": 15
   },
   "value": {
-   "wins": 41,
-   "losses": 179,
+   "wins": 43,
+   "losses": 192,
    "pushes": 0,
-   "pending": 30
+   "pending": 15
   },
   "prop": {
    "wins": 114,

@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "generatedAt": "2026-12-27T17:03:14.832Z",
+ "generatedAt": "2026-12-27T21:26:00.318Z",
  "researchAsOf": "2026-12-27T17:02:48.727Z",
  "oddsFetchedAt": "2026-12-27T17:02:10.302Z",
  "oddsCredits": {
@@ -32,8 +32,8 @@
   "reserve": 40,
   "note": "Game lines come free from ESPN. Tuesday openers (about 16), Friday full bundle after designations (about 64), Sunday pre-kick ATD refresh (about 16): roughly 96 a week, 415 a month, leaving the rest for manual game-day pulls."
  },
- "linesSource": "ESPN/book",
- "injuriesFetchedAt": "2026-12-27T17:03:13.917Z",
+ "linesSource": "ESPN/DraftKings",
+ "injuriesFetchedAt": "2026-12-27T21:25:59.333Z",
  "notes": "Week 16 was built from data: ESPN season stats, lines and injuries, plus DraftKings and FanDuel touchdown prices from 11:00 AM CT Sunday. There is no analyst write-up this week, so no side is rated above 2 and there are no totals. Check inactives and reconfirm prices before you play anything.",
  "completed": [
   {
@@ -551,39 +551,14 @@
     "propLeans": []
    },
    "status": {
-    "state": "STATUS_SCHEDULED",
-    "detail": "12/27 - 1:00 PM EST",
+    "state": "STATUS_FINAL",
+    "detail": "Final",
     "score": {
-     "away": 0,
-     "home": 0
+     "away": 16,
+     "home": 41
     }
    },
-   "live": {
-    "source": "ESPN/book",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
-    "ml": {
-     "home": -349,
-     "away": 280,
-     "bestHome": null,
-     "bestAway": null,
-     "openHome": -250,
-     "openAway": 205
-    },
-    "spread": {
-     "homePoint": -7.5,
-     "homePrice": null,
-     "awayPrice": null
-    },
-    "total": {
-     "point": 44.5,
-     "over": null,
-     "under": null
-    },
-    "winProb": {
-     "away": 0.253,
-     "home": 0.747
-    }
-   },
+   "live": null,
    "scratched": [],
    "liveBoard": [
     {
@@ -706,20 +681,28 @@
    "injuryReport": {
     "away": [
      {
+      "name": "Wydett Williams Jr.",
+      "pos": "S",
+      "status": "Out",
+      "type": "out",
+      "detail": "Williams (knee) is inactive for Sunday's game against the Saints.",
+      "date": "2026-12-27T17:01Z"
+     },
+     {
+      "name": "Lake McRee",
+      "pos": "TE",
+      "status": "Out",
+      "type": "out",
+      "detail": "McRee (coach's decision) is inactive for Sunday's game against New Orleans.",
+      "date": "2026-12-27T16:59Z"
+     },
+     {
       "name": "Evan Hull",
       "pos": "RB",
       "status": "Out",
       "type": "out",
       "detail": "Hull (coach's decision) is inactive for Sunday's game against the Saints.",
       "date": "2026-12-27T16:45Z"
-     },
-     {
-      "name": "Wydett Williams Jr.",
-      "pos": "S",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:33Z"
      },
      {
       "name": "Karson Sharar",
@@ -738,20 +721,36 @@
       "date": "2026-12-27T16:33Z"
      },
      {
-      "name": "Lake McRee",
-      "pos": "TE",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:33Z"
-     },
-     {
       "name": "Joey Aguilar",
       "pos": "QB",
       "status": "Out",
       "type": "out",
       "detail": "inactive",
       "date": "2026-12-27T16:33Z"
+     },
+     {
+      "name": "Josh Sweat",
+      "pos": "LB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints.",
+      "date": "2026-12-27T21:08Z"
+     },
+     {
+      "name": "Jared Harrison-Hunte",
+      "pos": "DE",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Harrison-Hunte (hamstring) has been ruled out for the remainder of Sunday's game against the Saints.",
+      "date": "2026-12-27T20:04Z"
+     },
+     {
+      "name": "Jon Gaines II",
+      "pos": "G",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Gaines (ankle) has been ruled out for the remainder of Sunday's game against the Saints.",
+      "date": "2026-12-27T18:31Z"
      },
      {
       "name": "Jayden Williams",
@@ -776,28 +775,20 @@
       "type": "Injured Reserve",
       "detail": "The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports.",
       "date": "2026-12-24T00:58Z"
-     },
-     {
-      "name": "Teagan Quitoriano",
-      "pos": "TE",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday.",
-      "date": "2026-12-22T23:24Z"
      }
     ],
     "home": [
      {
-      "name": "Asim Richards",
-      "pos": "OT",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:35Z"
-     },
-     {
       "name": "Nathan Shepherd",
       "pos": "DT",
+      "status": "Out",
+      "type": "out",
+      "detail": "Shepherd (coach's decision) is inactive for Sunday's game against Arizona.",
+      "date": "2026-12-27T17:18Z"
+     },
+     {
+      "name": "Asim Richards",
+      "pos": "OT",
       "status": "Out",
       "type": "out",
       "detail": "inactive",
@@ -844,7 +835,7 @@
       "date": "2026-12-27T00:43Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   },
   {
@@ -1318,39 +1309,14 @@
     "propLeans": []
    },
    "status": {
-    "state": "STATUS_SCHEDULED",
-    "detail": "12/27 - 1:00 PM EST",
+    "state": "STATUS_FINAL",
+    "detail": "Final",
     "score": {
-     "away": 0,
-     "home": 0
+     "away": 16,
+     "home": 6
     }
    },
-   "live": {
-    "source": "ESPN/book",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
-    "ml": {
-     "home": 149,
-     "away": -177,
-     "bestHome": null,
-     "bestAway": null,
-     "openHome": -192,
-     "openAway": 160
-    },
-    "spread": {
-     "homePoint": 3,
-     "homePrice": null,
-     "awayPrice": null
-    },
-    "total": {
-     "point": 42.5,
-     "over": null,
-     "under": null
-    },
-    "winProb": {
-     "away": 0.614,
-     "home": 0.386
-    }
-   },
+   "live": null,
    "scratched": [],
    "liveBoard": [
     {
@@ -1473,6 +1439,22 @@
    "injuryReport": {
     "away": [
      {
+      "name": "Ikem Ekwonu",
+      "pos": "OT",
+      "status": "Out",
+      "type": "out",
+      "detail": "Ekwonu (knee) is inactive for Sunday's game against the Steelers, Darin Gantt of the Panthers' official site reports.",
+      "date": "2026-12-27T17:24Z"
+     },
+     {
+      "name": "Haynes King",
+      "pos": "QB",
+      "status": "Out",
+      "type": "out",
+      "detail": "King (coach's decision) is inactive but will be the emergency third quarterback against the Steelers on Sunday, Darin Gantt of the Panthers' official site reports.",
+      "date": "2026-12-27T17:09Z"
+     },
+     {
       "name": "Darren Waller",
       "pos": "TE",
       "status": "Out",
@@ -1483,14 +1465,6 @@
      {
       "name": "Patrick Jones II",
       "pos": "LB",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:39Z"
-     },
-     {
-      "name": "Haynes King",
-      "pos": "QB",
       "status": "Out",
       "type": "out",
       "detail": "inactive",
@@ -1513,12 +1487,12 @@
       "date": "2026-12-27T16:39Z"
      },
      {
-      "name": "Ikem Ekwonu",
-      "pos": "OT",
-      "status": "Out",
-      "type": "out",
-      "detail": "The Panthers activated Ekwonu (knee) from the reserve/PUP list Saturday, Darin Gantt of the team's official site reports.",
-      "date": "2026-12-27T01:28Z"
+      "name": "Damien Lewis",
+      "pos": "G",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Lewis (knee) has been ruled out for the rest of Sunday's game against the Steelers, Alex Zietlow of The Charlotte Observer reports.",
+      "date": "2026-12-27T19:47Z"
      },
      {
       "name": "Jaycee Horn",
@@ -1546,6 +1520,14 @@
      }
     ],
     "home": [
+     {
+      "name": "Cooper Rush",
+      "pos": "QB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Rush (coach's decision) is inactive but will be the emergency third quarterback against the Panthers on Sunday, Teresa Varley of the Steelers' official site reports.",
+      "date": "2026-12-27T17:12Z"
+     },
      {
       "name": "Kaden Wetjen",
       "pos": "WR",
@@ -1579,14 +1561,6 @@
       "date": "2026-12-27T16:40Z"
      },
      {
-      "name": "Cooper Rush",
-      "pos": "QB",
-      "status": "Out",
-      "type": "out",
-      "detail": "The Steelers signed Rush from the practice squad to the active roster Saturday, Teresa Varley of the team's official site reports.",
-      "date": "2026-12-27T00:05Z"
-     },
-     {
       "name": "Pat Freiermuth",
       "pos": "TE",
       "status": "Out",
@@ -1601,6 +1575,14 @@
       "type": "out",
       "detail": "Kent (knee) has been ruled out from facing the Panthers on Sunday.",
       "date": "2026-12-26T04:36Z"
+     },
+     {
+      "name": "Jamel Dean",
+      "pos": "CB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Dean (quadriceps) has been ruled out for the remainder of Sunday's game against the Panthers, Alan Saunders of SteelersNow.com reports.",
+      "date": "2026-12-27T20:56Z"
      },
      {
       "name": "Sean Murphy-Bunting",
@@ -1627,7 +1609,7 @@
       "date": "2026-12-23T21:01Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   },
   {
@@ -1722,7 +1704,7 @@
      "team": "CLE",
      "price": 320,
      "implied": 0.238,
-     "status": null,
+     "status": "Questionable",
      "live": {
       "best": 320,
       "bestBook": "fanduel",
@@ -2101,39 +2083,14 @@
     "propLeans": []
    },
    "status": {
-    "state": "STATUS_SCHEDULED",
-    "detail": "12/27 - 1:00 PM EST",
+    "state": "STATUS_IN_PROGRESS",
+    "detail": "2:00 - OT",
     "score": {
-     "away": 0,
-     "home": 0
+     "away": 20,
+     "home": 20
     }
    },
-   "live": {
-    "source": "ESPN/book",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
-    "ml": {
-     "home": -158,
-     "away": 133,
-     "bestHome": null,
-     "bestAway": null,
-     "openHome": -440,
-     "openAway": 340
-    },
-    "spread": {
-     "homePoint": -3,
-     "homePrice": null,
-     "awayPrice": null
-    },
-    "total": {
-     "point": 42.5,
-     "over": null,
-     "under": null
-    },
-    "winProb": {
-     "away": 0.412,
-     "home": 0.588
-    }
-   },
+   "live": null,
    "scratched": [],
    "liveBoard": [
     {
@@ -2256,6 +2213,14 @@
    "injuryReport": {
     "away": [
      {
+      "name": "Taylen Green",
+      "pos": "QB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Green (coach's decision) is inactive but will serve as the Browns' emergency third quarterback against the Ravens on Sunday.",
+      "date": "2026-12-27T17:03Z"
+     },
+     {
       "name": "Isaiah Bond",
       "pos": "WR",
       "status": "Out",
@@ -2266,14 +2231,6 @@
      {
       "name": "Justin Jefferson",
       "pos": "LB",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:36Z"
-     },
-     {
-      "name": "Taylen Green",
-      "pos": "QB",
       "status": "Out",
       "type": "out",
       "detail": "inactive",
@@ -2310,9 +2267,25 @@
       "type": "out",
       "detail": "inactive",
       "date": "2026-12-27T16:36Z"
+     },
+     {
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Boston (undisclosed) is back in Sunday's game against the Ravens, Daniel Oyefusi of ESPN.com reports.",
+      "date": "2026-12-27T20:54Z"
      }
     ],
     "home": [
+     {
+      "name": "Keyon Martin",
+      "pos": "CB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Martin (concussion) is inactive for Sunday's game against Cleveland.",
+      "date": "2026-12-27T17:14Z"
+     },
      {
       "name": "Adam Randall",
       "pos": "RB",
@@ -2330,24 +2303,8 @@
       "date": "2026-12-27T16:33Z"
      },
      {
-      "name": "Keyon Martin",
-      "pos": "CB",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:33Z"
-     },
-     {
       "name": "Aeneas Peebles",
       "pos": "DT",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:33Z"
-     },
-     {
-      "name": "Jaylinn Hawkins",
-      "pos": "S",
       "status": "Out",
       "type": "out",
       "detail": "inactive",
@@ -2370,6 +2327,14 @@
       "date": "2026-12-27T16:33Z"
      },
      {
+      "name": "Jaylinn Hawkins",
+      "pos": "S",
+      "status": "Out",
+      "type": "out",
+      "detail": "Hawkins (back) has been ruled out for Sunday's clash against Cleveland.",
+      "date": "2026-12-26T23:07Z"
+     },
+     {
       "name": "Rashod Bateman",
       "pos": "WR",
       "status": "Out",
@@ -2378,39 +2343,39 @@
       "date": "2026-12-21T23:18Z"
      },
      {
+      "name": "Kaimon Rucker",
+      "pos": "LB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Rucker is being evaluated for a concussion and is questionable to return to Sunday's game against the Browns.",
+      "date": "2026-12-27T20:40Z"
+     },
+     {
+      "name": "Kyle Hamilton",
+      "pos": "S",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Hamilton (groin) has been ruled out for the rest of Sunday's game against the Browns, Sam Cohn of The Baltimore Sun reports.",
+      "date": "2026-12-27T20:22Z"
+     },
+     {
+      "name": "Ronnie Stanley",
+      "pos": "OT",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Stanley (ankle) is questionable to return to Sunday's game against Cleveland.",
+      "date": "2026-12-27T19:54Z"
+     },
+     {
       "name": "Lamar Jackson",
       "pos": "QB",
       "status": "Injured Reserve",
       "type": "Injured Reserve",
       "detail": "The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN.",
       "date": "2026-12-27T13:06Z"
-     },
-     {
-      "name": "Mike Green",
-      "pos": "LB",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "The Ravens placed Green (foot) on injured reserve Saturday.",
-      "date": "2026-12-27T01:12Z"
-     },
-     {
-      "name": "Trey Hendrickson",
-      "pos": "LB",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Head coach Jesse Minter said Monday that the Ravens are still deciding if Hendrickson (elbow) will need surgery, Brian Wacker of The Baltimore Sun reports.",
-      "date": "2026-12-21T19:35Z"
-     },
-     {
-      "name": "Devontez Walker",
-      "pos": "WR",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Head coach Jesse Minter said Monday that Walker (knee) faces a three-to-four-week recovery, but he's hopeful the wide receiver won't need surgery, Jeff Zrebiec of The Athletic reports.",
-      "date": "2026-12-21T19:22Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   },
   {
@@ -2892,11 +2857,11 @@
     }
    },
    "live": {
-    "source": "ESPN/book",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
+    "source": "ESPN/DraftKings",
+    "fetchedAt": "2026-12-27T21:25:58.931Z",
     "ml": {
-     "home": 149,
-     "away": -177,
+     "home": 146,
+     "away": -174,
      "bestHome": null,
      "bestAway": null,
      "openHome": -142,
@@ -2908,13 +2873,13 @@
      "awayPrice": null
     },
     "total": {
-     "point": 55.5,
+     "point": 56.5,
      "over": null,
      "under": null
     },
     "winProb": {
-     "away": 0.614,
-     "home": 0.386
+     "away": 0.61,
+     "home": 0.39
     }
    },
    "scratched": [],
@@ -3129,7 +3094,7 @@
       "date": "2026-12-08T01:09Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   },
   {
@@ -3603,39 +3568,14 @@
     "propLeans": []
    },
    "status": {
-    "state": "STATUS_SCHEDULED",
-    "detail": "12/27 - 1:00 PM EST",
+    "state": "STATUS_FINAL",
+    "detail": "Final",
     "score": {
-     "away": 0,
-     "home": 0
+     "away": 22,
+     "home": 20
     }
    },
-   "live": {
-    "source": "ESPN/book",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
-    "ml": {
-     "home": 188,
-     "away": -227,
-     "bestHome": null,
-     "bestAway": null,
-     "openHome": 270,
-     "openAway": -340
-    },
-    "spread": {
-     "homePoint": 4.5,
-     "homePrice": null,
-     "awayPrice": null
-    },
-    "total": {
-     "point": 42.5,
-     "over": null,
-     "under": null
-    },
-    "winProb": {
-     "away": 0.667,
-     "home": 0.333
-    }
-   },
+   "live": null,
    "scratched": [],
    "liveBoard": [
     {
@@ -3758,6 +3698,22 @@
    "injuryReport": {
     "away": [
      {
+      "name": "Greg Desrosiers Jr.",
+      "pos": "RB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Desrosiers (coach's decision) is inactive for Sunday's game against Miami.",
+      "date": "2026-12-27T16:54Z"
+     },
+     {
+      "name": "Jake Browning",
+      "pos": "QB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Browning (coach's decision) is inactive but will operate as the Chargers' emergency third quarterback against the Dolphins on Sunday.",
+      "date": "2026-12-27T16:52Z"
+     },
+     {
       "name": "RJ Mickens",
       "pos": "S",
       "status": "Out",
@@ -3798,31 +3754,31 @@
       "date": "2026-12-27T16:39Z"
      },
      {
-      "name": "Jake Browning",
-      "pos": "QB",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:39Z"
-     },
-     {
-      "name": "Greg Desrosiers Jr.",
-      "pos": "RB",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:39Z"
-     },
-     {
       "name": "Isaiah World",
       "pos": "OT",
       "status": "Out",
       "type": "out",
       "detail": "World (knee) has been ruled out for Sunday's matchup against Miami.",
       "date": "2026-12-26T04:49Z"
+     },
+     {
+      "name": "Teair Tart",
+      "pos": "DT",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Tart (hamstring) is questionable to return to Sunday's game against the Dolphins.",
+      "date": "2026-12-27T20:38Z"
      }
     ],
     "home": [
+     {
+      "name": "Carlos Washington Jr.",
+      "pos": "RB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Washington (coach's decision) is listed as inactive for Sunday's game against the Chargers.",
+      "date": "2026-12-27T17:21Z"
+     },
      {
       "name": "JuJu Brents",
       "pos": "CB",
@@ -3838,14 +3794,6 @@
       "type": "out",
       "detail": "Cook (coach's decision) is inactive but will serve as the Dolphins' emergency third quarterback against the Chargers on Sunday.",
       "date": "2026-12-27T16:39Z"
-     },
-     {
-      "name": "Carlos Washington Jr.",
-      "pos": "RB",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:35Z"
      },
      {
       "name": "Jalen Reagor",
@@ -3878,9 +3826,41 @@
       "type": "out",
       "detail": "inactive",
       "date": "2026-12-27T16:35Z"
+     },
+     {
+      "name": "Jarrett Kingston",
+      "pos": "OT",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Kingston (knee) is questionable to return to Sunday's game against the Chargers.",
+      "date": "2026-12-27T20:29Z"
+     },
+     {
+      "name": "Jaylin Simpson",
+      "pos": "S",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Simpson (knee) is questionable to return to Sunday's game against the Chargers.",
+      "date": "2026-12-27T20:24Z"
+     },
+     {
+      "name": "Major Burns",
+      "pos": "S",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Burns (concussion) has been ruled out for the rest of Sunday's game against the Chargers.",
+      "date": "2026-12-27T19:41Z"
+     },
+     {
+      "name": "Jacob Rodriguez",
+      "pos": "LB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers.",
+      "date": "2026-12-27T19:19Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   },
   {
@@ -4143,7 +4123,7 @@
      "team": "NYJ",
      "price": 1400,
      "implied": 0.067,
-     "status": null,
+     "status": "Questionable",
      "live": {
       "best": 1400,
       "bestBook": "draftkings",
@@ -4354,39 +4334,14 @@
     "propLeans": []
    },
    "status": {
-    "state": "STATUS_SCHEDULED",
-    "detail": "12/27 - 1:00 PM EST",
+    "state": "STATUS_FINAL",
+    "detail": "Final",
     "score": {
      "away": 0,
-     "home": 0
+     "home": 34
     }
    },
-   "live": {
-    "source": "ESPN/book",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
-    "ml": {
-     "home": -128,
-     "away": 108,
-     "bestHome": null,
-     "bestAway": null,
-     "openHome": 230,
-     "openAway": -285
-    },
-    "spread": {
-     "homePoint": -2.5,
-     "homePrice": null,
-     "awayPrice": null
-    },
-    "total": {
-     "point": 41.5,
-     "over": null,
-     "under": null
-    },
-    "winProb": {
-     "away": 0.461,
-     "home": 0.539
-    }
-   },
+   "live": null,
    "scratched": [],
    "liveBoard": [
     {
@@ -4549,6 +4504,30 @@
       "date": "2026-12-27T12:49Z"
      },
      {
+      "name": "Cory Durden",
+      "pos": "DT",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Durden (chest) is questionable to return to Sunday's game against the Jets.",
+      "date": "2026-12-27T21:02Z"
+     },
+     {
+      "name": "Darius Muasau",
+      "pos": "LB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Muasau (shoulder) has been ruled out for the remainder of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports.",
+      "date": "2026-12-27T20:33Z"
+     },
+     {
+      "name": "Christian Elliss",
+      "pos": "LB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Elliss (head) has been ruled out for the rest of Sunday's game against the Jets.",
+      "date": "2026-12-27T20:29Z"
+     },
+     {
       "name": "Reggie Gilliam",
       "pos": "FB",
       "status": "Injured Reserve",
@@ -4563,17 +4542,17 @@
       "type": "Injured Reserve",
       "detail": "Henderson (illness) has been ruled out for Sunday's game against the Jets.",
       "date": "2026-12-25T21:46Z"
-     },
-     {
-      "name": "Caleb Lomu",
-      "pos": "OT",
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "The Patriots placed Lomu (knee) on injured reserve Monday.",
-      "date": "2026-12-22T00:15Z"
      }
     ],
     "home": [
+     {
+      "name": "Dylan Parham",
+      "pos": "G",
+      "status": "Out",
+      "type": "out",
+      "detail": "Parham (knee) is listed as inactive for Sunday's game versus the Patriots.",
+      "date": "2026-12-27T17:30Z"
+     },
      {
       "name": "Jelani Woods",
       "pos": "TE",
@@ -4615,20 +4594,20 @@
       "date": "2026-12-27T16:41Z"
      },
      {
-      "name": "Dylan Parham",
-      "pos": "G",
-      "status": "Out",
-      "type": "out",
-      "detail": "Parham (knee) has been downgraded from questionable to doubtful for Sunday's game against the Patriots.",
-      "date": "2026-12-27T02:13Z"
-     },
-     {
       "name": "Tyler Baron",
       "pos": "DE",
       "status": "Out",
       "type": "out",
       "detail": "Baron (knee) has been ruled out for Sunday's battle against New England.",
       "date": "2026-12-26T04:25Z"
+     },
+     {
+      "name": "Geno Smith",
+      "pos": "QB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Smith (knee) won't return to Sunday's game against the Patriots.",
+      "date": "2026-12-27T19:51Z"
      },
      {
       "name": "Anez Cooper",
@@ -4639,7 +4618,7 @@
       "date": "2026-12-26T04:29Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   },
   {
@@ -5122,7 +5101,7 @@
    },
    "live": {
     "source": "ESPN/book",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
+    "fetchedAt": "2026-12-27T21:25:58.931Z",
     "ml": {
      "home": -289,
      "away": 236,
@@ -5330,7 +5309,7 @@
       "pos": "WR",
       "status": "Questionable",
       "type": "questionable",
-      "detail": "St. Brown (ribs) believes he can play in Monday night's game against the Giants, per Adam Schefter of ESPN, but the Lions still aren't sure the star wideout will be available for the contest.",
+      "detail": "St. Brown (ribs) remains listed as questionable but believes he can play in Monday's game against the Giants, though the Lions aren't yet confident that the wideout will be available, Adam Schefter of ESPN reports.",
       "date": "2026-12-27T16:33Z"
      },
      {
@@ -5406,7 +5385,7 @@
       "date": "2026-12-13T00:31Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   },
   {
@@ -5880,39 +5859,14 @@
     "propLeans": []
    },
    "status": {
-    "state": "STATUS_SCHEDULED",
-    "detail": "12/27 - 4:25 PM EST",
+    "state": "STATUS_IN_PROGRESS",
+    "detail": "15:00 - 1st",
     "score": {
      "away": 0,
      "home": 0
     }
    },
-   "live": {
-    "source": "ESPN/book",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
-    "ml": {
-     "home": 127,
-     "away": -150,
-     "bestHome": null,
-     "bestAway": null,
-     "openHome": -155,
-     "openAway": 130
-    },
-    "spread": {
-     "homePoint": 2.5,
-     "homePrice": null,
-     "awayPrice": null
-    },
-    "total": {
-     "point": 47.5,
-     "over": null,
-     "under": null
-    },
-    "winProb": {
-     "away": 0.577,
-     "home": 0.423
-    }
-   },
+   "live": null,
    "scratched": [],
    "liveBoard": [
     {
@@ -6035,52 +5989,60 @@
    "injuryReport": {
     "away": [
      {
-      "name": "Isaac Guerendo",
-      "pos": "RB",
-      "status": "Out",
-      "type": "out",
-      "detail": "Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City.",
-      "date": "2026-12-26T23:40Z"
-     },
-     {
       "name": "Dominick Puni",
       "pos": "G",
       "status": "Out",
       "type": "out",
-      "detail": "Puni (knee) has been ruled out for Sunday's Week 16 tilt against Kansas City, Harrison Rich of the San Francisco Chronicle reports.",
-      "date": "2026-12-26T04:46Z"
+      "detail": "inactive",
+      "date": "2026-12-27T20:02Z"
      },
      {
-      "name": "Deommodore Lenoir",
-      "pos": "CB",
+      "name": "Kurtis Rourke",
+      "pos": "QB",
       "status": "Out",
       "type": "out",
-      "detail": "Lenoir (knee) has been ruled out for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports.",
-      "date": "2026-12-25T23:20Z"
+      "detail": "inactive",
+      "date": "2026-12-27T20:02Z"
      },
      {
       "name": "Deebo Samuel Sr.",
       "pos": "WR",
       "status": "Out",
       "type": "out",
-      "detail": "Samuel (shoulder) has been ruled out for Sunday's game in Kansas City, Matt Maiocco of NBC Sports Bay Area reports.",
-      "date": "2026-12-25T21:18Z"
+      "detail": "inactive",
+      "date": "2026-12-27T20:02Z"
+     },
+     {
+      "name": "Khalid Kareem",
+      "pos": "DE",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T20:02Z"
+     },
+     {
+      "name": "Deommodore Lenoir",
+      "pos": "CB",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T20:02Z"
      },
      {
       "name": "Mike Evans",
       "pos": "WR",
       "status": "Out",
       "type": "out",
-      "detail": "Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports.",
-      "date": "2026-12-25T21:15Z"
+      "detail": "inactive",
+      "date": "2026-12-27T20:02Z"
      },
      {
-      "name": "Dre Greenlaw",
-      "pos": "LB",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Greenlaw (neck) is listed as questionable for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports.",
-      "date": "2026-12-25T23:18Z"
+      "name": "Isaac Guerendo",
+      "pos": "RB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City.",
+      "date": "2026-12-26T23:40Z"
      },
      {
       "name": "De'Zhaun Stribling",
@@ -6093,28 +6055,60 @@
     ],
     "home": [
      {
+      "name": "Garrett Nussmeier",
+      "pos": "QB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.",
+      "date": "2026-12-27T20:15Z"
+     },
+     {
+      "name": "Harrison Butker",
+      "pos": "PK",
+      "status": "Out",
+      "type": "out",
+      "detail": "Butker (coach's decision) is inactive for Sunday's game against the 49ers.",
+      "date": "2026-12-27T20:14Z"
+     },
+     {
+      "name": "Diego Pounds",
+      "pos": "OT",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T20:08Z"
+     },
+     {
       "name": "Omarr Norman-Lott",
       "pos": "DT",
       "status": "Out",
       "type": "out",
-      "detail": "Norman-Lott (knee/illness) has been ruled out for Sunday's Week 16 clash against the 49ers.",
-      "date": "2026-12-26T05:00Z"
+      "detail": "inactive",
+      "date": "2026-12-27T20:08Z"
+     },
+     {
+      "name": "Marcus Harris",
+      "pos": "DT",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T20:08Z"
+     },
+     {
+      "name": "Fred Johnson",
+      "pos": "OT",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T20:08Z"
      },
      {
       "name": "Felix Anudike-Uzomah",
       "pos": "DE",
       "status": "Out",
       "type": "out",
-      "detail": "Anudike-Uzomah (elbow) has been ruled out for Sunday's game against the 49ers.",
-      "date": "2026-12-25T23:26Z"
-     },
-     {
-      "name": "Creed Humphrey",
-      "pos": "C",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "questionable",
-      "date": "2026-12-23T18:03Z"
+      "detail": "inactive",
+      "date": "2026-12-27T20:08Z"
      },
      {
       "name": "Melvin Smith Jr.",
@@ -6125,7 +6119,7 @@
       "date": "2026-12-17T01:53Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   },
   {
@@ -6599,39 +6593,14 @@
     "propLeans": []
    },
    "status": {
-    "state": "STATUS_SCHEDULED",
-    "detail": "12/27 - 1:00 PM EST",
+    "state": "STATUS_FINAL",
+    "detail": "Final",
     "score": {
-     "away": 0,
-     "home": 0
+     "away": 26,
+     "home": 9
     }
    },
-   "live": {
-    "source": "ESPN/DraftKings",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
-    "ml": {
-     "home": 149,
-     "away": -177,
-     "bestHome": null,
-     "bestAway": null,
-     "openHome": 105,
-     "openAway": -125
-    },
-    "spread": {
-     "homePoint": 3,
-     "homePrice": null,
-     "awayPrice": null
-    },
-    "total": {
-     "point": 40.5,
-     "over": null,
-     "under": null
-    },
-    "winProb": {
-     "away": 0.614,
-     "home": 0.386
-    }
-   },
+   "live": null,
    "scratched": [],
    "liveBoard": [
     {
@@ -6754,16 +6723,16 @@
    "injuryReport": {
     "away": [
      {
-      "name": "Antoine Winfield Jr.",
-      "pos": "S",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:37Z"
-     },
-     {
       "name": "Easton Stick",
       "pos": "QB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Stick (coach's decision) is inactive for Sunday's game against the Saints but is available as the emergency third quarterback, Brianna Dix of the Buccaneers' official site reports.",
+      "date": "2026-12-27T16:57Z"
+     },
+     {
+      "name": "Antoine Winfield Jr.",
+      "pos": "S",
       "status": "Out",
       "type": "out",
       "detail": "inactive",
@@ -6794,6 +6763,30 @@
       "date": "2026-12-27T12:17Z"
      },
      {
+      "name": "Jacob Parrish",
+      "pos": "CB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Parrish (concussion) has been ruled out for the rest of Sunday's game against the Falcons.",
+      "date": "2026-12-27T20:09Z"
+     },
+     {
+      "name": "Josiah Trotter",
+      "pos": "LB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Trotter (knee) has been ruled out for the remainder of Sunday's game against the Falcons.",
+      "date": "2026-12-27T19:58Z"
+     },
+     {
+      "name": "David Walker",
+      "pos": "LB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Walker (neck) is questionable to return to Sunday's game against the Falcons.",
+      "date": "2026-12-27T18:39Z"
+     },
+     {
       "name": "Tristan Wirfs",
       "pos": "OT",
       "status": "Injured Reserve",
@@ -6820,16 +6813,32 @@
     ],
     "home": [
      {
-      "name": "Cameron Williams",
-      "pos": "OT",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:43Z"
-     },
-     {
       "name": "Jack Strand",
       "pos": "QB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Strand (coach's decision) is inactive for Sunday's game against the Browns",
+      "date": "2026-12-27T17:22Z"
+     },
+     {
+      "name": "C.J. Henderson",
+      "pos": "CB",
+      "status": "Out",
+      "type": "out",
+      "detail": "Henderson (ankle) is inactive for Sunday's game against the Buccaneers.",
+      "date": "2026-12-27T17:19Z"
+     },
+     {
+      "name": "Austin Hooper",
+      "pos": "TE",
+      "status": "Out",
+      "type": "out",
+      "detail": "Hooper (coach's decision) is inactive for Sunday's game against the Buccaneers.",
+      "date": "2026-12-27T17:17Z"
+     },
+     {
+      "name": "Cameron Williams",
+      "pos": "OT",
       "status": "Out",
       "type": "out",
       "detail": "inactive",
@@ -6852,31 +6861,23 @@
       "date": "2026-12-27T16:43Z"
      },
      {
-      "name": "C.J. Henderson",
-      "pos": "CB",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:43Z"
-     },
-     {
-      "name": "Austin Hooper",
-      "pos": "TE",
-      "status": "Out",
-      "type": "out",
-      "detail": "inactive",
-      "date": "2026-12-27T16:43Z"
-     },
-     {
       "name": "Billy Bowman Jr.",
       "pos": "CB",
       "status": "Out",
       "type": "out",
       "detail": "inactive",
       "date": "2026-12-27T16:43Z"
+     },
+     {
+      "name": "Jammie Robinson",
+      "pos": "S",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Robinson (wrist) is questionable to return for Sunday's matchup versus the Buccaneers, Tori McElhaney of the Falcons' official site reports.",
+      "date": "2026-12-27T18:41Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   },
   {
@@ -7350,39 +7351,14 @@
     "propLeans": []
    },
    "status": {
-    "state": "STATUS_SCHEDULED",
-    "detail": "12/27 - 4:05 PM EST",
+    "state": "STATUS_IN_PROGRESS",
+    "detail": "5:03 - 1st",
     "score": {
      "away": 0,
      "home": 0
     }
    },
-   "live": {
-    "source": "ESPN/book",
-    "fetchedAt": "2026-12-27T17:03:13.595Z",
-    "ml": {
-     "home": -157,
-     "away": 133,
-     "bestHome": null,
-     "bestAway": null,
-     "openHome": -125,
-     "openAway": 105
-    },
-    "spread": {
-     "homePoint": -3,
-     "homePrice": null,
-     "awayPrice": null
-    },
-    "total": {
-     "point": 51.5,
-     "over": null,
-     "under": null
-    },
-    "winProb": {
-     "away": 0.413,
-     "home": 0.587
-    }
-   },
+   "live": null,
    "scratched": [],
    "liveBoard": [
     {
@@ -7505,28 +7481,68 @@
    "injuryReport": {
     "away": [
      {
-      "name": "Truman Jones",
-      "pos": "DE",
+      "name": "Chandler Zavala",
+      "pos": "G",
       "status": "Out",
       "type": "out",
-      "detail": "Jones (hamstring) has been ruled out for Sunday's Week 16 battle against Las Vegas, Jim Wyatt of the Titans' official site reports.",
-      "date": "2026-12-26T04:08Z"
-     },
-     {
-      "name": "John Franklin-Myers",
-      "pos": "DE",
-      "status": "Out",
-      "type": "out",
-      "detail": "Franklin-Myers (concussion/back) has been ruled out for Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports.",
-      "date": "2026-12-25T22:18Z"
+      "detail": "inactive",
+      "date": "2026-12-27T19:40Z"
      },
      {
       "name": "Carnell Tate",
       "pos": "WR",
       "status": "Out",
       "type": "out",
-      "detail": "Tate (ankle) has been ruled out for Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports.",
-      "date": "2026-12-25T20:04Z"
+      "detail": "inactive",
+      "date": "2026-12-27T19:40Z"
+     },
+     {
+      "name": "Corey Thornton",
+      "pos": "CB",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:40Z"
+     },
+     {
+      "name": "Truman Jones",
+      "pos": "DE",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:40Z"
+     },
+     {
+      "name": "John Franklin-Myers",
+      "pos": "DE",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:40Z"
+     },
+     {
+      "name": "DeMonte Capehart",
+      "pos": "DT",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:40Z"
+     },
+     {
+      "name": "Brandon Crenshaw-Dickson",
+      "pos": "OT",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:40Z"
+     },
+     {
+      "name": "Alontae Taylor",
+      "pos": "CB",
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "questionable",
+      "date": "2026-12-27T20:38Z"
      },
      {
       "name": "James Williams Sr.",
@@ -7563,31 +7579,63 @@
     ],
     "home": [
      {
-      "name": "Jeremy Chinn",
-      "pos": "S",
+      "name": "Maxx Crosby",
+      "pos": "DE",
       "status": "Out",
       "type": "out",
-      "detail": "Chinn (back) is listed as out for Sunday's game versus the Titans.",
-      "date": "2026-12-26T02:57Z"
+      "detail": "Crosby (shoulder) is inactive for Sunday's game against the Titans.",
+      "date": "2026-12-27T19:39Z"
+     },
+     {
+      "name": "Dont'e Thornton Jr.",
+      "pos": "WR",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:38Z"
+     },
+     {
+      "name": "JJ Pegues",
+      "pos": "DT",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:38Z"
+     },
+     {
+      "name": "Darrell Luter Jr.",
+      "pos": "CB",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:38Z"
      },
      {
       "name": "Michael Mayer",
       "pos": "TE",
       "status": "Out",
       "type": "out",
-      "detail": "Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports.",
-      "date": "2026-12-25T23:44Z"
+      "detail": "inactive",
+      "date": "2026-12-27T19:38Z"
      },
      {
-      "name": "Maxx Crosby",
-      "pos": "DE",
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Crosby (shoulder) did not practice Friday and is listed as questionable for Sunday's game versus the Titans.",
-      "date": "2026-12-26T01:20Z"
+      "name": "Thomas Booker IV",
+      "pos": "DT",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:38Z"
+     },
+     {
+      "name": "Jeremy Chinn",
+      "pos": "S",
+      "status": "Out",
+      "type": "out",
+      "detail": "inactive",
+      "date": "2026-12-27T19:38Z"
      }
     ],
-    "fetchedAt": "2026-12-27T17:03:13.917Z"
+    "fetchedAt": "2026-12-27T21:25:59.333Z"
    }
   }
  ],
@@ -8707,45 +8755,45 @@
   }
  ],
  "results": {
-  "gradedAt": "2026-12-27T17:03:14.666Z",
-  "finals": 0,
+  "gradedAt": "2026-12-27T21:26:00.237Z",
+  "finals": 5,
   "games": 10,
   "summary": {
    "all": {
-    "wins": 0,
-    "losses": 0,
+    "wins": 10,
+    "losses": 42,
     "pushes": 0,
-    "pending": 104
+    "pending": 52
    },
    "lockedIn": {
-    "wins": 0,
-    "losses": 0,
+    "wins": 2,
+    "losses": 4,
     "pushes": 0,
-    "pending": 12
+    "pending": 6
    },
    "lean": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "pushes": 0,
-    "pending": 2
+    "pending": 1
    },
    "top3": {
-    "wins": 0,
-    "losses": 0,
+    "wins": 5,
+    "losses": 10,
     "pushes": 0,
-    "pending": 30
+    "pending": 15
    },
    "td2": {
     "wins": 0,
-    "losses": 0,
+    "losses": 15,
     "pushes": 0,
-    "pending": 30
+    "pending": 15
    },
    "value": {
-    "wins": 0,
-    "losses": 0,
+    "wins": 2,
+    "losses": 13,
     "pushes": 0,
-    "pending": 30
+    "pending": 15
    },
    "prop": {
     "wins": 0,
@@ -8754,220 +8802,278 @@
     "pending": 0
    },
    "calibration": {
-    "td2": [],
-    "top3": []
+    "td2": [
+     {
+      "band": "0-8%",
+      "n": 5,
+      "model": 0.066,
+      "actual": 0,
+      "wins": 0
+     },
+     {
+      "band": "8-15%",
+      "n": 6,
+      "model": 0.102,
+      "actual": 0,
+      "wins": 0
+     },
+     {
+      "band": "15-25%",
+      "n": 3,
+      "model": 0.206,
+      "actual": 0,
+      "wins": 0
+     },
+     {
+      "band": "25-100%",
+      "n": 1,
+      "model": 0.319,
+      "actual": 0,
+      "wins": 0
+     }
+    ],
+    "top3": [
+     {
+      "band": "0-40%",
+      "n": 8,
+      "model": 0.353,
+      "actual": 0.25,
+      "wins": 2
+     },
+     {
+      "band": "40-50%",
+      "n": 3,
+      "model": 0.448,
+      "actual": 0.333,
+      "wins": 1
+     },
+     {
+      "band": "50-60%",
+      "n": 3,
+      "model": 0.507,
+      "actual": 0.333,
+      "wins": 1
+     },
+     {
+      "band": "60-100%",
+      "n": 1,
+      "model": 0.613,
+      "actual": 1,
+      "wins": 1
+     }
+    ]
    }
   },
   "items": [
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "atd",
     "label": "Trey McBride ATD +170",
-    "result": "pending",
     "conf": 3,
-    "bucket": "lockedIn"
+    "bucket": "lockedIn",
+    "result": "loss"
    },
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "atd",
     "label": "Travis Etienne Jr. ATD",
-    "result": "pending",
     "est": 0.423,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "atd",
     "label": "Chris Olave ATD",
-    "result": "pending",
     "est": 0.375,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "win"
    },
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "atd",
     "label": "Trey McBride ATD",
-    "result": "pending",
     "est": 0.367,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "td2",
     "label": "Travis Etienne Jr. 2+ TD",
-    "result": "pending",
     "est": 0.10570019180248047,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "td2",
     "label": "Chris Olave 2+ TD",
-    "result": "pending",
     "est": 0.0812477317214152,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "td2",
     "label": "Trey McBride 2+ TD",
-    "result": "pending",
     "est": 0.07753868562157074,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "atd",
     "label": "Audric Estime ATD",
-    "result": "pending",
     "est": 0.303,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "win"
    },
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "atd",
     "label": "Reggie Virgil ATD",
-    "result": "pending",
     "est": 0.187,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "ari-no",
     "gameLabel": "ARI@NO",
-    "final": null,
+    "final": "ARI 16, NO 41",
     "type": "atd",
     "label": "Devaughn Vele ATD",
-    "result": "pending",
     "est": 0.251,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "atd",
     "label": "Chuba Hubbard ATD -190",
-    "result": "pending",
     "conf": 4,
-    "bucket": "lockedIn"
+    "bucket": "lockedIn",
+    "result": "win"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "atd",
     "label": "Tetairoa McMillan ATD +155",
-    "result": "pending",
     "conf": 3,
-    "bucket": "lockedIn"
+    "bucket": "lockedIn",
+    "result": "loss"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "atd",
     "label": "Chuba Hubbard ATD",
-    "result": "pending",
     "est": 0.613,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "win"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "atd",
     "label": "Jaylen Warren ATD",
-    "result": "pending",
     "est": 0.378,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "atd",
     "label": "Tetairoa McMillan ATD",
-    "result": "pending",
     "est": 0.362,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "td2",
     "label": "Chuba Hubbard 2+ TD",
-    "result": "pending",
     "est": 0.31929178220737003,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "td2",
     "label": "Jaylen Warren 2+ TD",
-    "result": "pending",
     "est": 0.08266495415688047,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "td2",
     "label": "Tetairoa McMillan 2+ TD",
-    "result": "pending",
     "est": 0.07527195678337262,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "atd",
     "label": "Roman Wilson ATD",
-    "result": "pending",
     "est": 0.097,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "atd",
     "label": "Max Hurleman ATD",
-    "result": "pending",
     "est": 0.102,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "car-pit",
     "gameLabel": "CAR@PIT",
-    "final": null,
+    "final": "CAR 16, PIT 6",
     "type": "atd",
     "label": "John Metchie III ATD",
-    "result": "pending",
     "est": 0.081,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "cle-bal",
@@ -9172,212 +9278,212 @@
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "atd",
     "label": "Omarion Hampton ATD -125",
-    "result": "pending",
     "conf": 4,
-    "bucket": "lockedIn"
+    "bucket": "lockedIn",
+    "result": "loss"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "atd",
     "label": "Ollie Gordon II ATD +115",
-    "result": "pending",
     "conf": 3,
-    "bucket": "lockedIn"
+    "bucket": "lockedIn",
+    "result": "win"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "atd",
     "label": "Ladd McConkey ATD +150",
-    "result": "pending",
     "conf": 3,
-    "bucket": "lockedIn"
+    "bucket": "lockedIn",
+    "result": "loss"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "atd",
     "label": "Omarion Hampton ATD",
-    "result": "pending",
     "est": 0.51,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "atd",
     "label": "Ollie Gordon II ATD",
-    "result": "pending",
     "est": 0.427,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "win"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "atd",
     "label": "Ladd McConkey ATD",
-    "result": "pending",
     "est": 0.382,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "td2",
     "label": "Omarion Hampton 2+ TD",
-    "result": "pending",
     "est": 0.20859612142205491,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "td2",
     "label": "Ollie Gordon II 2+ TD",
-    "result": "pending",
     "est": 0.1079137408207812,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "td2",
     "label": "Ladd McConkey 2+ TD",
-    "result": "pending",
     "est": 0.08457710429789211,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "atd",
     "label": "Malik Willis ATD",
-    "result": "pending",
     "est": 0.25,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "atd",
     "label": "Kimani Vidal ATD",
-    "result": "pending",
     "est": 0.099,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "lac-mia",
     "gameLabel": "LAC@MIA",
-    "final": null,
+    "final": "LAC 22, MIA 20",
     "type": "atd",
     "label": "Kevin Coleman Jr. ATD",
-    "result": "pending",
     "est": 0.154,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "ne-nyj",
     "gameLabel": "NE@NYJ",
-    "final": null,
+    "final": "NE 0, NYJ 34",
     "type": "atd",
     "label": "Rhamondre Stevenson ATD",
-    "result": "pending",
     "est": 0.502,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "ne-nyj",
     "gameLabel": "NE@NYJ",
-    "final": null,
+    "final": "NE 0, NYJ 34",
     "type": "atd",
     "label": "Braelon Allen ATD",
-    "result": "pending",
     "est": 0.34,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "win"
    },
    {
     "game": "ne-nyj",
     "gameLabel": "NE@NYJ",
-    "final": null,
+    "final": "NE 0, NYJ 34",
     "type": "atd",
     "label": "Breece Hall ATD",
-    "result": "pending",
     "est": 0.333,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "ne-nyj",
     "gameLabel": "NE@NYJ",
-    "final": null,
+    "final": "NE 0, NYJ 34",
     "type": "td2",
     "label": "Rhamondre Stevenson 2+ TD",
-    "result": "pending",
     "est": 0.2012617222527249,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "ne-nyj",
     "gameLabel": "NE@NYJ",
-    "final": null,
+    "final": "NE 0, NYJ 34",
     "type": "td2",
     "label": "Braelon Allen 2+ TD",
-    "result": "pending",
     "est": 0.0657598069853006,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "ne-nyj",
     "gameLabel": "NE@NYJ",
-    "final": null,
+    "final": "NE 0, NYJ 34",
     "type": "td2",
     "label": "Breece Hall 2+ TD",
-    "result": "pending",
     "est": 0.0628881895446356,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "ne-nyj",
     "gameLabel": "NE@NYJ",
-    "final": null,
+    "final": "NE 0, NYJ 34",
     "type": "atd",
     "label": "DeMario Douglas ATD",
-    "result": "pending",
     "est": 0.16,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "ne-nyj",
     "gameLabel": "NE@NYJ",
-    "final": null,
+    "final": "NE 0, NYJ 34",
     "type": "atd",
     "label": "Omar Cooper Jr. ATD",
-    "result": "pending",
     "est": 0.199,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "win"
    },
    {
     "game": "ne-nyj",
     "gameLabel": "NE@NYJ",
-    "final": null,
+    "final": "NE 0, NYJ 34",
     "type": "atd",
     "label": "Romeo Doubs ATD",
-    "result": "pending",
     "est": 0.184,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "nyg-det",
@@ -9602,102 +9708,102 @@
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "side",
     "label": "TB -3",
-    "result": "pending",
     "conf": 2,
-    "bucket": "lean"
+    "bucket": "lean",
+    "result": "win"
    },
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "atd",
     "label": "Sean Tucker ATD",
-    "result": "pending",
     "est": 0.509,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "win"
    },
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "atd",
     "label": "Brian Robinson Jr. ATD",
-    "result": "pending",
     "est": 0.495,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "atd",
     "label": "Kyle Pitts Sr. ATD",
-    "result": "pending",
     "est": 0.29,
-    "bucket": "top3"
+    "bucket": "top3",
+    "result": "loss"
    },
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "td2",
     "label": "Sean Tucker 2+ TD",
-    "result": "pending",
     "est": 0.20767009219694452,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "td2",
     "label": "Brian Robinson Jr. 2+ TD",
-    "result": "pending",
     "est": 0.14998559089807761,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "td2",
     "label": "Kyle Pitts Sr. 2+ TD",
-    "result": "pending",
     "est": 0.046831880647789204,
-    "bucket": "td2"
+    "bucket": "td2",
+    "result": "loss"
    },
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "atd",
     "label": "Jahan Dotson ATD",
-    "result": "pending",
     "est": 0.196,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "atd",
     "label": "Tez Johnson ATD",
-    "result": "pending",
     "est": 0.089,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "tb-atl",
     "gameLabel": "TB@ATL",
-    "final": null,
+    "final": "TB 26, ATL 9",
     "type": "atd",
     "label": "Jam Miller ATD",
-    "result": "pending",
     "est": 0.093,
-    "bucket": "value"
+    "bucket": "value",
+    "result": "loss"
    },
    {
     "game": "ten-lv",
@@ -9803,7 +9909,7 @@
  },
  "record": {
   "season": 2026,
-  "updatedAt": "2026-12-27T17:03:14.669Z",
+  "updatedAt": "2026-12-27T21:26:00.240Z",
   "weeks": [
    {
     "week": 1,
@@ -10473,44 +10579,44 @@
    },
    {
     "week": 16,
-    "finals": 0,
+    "finals": 5,
     "games": 10,
     "summary": {
      "all": {
-      "wins": 0,
-      "losses": 0,
+      "wins": 10,
+      "losses": 42,
       "pushes": 0,
-      "pending": 104
+      "pending": 52
      },
      "lockedIn": {
-      "wins": 0,
-      "losses": 0,
+      "wins": 2,
+      "losses": 4,
       "pushes": 0,
-      "pending": 12
+      "pending": 6
      },
      "lean": {
-      "wins": 0,
+      "wins": 1,
       "losses": 0,
       "pushes": 0,
-      "pending": 2
+      "pending": 1
      },
      "top3": {
-      "wins": 0,
-      "losses": 0,
+      "wins": 5,
+      "losses": 10,
       "pushes": 0,
-      "pending": 30
+      "pending": 15
      },
      "td2": {
       "wins": 0,
-      "losses": 0,
+      "losses": 15,
       "pushes": 0,
-      "pending": 30
+      "pending": 15
      },
      "value": {
-      "wins": 0,
-      "losses": 0,
+      "wins": 2,
+      "losses": 13,
       "pushes": 0,
-      "pending": 30
+      "pending": 15
      },
      "prop": {
       "wins": 0,
@@ -10519,48 +10625,106 @@
       "pending": 0
      },
      "calibration": {
-      "td2": [],
-      "top3": []
+      "td2": [
+       {
+        "band": "0-8%",
+        "n": 5,
+        "model": 0.066,
+        "actual": 0,
+        "wins": 0
+       },
+       {
+        "band": "8-15%",
+        "n": 6,
+        "model": 0.102,
+        "actual": 0,
+        "wins": 0
+       },
+       {
+        "band": "15-25%",
+        "n": 3,
+        "model": 0.206,
+        "actual": 0,
+        "wins": 0
+       },
+       {
+        "band": "25-100%",
+        "n": 1,
+        "model": 0.319,
+        "actual": 0,
+        "wins": 0
+       }
+      ],
+      "top3": [
+       {
+        "band": "0-40%",
+        "n": 8,
+        "model": 0.353,
+        "actual": 0.25,
+        "wins": 2
+       },
+       {
+        "band": "40-50%",
+        "n": 3,
+        "model": 0.448,
+        "actual": 0.333,
+        "wins": 1
+       },
+       {
+        "band": "50-60%",
+        "n": 3,
+        "model": 0.507,
+        "actual": 0.333,
+        "wins": 1
+       },
+       {
+        "band": "60-100%",
+        "n": 1,
+        "model": 0.613,
+        "actual": 1,
+        "wins": 1
+       }
+      ]
      }
     }
    }
   ],
   "season_totals": {
    "all": {
-    "wins": 402,
-    "losses": 816,
+    "wins": 412,
+    "losses": 858,
     "pushes": 4,
-    "pending": 104
+    "pending": 52
    },
    "lockedIn": {
-    "wins": 27,
-    "losses": 38,
+    "wins": 29,
+    "losses": 42,
     "pushes": 1,
-    "pending": 12
+    "pending": 6
    },
    "lean": {
-    "wins": 78,
+    "wins": 79,
     "losses": 81,
     "pushes": 3,
-    "pending": 2
+    "pending": 1
    },
    "top3": {
-    "wins": 108,
-    "losses": 162,
+    "wins": 113,
+    "losses": 172,
     "pushes": 0,
-    "pending": 30
+    "pending": 15
    },
    "td2": {
     "wins": 34,
-    "losses": 236,
+    "losses": 251,
     "pushes": 0,
-    "pending": 30
+    "pending": 15
    },
    "value": {
-    "wins": 41,
-    "losses": 179,
+    "wins": 43,
+    "losses": 192,
     "pushes": 0,
-    "pending": 30
+    "pending": 15
    },
    "prop": {
     "wins": 114,
@@ -10571,7 +10735,7 @@
   }
  },
  "parlays": {
-  "builtAt": "2026-12-27T17:03:14.835Z",
+  "builtAt": "2026-12-27T21:26:00.320Z",
   "books": [
    "FD",
    "DK",
@@ -10584,376 +10748,13 @@
     "key": "anytime",
     "title": "Anytime TD parlays",
     "note": "Cross-game, one scorer per game, ranked by expected value.",
-    "parlays": [
-     {
-      "rank": 1,
-      "legs": [
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Audric Estime anytime TD",
-        "player": "Audric Estime",
-        "team": "NO",
-        "pos": "RB",
-        "game": "ari-no",
-        "gameLabel": "ARI@NO",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.303,
-        "price": 255,
-        "book": "DK",
-        "implied": 0.282,
-        "edge": 0.021,
-        "why": "4 touchdowns in 7 games, 9.3 carries a game. NO is priced for 26 points. Our read is 30% (fair +230) and +255 needs 28.2%: 2 points better than the price."
-       },
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Derrick Henry anytime TD",
-        "player": "Derrick Henry",
-        "team": "BAL",
-        "pos": "RB",
-        "game": "cle-bal",
-        "gameLabel": "CLE@BAL",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.584,
-        "price": -145,
-        "book": "DK",
-        "implied": 0.592,
-        "edge": -0.008,
-        "why": "14 touchdowns in 14 games, 17.4 carries a game, 2.4 targets a game. BAL is priced for 22.75 points. Our read is 58% (fair -140) and -145 needs 59.2%: 1 point short of the price."
-       }
-      ],
-      "decimal": 5.998,
-      "price": 500,
-      "prob": 0.177,
-      "ev": 0.061,
-      "why": "Model 18% vs 17% implied at +500. Audric Estime: 30% model, +255 DK; Derrick Henry: 58% model, -145 DK.",
-      "score": 0.026
-     },
-     {
-      "rank": 2,
-      "legs": [
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Audric Estime anytime TD",
-        "player": "Audric Estime",
-        "team": "NO",
-        "pos": "RB",
-        "game": "ari-no",
-        "gameLabel": "ARI@NO",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.303,
-        "price": 255,
-        "book": "DK",
-        "implied": 0.282,
-        "edge": 0.021,
-        "why": "4 touchdowns in 7 games, 9.3 carries a game. NO is priced for 26 points. Our read is 30% (fair +230) and +255 needs 28.2%: 2 points better than the price."
-       },
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Kenneth Walker III anytime TD",
-        "player": "Kenneth Walker III",
-        "team": "KC",
-        "pos": "RB",
-        "game": "sf-kc",
-        "gameLabel": "SF@KC",
-        "kickoff": "2026-12-27T21:25Z",
-        "prob": 0.613,
-        "price": -175,
-        "book": "FD",
-        "implied": 0.636,
-        "edge": -0.023,
-        "why": "14 touchdowns in 11 games, 20.3 carries a game, 4.1 targets a game. KC is priced for 22.5 points. Our read is 61% (fair -158) and -175 needs 63.6%: 2 points short of the price."
-       }
-      ],
-      "decimal": 5.579,
-      "price": 458,
-      "prob": 0.186,
-      "ev": 0.036,
-      "why": "Model 19% vs 18% implied at +458. Audric Estime: 30% model, +255 DK; Kenneth Walker III: 61% model, -175 FD.",
-      "score": 0.016
-     },
-     {
-      "rank": 3,
-      "legs": [
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Trey McBride anytime TD",
-        "player": "Trey McBride",
-        "team": "ARI",
-        "pos": "TE",
-        "game": "ari-no",
-        "gameLabel": "ARI@NO",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.367,
-        "price": 170,
-        "book": "FD",
-        "implied": 0.37,
-        "edge": -0.003,
-        "why": "7 touchdowns in 14 games, 9.6 targets a game. ARI is priced for 18.5 points. Our read is 37% (fair +172) and +170 needs 37.0%: about fair."
-       },
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Derrick Henry anytime TD",
-        "player": "Derrick Henry",
-        "team": "BAL",
-        "pos": "RB",
-        "game": "cle-bal",
-        "gameLabel": "CLE@BAL",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.584,
-        "price": -145,
-        "book": "DK",
-        "implied": 0.592,
-        "edge": -0.008,
-        "why": "14 touchdowns in 14 games, 17.4 carries a game, 2.4 targets a game. BAL is priced for 22.75 points. Our read is 58% (fair -140) and -145 needs 59.2%: 1 point short of the price."
-       }
-      ],
-      "decimal": 4.562,
-      "price": 356,
-      "prob": 0.214,
-      "ev": -0.022,
-      "why": "Model 21% vs 22% implied at +356. Trey McBride: 37% model, +170 FD; Derrick Henry: 58% model, -145 DK.",
-      "score": -0.01
-     },
-     {
-      "rank": 4,
-      "legs": [
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Trey McBride anytime TD",
-        "player": "Trey McBride",
-        "team": "ARI",
-        "pos": "TE",
-        "game": "ari-no",
-        "gameLabel": "ARI@NO",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.367,
-        "price": 170,
-        "book": "FD",
-        "implied": 0.37,
-        "edge": -0.003,
-        "why": "7 touchdowns in 14 games, 9.6 targets a game. ARI is priced for 18.5 points. Our read is 37% (fair +172) and +170 needs 37.0%: about fair."
-       },
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Zay Flowers anytime TD",
-        "player": "Zay Flowers",
-        "team": "BAL",
-        "pos": "WR",
-        "game": "cle-bal",
-        "gameLabel": "CLE@BAL",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.335,
-        "price": 185,
-        "book": "DK",
-        "implied": 0.351,
-        "edge": -0.016,
-        "why": "5 touchdowns in 13 games, 8.5 targets a game. BAL is priced for 22.75 points. Our read is 34% (fair +199) and +185 needs 35.1%: 2 points short of the price."
-       }
-      ],
-      "decimal": 7.695,
-      "price": 670,
-      "prob": 0.123,
-      "ev": -0.054,
-      "why": "Model 12% vs 13% implied at +670. Trey McBride: 37% model, +170 FD; Zay Flowers: 34% model, +185 DK.",
-      "score": -0.019
-     },
-     {
-      "rank": 5,
-      "legs": [
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Zay Flowers anytime TD",
-        "player": "Zay Flowers",
-        "team": "BAL",
-        "pos": "WR",
-        "game": "cle-bal",
-        "gameLabel": "CLE@BAL",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.335,
-        "price": 185,
-        "book": "DK",
-        "implied": 0.351,
-        "edge": -0.016,
-        "why": "5 touchdowns in 13 games, 8.5 targets a game. BAL is priced for 22.75 points. Our read is 34% (fair +199) and +185 needs 35.1%: 2 points short of the price."
-       },
-       {
-        "type": "atd",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Ladd McConkey anytime TD",
-        "player": "Ladd McConkey",
-        "team": "LAC",
-        "pos": "WR",
-        "game": "lac-mia",
-        "gameLabel": "LAC@MIA",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.382,
-        "price": 150,
-        "book": "FD",
-        "implied": 0.4,
-        "edge": -0.018,
-        "why": "4 touchdowns in 11 games, 5.4 targets a game. LAC is priced for 23.5 points. Our read is 38% (fair +162) and +150 needs 40.0%: 2 points short of the price."
-       }
-      ],
-      "decimal": 7.125,
-      "price": 613,
-      "prob": 0.128,
-      "ev": -0.088,
-      "why": "Model 13% vs 14% implied at +613. Zay Flowers: 34% model, +185 DK; Ladd McConkey: 38% model, +150 FD.",
-      "score": -0.031
-     }
-    ]
+    "parlays": []
    },
    {
     "key": "twoPlus",
     "title": "2+ TD props",
     "note": "Model probability and fair price. No 2+ TD market pulled yet: confirm the FD/DK price before betting.",
-    "parlays": [
-     {
-      "legs": [
-       {
-        "type": "td2",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Kenneth Walker III 2+ TDs",
-        "player": "Kenneth Walker III",
-        "team": "KC",
-        "pos": "RB",
-        "game": "sf-kc",
-        "gameLabel": "SF@KC",
-        "kickoff": "2026-12-27T21:25Z",
-        "prob": 0.319,
-        "price": null,
-        "book": "check FD/DK",
-        "why": "14 touchdowns in 11 games, 20.3 carries a game, 4.1 targets a game. KC is priced for 22.5 points. Our read is 61% (fair -158) and -175 needs 63.6%: 2 points short of the price."
-       }
-      ],
-      "price": null,
-      "decimal": null,
-      "prob": 0.319,
-      "fairPrice": 213,
-      "minPrice": 229,
-      "ev": null,
-      "why": "61% anytime estimate gives 32% for two or more (Poisson, bell-cow adjusted). Fair +213; play at +229 or better on FD/DK. 14 touchdowns in 11 games, 20.3 carries a game, 4.1 targets a game. KC is priced for 22.5 points. Our read is 61% (fair -158) and -175 needs 63.6%: 2 points short of the price.",
-      "rank": 1
-     },
-     {
-      "legs": [
-       {
-        "type": "td2",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Derrick Henry 2+ TDs",
-        "player": "Derrick Henry",
-        "team": "BAL",
-        "pos": "RB",
-        "game": "cle-bal",
-        "gameLabel": "CLE@BAL",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.285,
-        "price": null,
-        "book": "check FD/DK",
-        "why": "14 touchdowns in 14 games, 17.4 carries a game, 2.4 targets a game. BAL is priced for 22.75 points. Our read is 58% (fair -140) and -145 needs 59.2%: 1 point short of the price."
-       }
-      ],
-      "price": null,
-      "decimal": null,
-      "prob": 0.285,
-      "fairPrice": 251,
-      "minPrice": 268,
-      "ev": null,
-      "why": "58% anytime estimate gives 28% for two or more (Poisson, bell-cow adjusted). Fair +251; play at +268 or better on FD/DK. 14 touchdowns in 14 games, 17.4 carries a game, 2.4 targets a game. BAL is priced for 22.75 points. Our read is 58% (fair -140) and -145 needs 59.2%: 1 point short of the price.",
-      "rank": 2
-     },
-     {
-      "legs": [
-       {
-        "type": "td2",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "George Kittle 2+ TDs",
-        "player": "George Kittle",
-        "team": "SF",
-        "pos": "TE",
-        "game": "sf-kc",
-        "gameLabel": "SF@KC",
-        "kickoff": "2026-12-27T21:25Z",
-        "prob": 0.112,
-        "price": null,
-        "book": "check FD/DK",
-        "why": "11 touchdowns in 14 games, 6.2 targets a game. SF is priced for 25 points. Our read is 43% (fair +130) and +120 needs 45.5%: 2 points short of the price."
-       }
-      ],
-      "price": null,
-      "decimal": null,
-      "prob": 0.112,
-      "fairPrice": 793,
-      "minPrice": 838,
-      "ev": null,
-      "why": "43% anytime estimate gives 11% for two or more (Poisson). Fair +793; play at +838 or better on FD/DK. 11 touchdowns in 14 games, 6.2 targets a game. SF is priced for 25 points. Our read is 43% (fair +130) and +120 needs 45.5%: 2 points short of the price.",
-      "rank": 3
-     },
-     {
-      "legs": [
-       {
-        "type": "td2",
-        "td2": null,
-        "prob2": null,
-        "status": null,
-        "label": "Ladd McConkey 2+ TDs",
-        "player": "Ladd McConkey",
-        "team": "LAC",
-        "pos": "WR",
-        "game": "lac-mia",
-        "gameLabel": "LAC@MIA",
-        "kickoff": "2026-12-27T18:00Z",
-        "prob": 0.085,
-        "price": null,
-        "book": "check FD/DK",
-        "why": "4 touchdowns in 11 games, 5.4 targets a game. LAC is priced for 23.5 points. Our read is 38% (fair +162) and +150 needs 40.0%: 2 points short of the price."
-       }
-      ],
-      "price": null,
-      "decimal": null,
-      "prob": 0.085,
-      "fairPrice": 1076,
-      "minPrice": 1135,
-      "ev": null,
-      "why": "38% anytime estimate gives 9% for two or more (Poisson). Fair +1076; play at +1135 or better on FD/DK. 4 touchdowns in 11 games, 5.4 targets a game. LAC is priced for 23.5 points. Our read is 38% (fair +162) and +150 needs 40.0%: 2 points short of the price.",
-      "rank": 4
-     }
-    ]
+    "parlays": []
    },
    {
     "key": "sides",
@@ -11014,39 +10815,14 @@
   ]
  },
  "topTen": {
-  "builtAt": "2026-12-27T17:03:14.836Z",
+  "builtAt": "2026-12-27T21:26:00.321Z",
   "note": "Sides, totals and moneylines are priced from the projected score with the simulator’s spreads (13.4 margin, 10.6 total). Touchdown lists use the desk’s role-built estimates. Prop leans are not graded by a probability and are listed by kickoff.",
   "categories": [
    {
     "key": "sides",
     "title": "Spreads",
     "blurb": "Ranked by desk confidence, then the projection’s cover rate.",
-    "plays": [
-     {
-      "game": "tb-atl",
-      "gameLabel": "TB@ATL",
-      "kickoff": "2026-12-27T18:00Z",
-      "bet": "TB -3",
-      "price": -110,
-      "prob": 0.559,
-      "implied": 0.524,
-      "edge": 0.036,
-      "conf": 2,
-      "why": "The projection is TB 23, ATL 18: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (25% ATL). That moves the margin 1.5 points toward TB, a lean and not a strong play. Season numbers include players who are out today: Bucky Irving (TB RB), Bijan Robinson (ATL RB), Drake London (ATL WR)."
-     },
-     {
-      "game": "ten-lv",
-      "gameLabel": "TEN@LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "bet": "TEN +3",
-      "price": -110,
-      "prob": 0.53,
-      "implied": 0.524,
-      "edge": 0.006,
-      "conf": 1,
-      "why": "The projection is TEN 25, LV 27: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (46% LV). That moves the margin 1.1 points toward TEN, a lean and not a strong play. Season numbers include players who are out today: Carnell Tate (TEN WR), Wan'Dale Robinson (TEN WR), Michael Mayer (LV TE)."
-     }
-    ]
+    "plays": []
    },
    {
     "key": "totals",
@@ -11060,18 +10836,6 @@
     "blurb": "Most likely winners by the projected score.",
     "plays": [
      {
-      "game": "ari-no",
-      "gameLabel": "ARI@NO",
-      "kickoff": "2026-12-27T18:00Z",
-      "bet": "NO ML",
-      "price": -349,
-      "prob": 0.725,
-      "implied": 0.747,
-      "edge": -0.022,
-      "conf": null,
-      "why": "Projected ARI 18, NO 26."
-     },
-     {
       "game": "nyg-det",
       "gameLabel": "NYG@DET",
       "kickoff": "2026-12-29T01:15Z",
@@ -11084,100 +10848,16 @@
       "why": "Projected NYG 22, DET 29."
      },
      {
-      "game": "tb-atl",
-      "gameLabel": "TB@ATL",
-      "kickoff": "2026-12-27T18:00Z",
-      "bet": "TB ML",
-      "price": -177,
-      "prob": 0.645,
-      "implied": 0.614,
-      "edge": 0.031,
-      "conf": null,
-      "why": "Projected TB 23, ATL 18."
-     },
-     {
-      "game": "car-pit",
-      "gameLabel": "CAR@PIT",
-      "kickoff": "2026-12-27T18:00Z",
-      "bet": "CAR ML",
-      "price": -177,
-      "prob": 0.617,
-      "implied": 0.614,
-      "edge": 0.003,
-      "conf": null,
-      "why": "Projected CAR 23, PIT 19."
-     },
-     {
-      "game": "lac-mia",
-      "gameLabel": "LAC@MIA",
-      "kickoff": "2026-12-27T18:00Z",
-      "bet": "LAC ML",
-      "price": -227,
-      "prob": 0.617,
-      "implied": 0.667,
-      "edge": -0.05,
-      "conf": null,
-      "why": "Projected LAC 23, MIA 19."
-     },
-     {
       "game": "jax-dal",
       "gameLabel": "JAX@DAL",
       "kickoff": "2026-12-28T01:20Z",
       "bet": "JAX ML",
-      "price": -177,
+      "price": -174,
       "prob": 0.589,
       "implied": 0.614,
       "edge": -0.025,
       "conf": null,
       "why": "Projected JAX 29, DAL 26."
-     },
-     {
-      "game": "sf-kc",
-      "gameLabel": "SF@KC",
-      "kickoff": "2026-12-27T21:25Z",
-      "bet": "SF ML",
-      "price": -150,
-      "prob": 0.589,
-      "implied": 0.577,
-      "edge": 0.012,
-      "conf": null,
-      "why": "Projected SF 25, KC 22."
-     },
-     {
-      "game": "cle-bal",
-      "gameLabel": "CLE@BAL",
-      "kickoff": "2026-12-27T18:00Z",
-      "bet": "BAL ML",
-      "price": -158,
-      "prob": 0.559,
-      "implied": 0.588,
-      "edge": -0.029,
-      "conf": null,
-      "why": "Projected CLE 20, BAL 22."
-     },
-     {
-      "game": "ne-nyj",
-      "gameLabel": "NE@NYJ",
-      "kickoff": "2026-12-27T18:00Z",
-      "bet": "NYJ ML",
-      "price": -128,
-      "prob": 0.559,
-      "implied": 0.539,
-      "edge": 0.02,
-      "conf": null,
-      "why": "Projected NE 20, NYJ 22."
-     },
-     {
-      "game": "ten-lv",
-      "gameLabel": "TEN@LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "bet": "LV ML",
-      "price": -157,
-      "prob": 0.559,
-      "implied": 0.587,
-      "edge": -0.028,
-      "conf": null,
-      "why": "Projected TEN 25, LV 27."
      }
     ]
    },
@@ -11204,40 +10884,6 @@
       "bet": "Jahmyr Gibbs anytime TD"
      },
      {
-      "game": "car-pit",
-      "gameLabel": "CAR@PIT",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Chuba Hubbard",
-      "team": "CAR",
-      "pos": "RB",
-      "price": -190,
-      "priceNote": null,
-      "prob": 0.613,
-      "implied": 0.655,
-      "edge": -0.042,
-      "est2": 0.246,
-      "price2": null,
-      "why": "19 touchdowns in 14 games, 19.6 carries a game, 3.9 targets a game. CAR is priced for 22.75 points. Our read is 61% (fair -158) and -190 needs 65.5%: 4 points short of the price.",
-      "bet": "Chuba Hubbard anytime TD"
-     },
-     {
-      "game": "sf-kc",
-      "gameLabel": "SF@KC",
-      "kickoff": "2026-12-27T21:25Z",
-      "name": "Kenneth Walker III",
-      "team": "KC",
-      "pos": "RB",
-      "price": -175,
-      "priceNote": null,
-      "prob": 0.613,
-      "implied": 0.636,
-      "edge": -0.023,
-      "est2": 0.246,
-      "price2": null,
-      "why": "14 touchdowns in 11 games, 20.3 carries a game, 4.1 targets a game. KC is priced for 22.5 points. Our read is 61% (fair -158) and -175 needs 63.6%: 2 points short of the price.",
-      "bet": "Kenneth Walker III anytime TD"
-     },
-     {
       "game": "jax-dal",
       "gameLabel": "JAX@DAL",
       "kickoff": "2026-12-28T01:20Z",
@@ -11253,57 +10899,6 @@
       "price2": null,
       "why": "15 touchdowns in 14 games, 17.6 carries a game, 3.0 targets a game. DAL is priced for 26.25 points. Our read is 60% (fair -150) and -205 needs 67.2%: 7 points short, so he is a likely scorer but a poor price.",
       "bet": "Javonte Williams anytime TD"
-     },
-     {
-      "game": "sf-kc",
-      "gameLabel": "SF@KC",
-      "kickoff": "2026-12-27T21:25Z",
-      "name": "Christian McCaffrey",
-      "team": "SF",
-      "pos": "RB",
-      "price": -170,
-      "priceNote": null,
-      "prob": 0.598,
-      "implied": 0.63,
-      "edge": -0.032,
-      "est2": 0.232,
-      "price2": null,
-      "why": "17 touchdowns in 14 games, 13.3 carries a game, 5.5 targets a game. SF is priced for 25 points. Our read is 60% (fair -149) and -170 needs 63.0%: 3 points short of the price.",
-      "bet": "Christian McCaffrey anytime TD"
-     },
-     {
-      "game": "ten-lv",
-      "gameLabel": "TEN@LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "name": "Tony Pollard",
-      "team": "TEN",
-      "pos": "RB",
-      "price": -200,
-      "priceNote": null,
-      "prob": 0.593,
-      "implied": 0.667,
-      "edge": -0.074,
-      "est2": 0.227,
-      "price2": null,
-      "why": "9 touchdowns in 14 games, 18.8 carries a game, 3.2 targets a game. TEN is priced for 24.25 points. Our read is 59% (fair -146) and -200 needs 66.7%: 7 points short, so he is a likely scorer but a poor price.",
-      "bet": "Tony Pollard anytime TD"
-     },
-     {
-      "game": "cle-bal",
-      "gameLabel": "CLE@BAL",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Derrick Henry",
-      "team": "BAL",
-      "pos": "RB",
-      "price": -145,
-      "priceNote": null,
-      "prob": 0.584,
-      "implied": 0.592,
-      "edge": -0.008,
-      "est2": 0.219,
-      "price2": null,
-      "why": "14 touchdowns in 14 games, 17.4 carries a game, 2.4 targets a game. BAL is priced for 22.75 points. Our read is 58% (fair -140) and -145 needs 59.2%: 1 point short of the price.",
-      "bet": "Derrick Henry anytime TD"
      },
      {
       "game": "jax-dal",
@@ -11323,38 +10918,123 @@
       "bet": "Bhayshul Tuten anytime TD"
      },
      {
-      "game": "ten-lv",
-      "gameLabel": "TEN@LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "name": "Ashton Jeanty",
-      "team": "LV",
-      "pos": "RB",
-      "price": -175,
-      "priceNote": null,
-      "prob": 0.538,
-      "implied": 0.636,
-      "edge": -0.098,
-      "est2": 0.181,
-      "price2": null,
-      "why": "6 touchdowns in 14 games, 12.8 carries a game, 6.0 targets a game. LV is priced for 27.25 points. Our read is 54% (fair -116) and -175 needs 63.6%: 10 points short, so he is a likely scorer but a poor price.",
-      "bet": "Ashton Jeanty anytime TD"
-     },
-     {
-      "game": "lac-mia",
-      "gameLabel": "LAC@MIA",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Omarion Hampton",
-      "team": "LAC",
-      "pos": "RB",
-      "price": -125,
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Amon-Ra St. Brown",
+      "team": "DET",
+      "pos": "WR",
+      "price": -130,
       "priceNote": null,
       "prob": 0.51,
-      "implied": 0.556,
-      "edge": -0.046,
+      "implied": 0.565,
+      "edge": -0.055,
       "est2": 0.16,
       "price2": null,
-      "why": "6 touchdowns in 14 games, 14.6 carries a game, 1.7 targets a game. LAC is priced for 23.5 points. Our read is 51% (fair -104) and -125 needs 55.6%: 5 points short of the price.",
-      "bet": "Omarion Hampton anytime TD"
+      "why": "9 touchdowns in 14 games, 9.4 targets a game. DET is priced for 28.25 points. Our read is 51% (fair -104) and -130 needs 56.5%: 6 points short, so he is a likely scorer but a poor price. Listed questionable, so check inactives.",
+      "bet": "Amon-Ra St. Brown anytime TD"
+     },
+     {
+      "game": "jax-dal",
+      "gameLabel": "JAX@DAL",
+      "kickoff": "2026-12-28T01:20Z",
+      "name": "CeeDee Lamb",
+      "team": "DAL",
+      "pos": "WR",
+      "price": -120,
+      "priceNote": null,
+      "prob": 0.473,
+      "implied": 0.545,
+      "edge": -0.072,
+      "est2": 0.135,
+      "price2": null,
+      "why": "10 touchdowns in 14 games, 11.3 targets a game. DAL is priced for 26.25 points. Our read is 47% (fair +111) and -120 needs 54.5%: 7 points short, so he is a likely scorer but a poor price.",
+      "bet": "CeeDee Lamb anytime TD"
+     },
+     {
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Cam Skattebo",
+      "team": "NYG",
+      "pos": "RB",
+      "price": 130,
+      "priceNote": null,
+      "prob": 0.378,
+      "implied": 0.435,
+      "edge": -0.057,
+      "est2": 0.083,
+      "price2": null,
+      "why": "5 touchdowns in 12 games, 14.3 carries a game, 2.3 targets a game. NYG is priced for 22.25 points. Our read is 38% (fair +165) and +130 needs 43.5%: 6 points short, so he is a likely scorer but a poor price.",
+      "bet": "Cam Skattebo anytime TD"
+     },
+     {
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Tyrone Tracy Jr.",
+      "team": "NYG",
+      "pos": "RB",
+      "price": 370,
+      "priceNote": null,
+      "prob": 0.222,
+      "implied": 0.213,
+      "edge": 0.009,
+      "est2": 0.027,
+      "price2": null,
+      "why": "4 touchdowns in 9 games, 3.9 carries a game. NYG is priced for 22.25 points. Our read is 22% (fair +350) and +370 needs 21.3%: 1 point better than the price.",
+      "bet": "Tyrone Tracy Jr. anytime TD"
+     },
+     {
+      "game": "jax-dal",
+      "gameLabel": "JAX@DAL",
+      "kickoff": "2026-12-28T01:20Z",
+      "name": "Dak Prescott",
+      "team": "DAL",
+      "pos": "QB",
+      "price": 475,
+      "priceNote": null,
+      "prob": 0.189,
+      "implied": 0.174,
+      "edge": 0.015,
+      "est2": 0.019,
+      "price2": null,
+      "why": "6 touchdowns in 14 games, 3.3 carries a game. DAL is priced for 26.25 points. Our read is 19% (fair +429) and +475 needs 17.4%: 2 points better than the price.",
+      "bet": "Dak Prescott anytime TD"
+     },
+     {
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Isiah Pacheco",
+      "team": "DET",
+      "pos": "RB",
+      "price": 700,
+      "priceNote": null,
+      "prob": 0.129,
+      "implied": 0.125,
+      "edge": 0.004,
+      "est2": 0.009,
+      "price2": null,
+      "why": "0 touchdowns in 1 games, 15.0 carries a game. DET is priced for 28.25 points. Our read is 13% (fair +675) and +700 needs 12.5%: about fair. Listed questionable, so check inactives.",
+      "bet": "Isiah Pacheco anytime TD"
+     },
+     {
+      "game": "jax-dal",
+      "gameLabel": "JAX@DAL",
+      "kickoff": "2026-12-28T01:20Z",
+      "name": "CJ Williams",
+      "team": "JAX",
+      "pos": "WR",
+      "price": 850,
+      "priceNote": null,
+      "prob": 0.105,
+      "implied": 0.105,
+      "edge": 0,
+      "est2": 0.006,
+      "price2": null,
+      "why": "0 touchdowns in 3 games. JAX is priced for 29.25 points. Our read is 11% (fair +852) and +850 needs 10.5%: about fair.",
+      "bet": "CJ Williams anytime TD"
      }
     ]
    },
@@ -11364,174 +11044,72 @@
     "blurb": "Biggest gap between our number and the price.",
     "plays": [
      {
-      "game": "lac-mia",
-      "gameLabel": "LAC@MIA",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Malik Willis",
-      "team": "MIA",
+      "game": "jax-dal",
+      "gameLabel": "JAX@DAL",
+      "kickoff": "2026-12-28T01:20Z",
+      "name": "Dak Prescott",
+      "team": "DAL",
       "pos": "QB",
-      "price": 360,
+      "price": 475,
       "priceNote": null,
-      "prob": 0.25,
-      "implied": 0.217,
-      "edge": 0.033,
-      "est2": 0.034,
-      "price2": null,
-      "why": "3 touchdowns in 9 games, 4.8 carries a game. MIA is priced for 19 points. Our read is 25% (fair +300) and +360 needs 21.7%: 3 points better than the price.",
-      "bet": "Malik Willis anytime TD"
-     },
-     {
-      "game": "ne-nyj",
-      "gameLabel": "NE@NYJ",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "DeMario Douglas",
-      "team": "NE",
-      "pos": "WR",
-      "price": 650,
-      "priceNote": null,
-      "prob": 0.16,
-      "implied": 0.133,
-      "edge": 0.027,
-      "est2": 0.014,
-      "price2": null,
-      "why": "4 touchdowns in 14 games, 4.6 targets a game. NE is priced for 19.5 points. Our read is 16% (fair +525) and +650 needs 13.3%: 3 points better than the price.",
-      "bet": "DeMario Douglas anytime TD"
-     },
-     {
-      "game": "cle-bal",
-      "gameLabel": "CLE@BAL",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Raheim Sanders",
-      "team": "CLE",
-      "pos": "RB",
-      "price": 850,
-      "priceNote": null,
-      "prob": 0.128,
-      "implied": 0.105,
-      "edge": 0.023,
-      "est2": 0.009,
-      "price2": null,
-      "why": "3 touchdowns in 9 games, 5.3 carries a game, 1.7 targets a game. CLE is priced for 19.75 points. Our read is 13% (fair +681) and +850 needs 10.5%: 2 points better than the price.",
-      "bet": "Raheim Sanders anytime TD"
-     },
-     {
-      "game": "lac-mia",
-      "gameLabel": "LAC@MIA",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Kimani Vidal",
-      "team": "LAC",
-      "pos": "RB",
-      "price": 1200,
-      "priceNote": null,
-      "prob": 0.099,
-      "implied": 0.077,
-      "edge": 0.022,
-      "est2": 0.005,
-      "price2": null,
-      "why": "2 touchdowns in 11 games, 4.5 carries a game, 2.3 targets a game. LAC is priced for 23.5 points. Our read is 10% (fair +910) and +1200 needs 7.7%: 2 points better than the price.",
-      "bet": "Kimani Vidal anytime TD"
-     },
-     {
-      "game": "sf-kc",
-      "gameLabel": "SF@KC",
-      "kickoff": "2026-12-27T21:25Z",
-      "name": "Kyle Juszczyk",
-      "team": "SF",
-      "pos": "FB",
-      "price": 900,
-      "priceNote": null,
-      "prob": 0.122,
-      "implied": 0.1,
-      "edge": 0.022,
-      "est2": 0.008,
-      "price2": null,
-      "why": "4 touchdowns in 13 games. SF is priced for 25 points. Our read is 12% (fair +720) and +900 needs 10.0%: 2 points better than the price.",
-      "bet": "Kyle Juszczyk anytime TD"
-     },
-     {
-      "game": "ari-no",
-      "gameLabel": "ARI@NO",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Audric Estime",
-      "team": "NO",
-      "pos": "RB",
-      "price": 255,
-      "priceNote": null,
-      "prob": 0.303,
-      "implied": 0.282,
-      "edge": 0.021,
-      "est2": 0.051,
-      "price2": null,
-      "why": "4 touchdowns in 7 games, 9.3 carries a game. NO is priced for 26 points. Our read is 30% (fair +230) and +255 needs 28.2%: 2 points better than the price.",
-      "bet": "Audric Estime anytime TD"
-     },
-     {
-      "game": "lac-mia",
-      "gameLabel": "LAC@MIA",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Kevin Coleman Jr.",
-      "team": "MIA",
-      "pos": "WR",
-      "price": 650,
-      "priceNote": null,
-      "prob": 0.154,
-      "implied": 0.133,
-      "edge": 0.021,
-      "est2": 0.013,
-      "price2": null,
-      "why": "3 touchdowns in 14 games, 2.9 targets a game. MIA is priced for 19 points. Our read is 15% (fair +549) and +650 needs 13.3%: 2 points better than the price.",
-      "bet": "Kevin Coleman Jr. anytime TD"
-     },
-     {
-      "game": "ari-no",
-      "gameLabel": "ARI@NO",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Reggie Virgil",
-      "team": "ARI",
-      "pos": "WR",
-      "price": 500,
-      "priceNote": null,
-      "prob": 0.187,
-      "implied": 0.167,
-      "edge": 0.02,
+      "prob": 0.189,
+      "implied": 0.174,
+      "edge": 0.015,
       "est2": 0.019,
       "price2": null,
-      "why": "3 touchdowns in 10 games, 2.4 targets a game. ARI is priced for 18.5 points. Our read is 19% (fair +435) and +500 needs 16.7%: 2 points better than the price.",
-      "bet": "Reggie Virgil anytime TD"
+      "why": "6 touchdowns in 14 games, 3.3 carries a game. DAL is priced for 26.25 points. Our read is 19% (fair +429) and +475 needs 17.4%: 2 points better than the price.",
+      "bet": "Dak Prescott anytime TD"
      },
      {
-      "game": "ne-nyj",
-      "gameLabel": "NE@NYJ",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Omar Cooper Jr.",
-      "team": "NYJ",
-      "pos": "WR",
-      "price": 460,
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Tyrone Tracy Jr.",
+      "team": "NYG",
+      "pos": "RB",
+      "price": 370,
       "priceNote": null,
-      "prob": 0.199,
-      "implied": 0.179,
-      "edge": 0.02,
-      "est2": 0.021,
+      "prob": 0.222,
+      "implied": 0.213,
+      "edge": 0.009,
+      "est2": 0.027,
       "price2": null,
-      "why": "2 touchdowns in 8 games, 3.8 targets a game. NYJ is priced for 22 points. Our read is 20% (fair +403) and +460 needs 17.9%: 2 points better than the price.",
-      "bet": "Omar Cooper Jr. anytime TD"
+      "why": "4 touchdowns in 9 games, 3.9 carries a game. NYG is priced for 22.25 points. Our read is 22% (fair +350) and +370 needs 21.3%: 1 point better than the price.",
+      "bet": "Tyrone Tracy Jr. anytime TD"
      },
      {
-      "game": "ari-no",
-      "gameLabel": "ARI@NO",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Devaughn Vele",
-      "team": "NO",
-      "pos": "WR",
-      "price": 330,
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Jared Goff",
+      "team": "DET",
+      "pos": "QB",
+      "price": 1000,
       "priceNote": null,
-      "prob": 0.251,
-      "implied": 0.233,
-      "edge": 0.018,
-      "est2": 0.035,
+      "prob": 0.097,
+      "implied": 0.091,
+      "edge": 0.006,
+      "est2": 0.005,
       "price2": null,
-      "why": "5 touchdowns in 14 games, 5.4 targets a game. NO is priced for 26 points. Our read is 25% (fair +298) and +330 needs 23.3%: 2 points better than the price.",
-      "bet": "Devaughn Vele anytime TD"
+      "why": "2 touchdowns in 14 games, 2.9 carries a game. DET is priced for 28.25 points. Our read is 10% (fair +931) and +1000 needs 9.1%: 1 point better than the price.",
+      "bet": "Jared Goff anytime TD"
+     },
+     {
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Isiah Pacheco",
+      "team": "DET",
+      "pos": "RB",
+      "price": 700,
+      "priceNote": null,
+      "prob": 0.129,
+      "implied": 0.125,
+      "edge": 0.004,
+      "est2": 0.009,
+      "price2": null,
+      "why": "0 touchdowns in 1 games, 15.0 carries a game. DET is priced for 28.25 points. Our read is 13% (fair +675) and +700 needs 12.5%: about fair. Listed questionable, so check inactives.",
+      "bet": "Isiah Pacheco anytime TD"
      }
     ]
    },
@@ -11559,42 +11137,6 @@
       "fair": 156
      },
      {
-      "game": "car-pit",
-      "gameLabel": "CAR@PIT",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Chuba Hubbard",
-      "team": "CAR",
-      "pos": "RB",
-      "price": null,
-      "priceNote": null,
-      "prob": 0.246,
-      "implied": null,
-      "edge": null,
-      "est2": 0.246,
-      "price2": null,
-      "why": "19 touchdowns in 14 games, 19.6 carries a game, 3.9 targets a game. CAR is priced for 22.75 points. Our read is 61% (fair -158) and -190 needs 65.5%: 4 points short of the price.",
-      "bet": "Chuba Hubbard 2+ TDs",
-      "fair": 307
-     },
-     {
-      "game": "sf-kc",
-      "gameLabel": "SF@KC",
-      "kickoff": "2026-12-27T21:25Z",
-      "name": "Kenneth Walker III",
-      "team": "KC",
-      "pos": "RB",
-      "price": null,
-      "priceNote": null,
-      "prob": 0.246,
-      "implied": null,
-      "edge": null,
-      "est2": 0.246,
-      "price2": null,
-      "why": "14 touchdowns in 11 games, 20.3 carries a game, 4.1 targets a game. KC is priced for 22.5 points. Our read is 61% (fair -158) and -175 needs 63.6%: 2 points short of the price.",
-      "bet": "Kenneth Walker III 2+ TDs",
-      "fair": 307
-     },
-     {
       "game": "jax-dal",
       "gameLabel": "JAX@DAL",
       "kickoff": "2026-12-28T01:20Z",
@@ -11611,60 +11153,6 @@
       "why": "15 touchdowns in 14 games, 17.6 carries a game, 3.0 targets a game. DAL is priced for 26.25 points. Our read is 60% (fair -150) and -205 needs 67.2%: 7 points short, so he is a likely scorer but a poor price.",
       "bet": "Javonte Williams 2+ TDs",
       "fair": 329
-     },
-     {
-      "game": "sf-kc",
-      "gameLabel": "SF@KC",
-      "kickoff": "2026-12-27T21:25Z",
-      "name": "Christian McCaffrey",
-      "team": "SF",
-      "pos": "RB",
-      "price": null,
-      "priceNote": null,
-      "prob": 0.232,
-      "implied": null,
-      "edge": null,
-      "est2": 0.232,
-      "price2": null,
-      "why": "17 touchdowns in 14 games, 13.3 carries a game, 5.5 targets a game. SF is priced for 25 points. Our read is 60% (fair -149) and -170 needs 63.0%: 3 points short of the price.",
-      "bet": "Christian McCaffrey 2+ TDs",
-      "fair": 331
-     },
-     {
-      "game": "ten-lv",
-      "gameLabel": "TEN@LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "name": "Tony Pollard",
-      "team": "TEN",
-      "pos": "RB",
-      "price": null,
-      "priceNote": null,
-      "prob": 0.227,
-      "implied": null,
-      "edge": null,
-      "est2": 0.227,
-      "price2": null,
-      "why": "9 touchdowns in 14 games, 18.8 carries a game, 3.2 targets a game. TEN is priced for 24.25 points. Our read is 59% (fair -146) and -200 needs 66.7%: 7 points short, so he is a likely scorer but a poor price.",
-      "bet": "Tony Pollard 2+ TDs",
-      "fair": 341
-     },
-     {
-      "game": "cle-bal",
-      "gameLabel": "CLE@BAL",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Derrick Henry",
-      "team": "BAL",
-      "pos": "RB",
-      "price": null,
-      "priceNote": null,
-      "prob": 0.219,
-      "implied": null,
-      "edge": null,
-      "est2": 0.219,
-      "price2": null,
-      "why": "14 touchdowns in 14 games, 17.4 carries a game, 2.4 targets a game. BAL is priced for 22.75 points. Our read is 58% (fair -140) and -145 needs 59.2%: 1 point short of the price.",
-      "bet": "Derrick Henry 2+ TDs",
-      "fair": 357
      },
      {
       "game": "jax-dal",
@@ -11685,30 +11173,12 @@
       "fair": 405
      },
      {
-      "game": "ten-lv",
-      "gameLabel": "TEN@LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "name": "Ashton Jeanty",
-      "team": "LV",
-      "pos": "RB",
-      "price": null,
-      "priceNote": null,
-      "prob": 0.181,
-      "implied": null,
-      "edge": null,
-      "est2": 0.181,
-      "price2": null,
-      "why": "6 touchdowns in 14 games, 12.8 carries a game, 6.0 targets a game. LV is priced for 27.25 points. Our read is 54% (fair -116) and -175 needs 63.6%: 10 points short, so he is a likely scorer but a poor price.",
-      "bet": "Ashton Jeanty 2+ TDs",
-      "fair": 452
-     },
-     {
-      "game": "lac-mia",
-      "gameLabel": "LAC@MIA",
-      "kickoff": "2026-12-27T18:00Z",
-      "name": "Omarion Hampton",
-      "team": "LAC",
-      "pos": "RB",
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Amon-Ra St. Brown",
+      "team": "DET",
+      "pos": "WR",
       "price": null,
       "priceNote": null,
       "prob": 0.16,
@@ -11716,9 +11186,117 @@
       "edge": null,
       "est2": 0.16,
       "price2": null,
-      "why": "6 touchdowns in 14 games, 14.6 carries a game, 1.7 targets a game. LAC is priced for 23.5 points. Our read is 51% (fair -104) and -125 needs 55.6%: 5 points short of the price.",
-      "bet": "Omarion Hampton 2+ TDs",
+      "why": "9 touchdowns in 14 games, 9.4 targets a game. DET is priced for 28.25 points. Our read is 51% (fair -104) and -130 needs 56.5%: 6 points short, so he is a likely scorer but a poor price. Listed questionable, so check inactives.",
+      "bet": "Amon-Ra St. Brown 2+ TDs",
       "fair": 525
+     },
+     {
+      "game": "jax-dal",
+      "gameLabel": "JAX@DAL",
+      "kickoff": "2026-12-28T01:20Z",
+      "name": "CeeDee Lamb",
+      "team": "DAL",
+      "pos": "WR",
+      "price": null,
+      "priceNote": null,
+      "prob": 0.135,
+      "implied": null,
+      "edge": null,
+      "est2": 0.135,
+      "price2": null,
+      "why": "10 touchdowns in 14 games, 11.3 targets a game. DAL is priced for 26.25 points. Our read is 47% (fair +111) and -120 needs 54.5%: 7 points short, so he is a likely scorer but a poor price.",
+      "bet": "CeeDee Lamb 2+ TDs",
+      "fair": 641
+     },
+     {
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Cam Skattebo",
+      "team": "NYG",
+      "pos": "RB",
+      "price": null,
+      "priceNote": null,
+      "prob": 0.083,
+      "implied": null,
+      "edge": null,
+      "est2": 0.083,
+      "price2": null,
+      "why": "5 touchdowns in 12 games, 14.3 carries a game, 2.3 targets a game. NYG is priced for 22.25 points. Our read is 38% (fair +165) and +130 needs 43.5%: 6 points short, so he is a likely scorer but a poor price.",
+      "bet": "Cam Skattebo 2+ TDs",
+      "fair": 1105
+     },
+     {
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Tyrone Tracy Jr.",
+      "team": "NYG",
+      "pos": "RB",
+      "price": null,
+      "priceNote": null,
+      "prob": 0.027,
+      "implied": null,
+      "edge": null,
+      "est2": 0.027,
+      "price2": null,
+      "why": "4 touchdowns in 9 games, 3.9 carries a game. NYG is priced for 22.25 points. Our read is 22% (fair +350) and +370 needs 21.3%: 1 point better than the price.",
+      "bet": "Tyrone Tracy Jr. 2+ TDs",
+      "fair": 3604
+     },
+     {
+      "game": "jax-dal",
+      "gameLabel": "JAX@DAL",
+      "kickoff": "2026-12-28T01:20Z",
+      "name": "Dak Prescott",
+      "team": "DAL",
+      "pos": "QB",
+      "price": null,
+      "priceNote": null,
+      "prob": 0.019,
+      "implied": null,
+      "edge": null,
+      "est2": 0.019,
+      "price2": null,
+      "why": "6 touchdowns in 14 games, 3.3 carries a game. DAL is priced for 26.25 points. Our read is 19% (fair +429) and +475 needs 17.4%: 2 points better than the price.",
+      "bet": "Dak Prescott 2+ TDs",
+      "fair": 5163
+     },
+     {
+      "game": "nyg-det",
+      "gameLabel": "NYG@DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "name": "Isiah Pacheco",
+      "team": "DET",
+      "pos": "RB",
+      "price": null,
+      "priceNote": null,
+      "prob": 0.009,
+      "implied": null,
+      "edge": null,
+      "est2": 0.009,
+      "price2": null,
+      "why": "0 touchdowns in 1 games, 15.0 carries a game. DET is priced for 28.25 points. Our read is 13% (fair +675) and +700 needs 12.5%: about fair. Listed questionable, so check inactives.",
+      "bet": "Isiah Pacheco 2+ TDs",
+      "fair": 11011
+     },
+     {
+      "game": "jax-dal",
+      "gameLabel": "JAX@DAL",
+      "kickoff": "2026-12-28T01:20Z",
+      "name": "CJ Williams",
+      "team": "JAX",
+      "pos": "WR",
+      "price": null,
+      "priceNote": null,
+      "prob": 0.006,
+      "implied": null,
+      "edge": null,
+      "est2": 0.006,
+      "price2": null,
+      "why": "0 touchdowns in 3 games. JAX is priced for 29.25 points. Our read is 11% (fair +852) and +850 needs 10.5%: about fair.",
+      "bet": "CJ Williams 2+ TDs",
+      "fair": 16567
      }
     ]
    },
@@ -11730,325 +11308,14 @@
    }
   ]
  },
- "lottos": [
-  {
-   "game": "lac-mia",
-   "gameLabel": "4 games",
-   "bet": "TD value four",
-   "kind": "parlay",
-   "price": 327650,
-   "book": "desk prices",
-   "prob": 0.0006,
-   "fair": 159992,
-   "ev": 1.05,
-   "why": "Four scorers the price undersells most, all confirmed at a book, all different games. Hits 0.1% of the time by the model, fair +159992.",
-   "legs": [
-    {
-     "label": "LAC@MIA Malik Willis anytime TD",
-     "price": 360,
-     "book": null
-    },
-    {
-     "label": "NE@NYJ DeMario Douglas anytime TD",
-     "price": 650,
-     "book": null
-    },
-    {
-     "label": "CLE@BAL Raheim Sanders anytime TD",
-     "price": 850,
-     "book": null
-    },
-    {
-     "label": "SF@KC Kyle Juszczyk anytime TD",
-     "price": 900,
-     "book": null
-    }
-   ]
-  },
-  {
-   "game": "ne-nyj",
-   "gameLabel": "3 games",
-   "bet": "Long-shot scorers",
-   "kind": "parlay",
-   "price": 92525,
-   "book": "desk prices",
-   "prob": 0.002,
-   "fair": 49221,
-   "ev": 0.88,
-   "why": "Three scorers at +500 or longer whose role says the book is short. Prices need a check before you fire. Hits 0.2% of the time by the model, fair +49221.",
-   "legs": [
-    {
-     "label": "NE@NYJ DeMario Douglas anytime TD",
-     "price": 650,
-     "book": null
-    },
-    {
-     "label": "CLE@BAL Raheim Sanders anytime TD",
-     "price": 850,
-     "book": null
-    },
-    {
-     "label": "LAC@MIA Kimani Vidal anytime TD",
-     "price": 1200,
-     "book": null
-    }
-   ]
-  }
- ],
+ "lottos": [],
  "fiveLeg": null,
  "sides": {
-  "builtAt": "2026-12-27T17:03:14.836Z",
+  "builtAt": "2026-12-27T21:26:00.321Z",
   "day": "2026-12-27",
   "title": "Spreads and moneylines · Sunday, Dec 27",
-  "games": 9,
+  "games": 1,
   "rows": [
-   {
-    "game": "tb-atl",
-    "gameLabel": "TB@ATL",
-    "kickoff": "2026-12-27T18:00Z",
-    "kickoffLabel": "Sun 1:00 PM ET",
-    "projected": {
-     "away": 23,
-     "home": 18
-    },
-    "spread": {
-     "team": "TB",
-     "bet": "TB -3",
-     "point": -3,
-     "price": -110,
-     "prob": 0.559,
-     "conf": 2,
-     "desk": "TB -3",
-     "agrees": true
-    },
-    "ml": {
-     "team": "TB",
-     "bet": "TB ML",
-     "price": -177,
-     "prob": 0.645,
-     "implied": 0.614,
-     "edge": 0.031
-    },
-    "dog": null,
-    "why": "The projection is TB 23, ATL 18: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (25% ATL). That moves the margin 1.5 points toward TB, a lean and not a strong play. Season numbers include players who are out today: Bucky Irving (TB RB), Bijan Robinson (ATL RB), Drake London (ATL WR)."
-   },
-   {
-    "game": "ten-lv",
-    "gameLabel": "TEN@LV",
-    "kickoff": "2026-12-27T21:05Z",
-    "kickoffLabel": "Sun 4:05 PM ET",
-    "projected": {
-     "away": 25,
-     "home": 27
-    },
-    "spread": {
-     "team": "TEN",
-     "bet": "TEN +3",
-     "point": 3,
-     "price": -110,
-     "prob": 0.53,
-     "conf": 1,
-     "desk": "TEN +3",
-     "agrees": true
-    },
-    "ml": {
-     "team": "LV",
-     "bet": "LV ML",
-     "price": -157,
-     "prob": 0.559,
-     "implied": 0.587,
-     "edge": -0.028
-    },
-    "dog": null,
-    "why": "The projection is TEN 25, LV 27: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (46% LV). That moves the margin 1.1 points toward TEN, a lean and not a strong play. Season numbers include players who are out today: Carnell Tate (TEN WR), Wan'Dale Robinson (TEN WR), Michael Mayer (LV TE)."
-   },
-   {
-    "game": "car-pit",
-    "gameLabel": "CAR@PIT",
-    "kickoff": "2026-12-27T18:00Z",
-    "kickoffLabel": "Sun 1:00 PM ET",
-    "projected": {
-     "away": 23,
-     "home": 19
-    },
-    "spread": {
-     "team": "CAR",
-     "bet": "CAR -3",
-     "point": -3,
-     "price": -110,
-     "prob": 0.53,
-     "conf": 0,
-     "desk": null,
-     "agrees": true
-    },
-    "ml": {
-     "team": "CAR",
-     "bet": "CAR ML",
-     "price": -177,
-     "prob": 0.617,
-     "implied": 0.614,
-     "edge": 0.003
-    },
-    "dog": null,
-    "why": "The projection is CAR 23, PIT 19: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (34% PIT). The two agree, so there is no side here. Season numbers include players who are out today: Darren Waller (CAR TE), Mason Rudolph (PIT QB), Pat Freiermuth (PIT TE)."
-   },
-   {
-    "game": "cle-bal",
-    "gameLabel": "CLE@BAL",
-    "kickoff": "2026-12-27T18:00Z",
-    "kickoffLabel": "Sun 1:00 PM ET",
-    "projected": {
-     "away": 20,
-     "home": 22
-    },
-    "spread": {
-     "team": "CLE",
-     "bet": "CLE +3",
-     "point": 3,
-     "price": -110,
-     "prob": 0.53,
-     "conf": 0,
-     "desk": null,
-     "agrees": true
-    },
-    "ml": {
-     "team": "BAL",
-     "bet": "BAL ML",
-     "price": -158,
-     "prob": 0.559,
-     "implied": 0.588,
-     "edge": -0.029
-    },
-    "dog": null,
-    "why": "The projection is CLE 20, BAL 22: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (52% BAL). The two agree, so there is no side here. Season numbers include players who are out today: Rashod Bateman (BAL WR), Lamar Jackson (BAL QB)."
-   },
-   {
-    "game": "ari-no",
-    "gameLabel": "ARI@NO",
-    "kickoff": "2026-12-27T18:00Z",
-    "kickoffLabel": "Sun 1:00 PM ET",
-    "projected": {
-     "away": 18,
-     "home": 26
-    },
-    "spread": {
-     "team": "NO",
-     "bet": "NO -7.5",
-     "point": -7.5,
-     "price": -110,
-     "prob": 0.515,
-     "conf": 0,
-     "desk": null,
-     "agrees": true
-    },
-    "ml": {
-     "team": "NO",
-     "bet": "NO ML",
-     "price": -349,
-     "prob": 0.725,
-     "implied": 0.747,
-     "edge": -0.022
-    },
-    "dog": null,
-    "why": "The projection is ARI 18, NO 26: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (76% NO). The two agree, so there is no side here. Season numbers include players who are out today: Tyler Shough (NO QB)."
-   },
-   {
-    "game": "lac-mia",
-    "gameLabel": "LAC@MIA",
-    "kickoff": "2026-12-27T18:00Z",
-    "kickoffLabel": "Sun 1:00 PM ET",
-    "projected": {
-     "away": 23,
-     "home": 19
-    },
-    "spread": {
-     "team": "MIA",
-     "bet": "MIA +4.5",
-     "point": 4.5,
-     "price": -110,
-     "prob": 0.515,
-     "conf": 0,
-     "desk": null,
-     "agrees": true
-    },
-    "ml": {
-     "team": "LAC",
-     "bet": "LAC ML",
-     "price": -227,
-     "prob": 0.617,
-     "implied": 0.667,
-     "edge": -0.049
-    },
-    "dog": {
-     "team": "MIA",
-     "bet": "MIA ML",
-     "price": 188,
-     "prob": 0.383,
-     "implied": 0.333,
-     "edge": 0.049
-    },
-    "why": "The projection is LAC 23, MIA 19: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (42% MIA). The two agree, so there is no side here. Season numbers include players who are out today: Tre' Harris (LAC WR)."
-   },
-   {
-    "game": "ne-nyj",
-    "gameLabel": "NE@NYJ",
-    "kickoff": "2026-12-27T18:00Z",
-    "kickoffLabel": "Sun 1:00 PM ET",
-    "projected": {
-     "away": 20,
-     "home": 22
-    },
-    "spread": {
-     "team": "NE",
-     "bet": "NE +2.5",
-     "point": 2.5,
-     "price": -110,
-     "prob": 0.515,
-     "conf": 0,
-     "desk": null,
-     "agrees": true
-    },
-    "ml": {
-     "team": "NYJ",
-     "bet": "NYJ ML",
-     "price": -128,
-     "prob": 0.559,
-     "implied": 0.539,
-     "edge": 0.021
-    },
-    "dog": null,
-    "why": "The projection is NE 20, NYJ 22: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (51% NYJ). The two agree, so there is no side here. Season numbers include players who are out today: Drake Maye (NE QB)."
-   },
-   {
-    "game": "sf-kc",
-    "gameLabel": "SF@KC",
-    "kickoff": "2026-12-27T21:25Z",
-    "kickoffLabel": "Sun 4:25 PM ET",
-    "projected": {
-     "away": 25,
-     "home": 22
-    },
-    "spread": {
-     "team": "SF",
-     "bet": "SF -2.5",
-     "point": -2.5,
-     "price": -110,
-     "prob": 0.515,
-     "conf": 0,
-     "desk": null,
-     "agrees": true
-    },
-    "ml": {
-     "team": "SF",
-     "bet": "SF ML",
-     "price": -150,
-     "prob": 0.589,
-     "implied": 0.577,
-     "edge": 0.012
-    },
-    "dog": null,
-    "why": "The projection is SF 25, KC 22: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (39% KC). The two agree, so there is no side here. Season numbers include players who are out today: Deebo Samuel Sr. (SF WR), Mike Evans (SF WR)."
-   },
    {
     "game": "jax-dal",
     "gameLabel": "JAX@DAL",
@@ -12071,73 +11338,41 @@
     "ml": {
      "team": "JAX",
      "bet": "JAX ML",
-     "price": -177,
+     "price": -174,
      "prob": 0.589,
-     "implied": 0.614,
-     "edge": -0.025
+     "implied": 0.61,
+     "edge": -0.021
     },
     "dog": null,
     "why": "The projection is JAX 29, DAL 26: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (37% DAL). The two agree, so there is no side here."
    }
   ],
-  "text": "**SPREADS AND MONEYLINES · SUNDAY, DEC 27**\nEvery game on the slate, most likely cover first. Our projected score against the posted number. Units, not dollars.\n\n**TB -3** 56% to cover ▮▮▯▯▯ · TB ML -177 (65%) · TB@ATL, Sun 1:00 PM ET\n**TEN +3** 53% to cover ▮▯▯▯▯ · LV ML -157 (56%) · TEN@LV, Sun 4:05 PM ET\n**CAR -3** 53% to cover · CAR ML -177 (62%) · CAR@PIT, Sun 1:00 PM ET\n**CLE +3** 53% to cover · BAL ML -158 (56%) · CLE@BAL, Sun 1:00 PM ET\n**NO -7.5** 52% to cover · NO ML -349 (73%) · ARI@NO, Sun 1:00 PM ET\n**MIA +4.5** 52% to cover · LAC ML -227 (62%) · dog MIA +188 (38% vs 33%) · LAC@MIA, Sun 1:00 PM ET\n**NE +2.5** 52% to cover · NYJ ML -128 (56%) · NE@NYJ, Sun 1:00 PM ET\n**SF -2.5** 52% to cover · SF ML -150 (59%) · SF@KC, Sun 4:25 PM ET\n**DAL +3** 50% to cover · JAX ML -177 (59%) · JAX@DAL, Sun 8:20 PM ET"
+  "text": "**SPREADS AND MONEYLINES · SUNDAY, DEC 27**\nEvery game on the slate, most likely cover first. Our projected score against the posted number. Units, not dollars.\n\n**DAL +3** 50% to cover · JAX ML -174 (59%) · JAX@DAL, Sun 8:20 PM ET"
  },
  "bestOf": {
-  "builtAt": "2026-12-27T17:03:14.871Z",
+  "builtAt": "2026-12-27T21:26:00.969Z",
   "day": "2026-12-27",
   "title": "Sunday, Dec 27: the best of the slate",
-  "games": 9,
+  "games": 1,
   "plays": [
    {
-    "key": "side",
-    "title": "Spread of the day",
-    "game": "tb-atl",
-    "gameLabel": "TB@ATL",
-    "kickoff": "2026-12-27T18:00Z",
-    "kickoffLabel": "Sun 1:00 PM ET",
-    "bet": "TB -3",
-    "price": -110,
-    "prob": 0.559,
-    "implied": 0.524,
-    "edge": 0.036,
-    "conf": 2,
-    "units": 1,
-    "why": "The projection is TB 23, ATL 18: the posted number, pulled a quarter of the way toward ESPN's matchup predictor (25% ATL). That moves the margin 1.5 points toward TB, a lean and not a strong play. Season numbers include players who are out today: Bucky Irving (TB RB), Bijan Robinson (ATL RB), Drake London (ATL WR)."
-   },
-   {
-    "key": "moneyline",
-    "title": "Moneyline lock",
-    "game": "tb-atl",
-    "gameLabel": "TB@ATL",
-    "kickoff": "2026-12-27T18:00Z",
-    "kickoffLabel": "Sun 1:00 PM ET",
-    "bet": "TB ML",
-    "price": -177,
-    "prob": 0.645,
-    "implied": 0.614,
-    "edge": 0.031,
-    "conf": null,
-    "units": 1,
-    "why": "Projected TB 23, ATL 18."
-   },
-   {
-    "key": "value",
-    "title": "TD value",
-    "game": "lac-mia",
-    "gameLabel": "LAC@MIA",
-    "kickoff": "2026-12-27T18:00Z",
-    "kickoffLabel": "Sun 1:00 PM ET",
-    "bet": "Malik Willis anytime TD",
-    "price": 360,
-    "prob": 0.25,
-    "implied": 0.217,
-    "edge": 0.033,
+    "key": "atd",
+    "title": "Anytime TD",
+    "game": "jax-dal",
+    "gameLabel": "JAX@DAL",
+    "kickoff": "2026-12-28T01:20Z",
+    "kickoffLabel": "Sun 8:20 PM ET",
+    "bet": "Dak Prescott anytime TD",
+    "price": 475,
+    "prob": 0.189,
+    "implied": 0.174,
+    "edge": 0.015,
     "conf": null,
     "units": 0.5,
-    "why": "3 touchdowns in 9 games, 4.8 carries a game. MIA is priced for 19 points. Our read is 25% (fair +300) and +360 needs 21.7%: 3 points better than the price."
+    "why": "6 touchdowns in 14 games, 3.3 carries a game. DAL is priced for 26.25 points. Our read is 19% (fair +429) and +475 needs 17.4%: 2 points better than the price."
    }
   ],
-  "text": "**Cappers & Code · Sunday, Dec 27 · Week 16**\nThe model's single best play in every market for 9 games. Units, not dollars.\n\n**Spread of the day:** TB -3 -110 · 1u\n_TB@ATL · Sun 1:00 PM ET · model 56% · book 52%_\n\n**Moneyline lock:** TB ML -177 · 1u\n_TB@ATL · Sun 1:00 PM ET · model 65% · book 61%_\n\n**TD value:** Malik Willis anytime TD +360 · 0.5u\n_LAC@MIA · Sun 1:00 PM ET · model 25% · book 22%_\n\nFull board, every game and the five-leg for each: https://cappersandcode.com/app\n21+. Gamble responsibly. Estimates are opinions, not guarantees."
+  "text": "**Cappers & Code · Sunday, Dec 27 · Week 16**\nThe model's single best play in every market for 1 games. Units, not dollars.\n\n**Anytime TD:** Dak Prescott anytime TD +475 · 0.5u\n_JAX@DAL · Sun 8:20 PM ET · model 19% · book 17%_\n\nFull board, every game and the five-leg for each: https://cappersandcode.com/app\n21+. Gamble responsibly. Estimates are opinions, not guarantees."
  },
  "maxFive": null
 }

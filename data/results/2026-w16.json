@@ -1,45 +1,45 @@
 {
  "season": 2026,
  "week": 16,
- "gradedAt": "2026-12-27T17:03:14.666Z",
- "finals": 0,
+ "gradedAt": "2026-12-27T21:26:00.237Z",
+ "finals": 5,
  "games": 10,
  "summary": {
   "all": {
-   "wins": 0,
-   "losses": 0,
+   "wins": 10,
+   "losses": 42,
    "pushes": 0,
-   "pending": 104
+   "pending": 52
   },
   "lockedIn": {
-   "wins": 0,
-   "losses": 0,
+   "wins": 2,
+   "losses": 4,
    "pushes": 0,
-   "pending": 12
+   "pending": 6
   },
   "lean": {
-   "wins": 0,
+   "wins": 1,
    "losses": 0,
    "pushes": 0,
-   "pending": 2
+   "pending": 1
   },
   "top3": {
-   "wins": 0,
-   "losses": 0,
+   "wins": 5,
+   "losses": 10,
    "pushes": 0,
-   "pending": 30
+   "pending": 15
   },
   "td2": {
    "wins": 0,
-   "losses": 0,
+   "losses": 15,
    "pushes": 0,
-   "pending": 30
+   "pending": 15
   },
   "value": {
-   "wins": 0,
-   "losses": 0,
+   "wins": 2,
+   "losses": 13,
    "pushes": 0,
-   "pending": 30
+   "pending": 15
   },
   "prop": {
    "wins": 0,
@@ -48,220 +48,278 @@
    "pending": 0
   },
   "calibration": {
-   "td2": [],
-   "top3": []
+   "td2": [
+    {
+     "band": "0-8%",
+     "n": 5,
+     "model": 0.066,
+     "actual": 0,
+     "wins": 0
+    },
+    {
+     "band": "8-15%",
+     "n": 6,
+     "model": 0.102,
+     "actual": 0,
+     "wins": 0
+    },
+    {
+     "band": "15-25%",
+     "n": 3,
+     "model": 0.206,
+     "actual": 0,
+     "wins": 0
+    },
+    {
+     "band": "25-100%",
+     "n": 1,
+     "model": 0.319,
+     "actual": 0,
+     "wins": 0
+    }
+   ],
+   "top3": [
+    {
+     "band": "0-40%",
+     "n": 8,
+     "model": 0.353,
+     "actual": 0.25,
+     "wins": 2
+    },
+    {
+     "band": "40-50%",
+     "n": 3,
+     "model": 0.448,
+     "actual": 0.333,
+     "wins": 1
+    },
+    {
+     "band": "50-60%",
+     "n": 3,
+     "model": 0.507,
+     "actual": 0.333,
+     "wins": 1
+    },
+    {
+     "band": "60-100%",
+     "n": 1,
+     "model": 0.613,
+     "actual": 1,
+     "wins": 1
+    }
+   ]
   }
  },
  "items": [
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "atd",
    "label": "Trey McBride ATD +170",
-   "result": "pending",
    "conf": 3,
-   "bucket": "lockedIn"
+   "bucket": "lockedIn",
+   "result": "loss"
   },
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "atd",
    "label": "Travis Etienne Jr. ATD",
-   "result": "pending",
    "est": 0.423,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "atd",
    "label": "Chris Olave ATD",
-   "result": "pending",
    "est": 0.375,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "win"
   },
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "atd",
    "label": "Trey McBride ATD",
-   "result": "pending",
    "est": 0.367,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "td2",
    "label": "Travis Etienne Jr. 2+ TD",
-   "result": "pending",
    "est": 0.10570019180248047,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "td2",
    "label": "Chris Olave 2+ TD",
-   "result": "pending",
    "est": 0.0812477317214152,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "td2",
    "label": "Trey McBride 2+ TD",
-   "result": "pending",
    "est": 0.07753868562157074,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "atd",
    "label": "Audric Estime ATD",
-   "result": "pending",
    "est": 0.303,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "win"
   },
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "atd",
    "label": "Reggie Virgil ATD",
-   "result": "pending",
    "est": 0.187,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "ari-no",
    "gameLabel": "ARI@NO",
-   "final": null,
+   "final": "ARI 16, NO 41",
    "type": "atd",
    "label": "Devaughn Vele ATD",
-   "result": "pending",
    "est": 0.251,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "atd",
    "label": "Chuba Hubbard ATD -190",
-   "result": "pending",
    "conf": 4,
-   "bucket": "lockedIn"
+   "bucket": "lockedIn",
+   "result": "win"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "atd",
    "label": "Tetairoa McMillan ATD +155",
-   "result": "pending",
    "conf": 3,
-   "bucket": "lockedIn"
+   "bucket": "lockedIn",
+   "result": "loss"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "atd",
    "label": "Chuba Hubbard ATD",
-   "result": "pending",
    "est": 0.613,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "win"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "atd",
    "label": "Jaylen Warren ATD",
-   "result": "pending",
    "est": 0.378,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "atd",
    "label": "Tetairoa McMillan ATD",
-   "result": "pending",
    "est": 0.362,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "td2",
    "label": "Chuba Hubbard 2+ TD",
-   "result": "pending",
    "est": 0.31929178220737003,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "td2",
    "label": "Jaylen Warren 2+ TD",
-   "result": "pending",
    "est": 0.08266495415688047,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "td2",
    "label": "Tetairoa McMillan 2+ TD",
-   "result": "pending",
    "est": 0.07527195678337262,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "atd",
    "label": "Roman Wilson ATD",
-   "result": "pending",
    "est": 0.097,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "atd",
    "label": "Max Hurleman ATD",
-   "result": "pending",
    "est": 0.102,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "car-pit",
    "gameLabel": "CAR@PIT",
-   "final": null,
+   "final": "CAR 16, PIT 6",
    "type": "atd",
    "label": "John Metchie III ATD",
-   "result": "pending",
    "est": 0.081,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "cle-bal",
@@ -466,212 +524,212 @@
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "atd",
    "label": "Omarion Hampton ATD -125",
-   "result": "pending",
    "conf": 4,
-   "bucket": "lockedIn"
+   "bucket": "lockedIn",
+   "result": "loss"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "atd",
    "label": "Ollie Gordon II ATD +115",
-   "result": "pending",
    "conf": 3,
-   "bucket": "lockedIn"
+   "bucket": "lockedIn",
+   "result": "win"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "atd",
    "label": "Ladd McConkey ATD +150",
-   "result": "pending",
    "conf": 3,
-   "bucket": "lockedIn"
+   "bucket": "lockedIn",
+   "result": "loss"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "atd",
    "label": "Omarion Hampton ATD",
-   "result": "pending",
    "est": 0.51,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "atd",
    "label": "Ollie Gordon II ATD",
-   "result": "pending",
    "est": 0.427,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "win"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "atd",
    "label": "Ladd McConkey ATD",
-   "result": "pending",
    "est": 0.382,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "td2",
    "label": "Omarion Hampton 2+ TD",
-   "result": "pending",
    "est": 0.20859612142205491,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "td2",
    "label": "Ollie Gordon II 2+ TD",
-   "result": "pending",
    "est": 0.1079137408207812,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "td2",
    "label": "Ladd McConkey 2+ TD",
-   "result": "pending",
    "est": 0.08457710429789211,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "atd",
    "label": "Malik Willis ATD",
-   "result": "pending",
    "est": 0.25,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "atd",
    "label": "Kimani Vidal ATD",
-   "result": "pending",
    "est": 0.099,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "lac-mia",
    "gameLabel": "LAC@MIA",
-   "final": null,
+   "final": "LAC 22, MIA 20",
    "type": "atd",
    "label": "Kevin Coleman Jr. ATD",
-   "result": "pending",
    "est": 0.154,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "ne-nyj",
    "gameLabel": "NE@NYJ",
-   "final": null,
+   "final": "NE 0, NYJ 34",
    "type": "atd",
    "label": "Rhamondre Stevenson ATD",
-   "result": "pending",
    "est": 0.502,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "ne-nyj",
    "gameLabel": "NE@NYJ",
-   "final": null,
+   "final": "NE 0, NYJ 34",
    "type": "atd",
    "label": "Braelon Allen ATD",
-   "result": "pending",
    "est": 0.34,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "win"
   },
   {
    "game": "ne-nyj",
    "gameLabel": "NE@NYJ",
-   "final": null,
+   "final": "NE 0, NYJ 34",
    "type": "atd",
    "label": "Breece Hall ATD",
-   "result": "pending",
    "est": 0.333,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "ne-nyj",
    "gameLabel": "NE@NYJ",
-   "final": null,
+   "final": "NE 0, NYJ 34",
    "type": "td2",
    "label": "Rhamondre Stevenson 2+ TD",
-   "result": "pending",
    "est": 0.2012617222527249,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "ne-nyj",
    "gameLabel": "NE@NYJ",
-   "final": null,
+   "final": "NE 0, NYJ 34",
    "type": "td2",
    "label": "Braelon Allen 2+ TD",
-   "result": "pending",
    "est": 0.0657598069853006,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "ne-nyj",
    "gameLabel": "NE@NYJ",
-   "final": null,
+   "final": "NE 0, NYJ 34",
    "type": "td2",
    "label": "Breece Hall 2+ TD",
-   "result": "pending",
    "est": 0.0628881895446356,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "ne-nyj",
    "gameLabel": "NE@NYJ",
-   "final": null,
+   "final": "NE 0, NYJ 34",
    "type": "atd",
    "label": "DeMario Douglas ATD",
-   "result": "pending",
    "est": 0.16,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "ne-nyj",
    "gameLabel": "NE@NYJ",
-   "final": null,
+   "final": "NE 0, NYJ 34",
    "type": "atd",
    "label": "Omar Cooper Jr. ATD",
-   "result": "pending",
    "est": 0.199,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "win"
   },
   {
    "game": "ne-nyj",
    "gameLabel": "NE@NYJ",
-   "final": null,
+   "final": "NE 0, NYJ 34",
    "type": "atd",
    "label": "Romeo Doubs ATD",
-   "result": "pending",
    "est": 0.184,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "nyg-det",
@@ -896,102 +954,102 @@
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "side",
    "label": "TB -3",
-   "result": "pending",
    "conf": 2,
-   "bucket": "lean"
+   "bucket": "lean",
+   "result": "win"
   },
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "atd",
    "label": "Sean Tucker ATD",
-   "result": "pending",
    "est": 0.509,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "win"
   },
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "atd",
    "label": "Brian Robinson Jr. ATD",
-   "result": "pending",
    "est": 0.495,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "atd",
    "label": "Kyle Pitts Sr. ATD",
-   "result": "pending",
    "est": 0.29,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "td2",
    "label": "Sean Tucker 2+ TD",
-   "result": "pending",
    "est": 0.20767009219694452,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "td2",
    "label": "Brian Robinson Jr. 2+ TD",
-   "result": "pending",
    "est": 0.14998559089807761,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "td2",
    "label": "Kyle Pitts Sr. 2+ TD",
-   "result": "pending",
    "est": 0.046831880647789204,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "atd",
    "label": "Jahan Dotson ATD",
-   "result": "pending",
    "est": 0.196,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "atd",
    "label": "Tez Johnson ATD",
-   "result": "pending",
    "est": 0.089,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "tb-atl",
    "gameLabel": "TB@ATL",
-   "final": null,
+   "final": "TB 26, ATL 9",
    "type": "atd",
    "label": "Jam Miller ATD",
-   "result": "pending",
    "est": 0.093,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "ten-lv",
