@@ -42,6 +42,17 @@ session with the desk's relay, one agent per game:
    tab), `node scripts/build-week-report.mjs`, commit, push; the site deploy picks up the bundled
    board.
 
+## Data-only build (when there is no research for the week)
+
+A plain, current board beats a stale one. This takes a few minutes and about one credit a game:
+
+1. Run `fetch-schedule`, `fetch-injuries` and `fetch-team-stats` somewhere that can reach ESPN.
+2. Save the events list and one `player_anytime_td` pull per game to `data/odds/raw/` and run `ingest-odds-raw`.
+3. `node scripts/quick-week.mjs`, then `assemble-research` with `WRITE=1`, `validate-research` and `build-board`.
+4. Commit. A push that changes `src/data/research.json` publishes the board.
+
+It never rates a side above 2 and never picks a total. First used in Week 16.
+
 ## Guardrails
 
 - Never publish a fabricated price, result, or record. If a number is unverified, label it.

@@ -29,6 +29,10 @@ on:
     - cron: '15 17 * * *'
     # A second pass late enough to pick up the Sunday and Monday night re-prices and the grading.
     - cron: '45 5 * * *'
+  # A new research week goes live as soon as it reaches main, not at the next cron tick.
+  push:
+    branches: [main]
+    paths: ['src/data/research.json']
   workflow_dispatch:
     inputs:
       force_publish:
@@ -115,7 +119,7 @@ jobs:
           SUPABASE_URL: ${{ steps.cfg.outputs.url }}
           SUPABASE_ANON_KEY: ${{ steps.cfg.outputs.anon }}
           BOARD_PUBLISH_SECRET: ${{ secrets.BOARD_PUBLISH_SECRET }}
-          FORCE_PUBLISH: ${{ github.event.inputs.force_publish }}
+          FORCE_PUBLISH: ${{ github.event_name == 'push' || github.event.inputs.force_publish }}
         run: |
           BOARD_PUBLISH_SECRET="$(printf '%s' "$BOARD_PUBLISH_SECRET" | tr -d '[:space:]')"
           export BOARD_PUBLISH_SECRET
