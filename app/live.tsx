@@ -12,8 +12,10 @@ import {
   useWindowDimensions,
   View,
 } from 'react-native';
+import { router } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Body, Card, H2, Label, Pill } from '@/components/ui';
+import { liveOdds } from '@/lib/liveOdds';
 import { useBoard } from '@/lib/store';
 import { supabase } from '@/lib/supabase';
 import {
@@ -48,12 +50,6 @@ async function getJson(url: string) {
 const board = (s: string) =>
   getJson(`${ESPN}${LEAGUES[s].espn}/scoreboard?limit=400${LEAGUES[s].extra}`);
 const summary = (s: string, id: string) => getJson(`${ESPN}${LEAGUES[s].espn}/summary?event=${id}`);
-async function odds(body: Any) {
-  const { data, error } = await supabase.functions.invoke('live-odds', { body });
-  if (error)
-    throw new Error((await error.context?.json?.().catch(() => null))?.error ?? error.message);
-  return data as Any;
-}
 
 /* ---------- pick log ---------- */
 const later = new Set<string>();
@@ -545,6 +541,7 @@ export default function LiveScreen() {
   return <Live />;
 }
 function Live() {
+  const oddsKey = useBoard().settings.oddsApiKey;
   const wide = useWindowDimensions().width >= 800;
   const [sport, setSport] = useState('nfl');
   const [book, setBook] = useState('fanduel');
@@ -604,7 +601,7 @@ function Live() {
       credits: number | null = null;
     if (g.state !== 'post')
       try {
-        const o = await odds({ action: 'odds', sport, live });
+        const o = await liveOdds({ action: 'odds', sport, live }, oddsKey);
         credits = o.credits;
         const hit = matchEvent(o.payload, g);
         if (!hit) note += 'The odds feed has no line up for this game right now.';
@@ -612,7 +609,7 @@ function Live() {
           books = normBooks(hit.ev, hit);
           if (props)
             try {
-              const p = await odds({ action: 'props', sport, live, event: hit.ev.id });
+              const p = await liveOdds({ action: 'props', sport, live, event: hit.ev.id }, oddsKey);
               credits = p.credits ?? credits;
               for (const b of normBooks(p.payload, hit)) {
                 const x = books.find((y) => y.key === b.key);
@@ -633,7 +630,7 @@ function Live() {
       if (!m.hist.length || m.hist[m.hist.length - 1][0] !== x) m.hist.push([x, an.marketHome]);
     }
     return { list, d: { g, books, an, note, credits, now, hist: m.hist.slice() } };
-  }, [sport, book, props, gid]);
+  }, [sport, book, props, gid, oddsKey]);
 
   useEffect(() => {
     if (!ready) return;
@@ -845,6 +842,11 @@ function Live() {
                       : 'No price beats fair odds by 2% right now. An empty board is a valid board.')}
               </Body>
             </Card>
+          )}
+          {/No odds key/.test(d.note) && (
+            <View style={[row, { marginBottom: space.md }]}>
+              <Chip on label="Add your odds key" onPress={() => router.push('/settings')} />
+            </View>
           )}
           <View style={[row, { gap: space.md }]}>
             {[...picks.fire.slice(0, 6), ...picks.hold.slice(0, 3)].map((b: Any) => (
