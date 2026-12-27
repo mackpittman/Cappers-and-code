@@ -256,6 +256,14 @@ export default function SettingsScreen() {
       */}
       {isAdmin && (
         <>
+          <H2>Edge Board</H2>
+          <Card accent="green">
+            <Body small muted>
+              Live games beside live prices, with the bets worth firing ranked. Operators only.
+            </Body>
+            <View style={{ height: space.sm }} />
+            {button('Open the Edge Board', () => router.push('/live'), true)}
+          </Card>
           <H2>Daily board</H2>
           <Card>
             <Label>Board URL</Label>
