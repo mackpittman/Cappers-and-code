@@ -6,6 +6,7 @@ import { openPortal, pushTest } from '@/lib/supabase';
 import { disablePush, enablePush, pushState, type PushState } from '@/lib/push';
 import { planLabel } from '@/lib/plans';
 import { LegalLinks } from '@/components/LegalLinks';
+import { SetPassword } from '@/components/SetPassword';
 import { SITE_URL } from '@/lib/site';
 import { Body, Card, H2, Label } from '@/components/ui';
 import { useBoard } from '@/lib/store';
@@ -214,7 +215,7 @@ export default function SettingsScreen() {
                 ? `Active · ${planLabel(entitlement.plan)}${entitlement.current_period_end ? ` · ${entitlement.cancel_at_period_end ? 'through' : 'renews'} ${new Date(entitlement.current_period_end).toLocaleDateString()}` : ''}`
                 : 'No active membership. Open the Edge tab to start one.'}
             </Body>
-            <View style={{ height: space.sm }} />
+            <SetPassword email={session.user.email} />
             {button('Sign out', async () => {
               await signOut();
               setMsg('Signed out.');
