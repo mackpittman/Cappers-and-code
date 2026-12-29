@@ -1,21 +1,21 @@
 {
  "season": 2026,
  "week": 16,
- "gradedAt": "2026-12-29T01:03:16.482Z",
- "finals": 9,
+ "gradedAt": "2026-12-29T13:56:44.141Z",
+ "finals": 10,
  "games": 10,
  "summary": {
   "all": {
-   "wins": 16,
-   "losses": 78,
+   "wins": 19,
+   "losses": 85,
    "pushes": 0,
-   "pending": 10
+   "pending": 0
   },
   "lockedIn": {
-   "wins": 3,
+   "wins": 4,
    "losses": 8,
    "pushes": 0,
-   "pending": 1
+   "pending": 0
   },
   "lean": {
    "wins": 1,
@@ -24,22 +24,22 @@
    "pending": 0
   },
   "top3": {
-   "wins": 9,
-   "losses": 18,
+   "wins": 10,
+   "losses": 20,
    "pushes": 0,
-   "pending": 3
+   "pending": 0
   },
   "td2": {
-   "wins": 0,
-   "losses": 27,
+   "wins": 1,
+   "losses": 29,
    "pushes": 0,
-   "pending": 3
+   "pending": 0
   },
   "value": {
    "wins": 3,
-   "losses": 24,
+   "losses": 27,
    "pushes": 0,
-   "pending": 3
+   "pending": 0
   },
   "prop": {
    "wins": 0,
@@ -58,32 +58,32 @@
     },
     {
      "band": "8-15%",
-     "n": 9,
-     "model": 0.111,
+     "n": 10,
+     "model": 0.108,
      "actual": 0,
      "wins": 0
     },
     {
      "band": "15-25%",
-     "n": 4,
-     "model": 0.213,
+     "n": 5,
+     "model": 0.212,
      "actual": 0,
      "wins": 0
     },
     {
      "band": "25-100%",
-     "n": 7,
-     "model": 0.297,
-     "actual": 0,
-     "wins": 0
+     "n": 8,
+     "model": 0.324,
+     "actual": 0.125,
+     "wins": 1
     }
    ],
    "top3": [
     {
      "band": "0-40%",
-     "n": 10,
-     "model": 0.352,
-     "actual": 0.2,
+     "n": 11,
+     "model": 0.354,
+     "actual": 0.182,
      "wins": 2
     },
     {
@@ -95,17 +95,17 @@
     },
     {
      "band": "50-60%",
-     "n": 8,
-     "model": 0.549,
-     "actual": 0.5,
+     "n": 9,
+     "model": 0.545,
+     "actual": 0.444,
      "wins": 4
     },
     {
      "band": "60-100%",
-     "n": 3,
-     "model": 0.609,
-     "actual": 0.667,
-     "wins": 2
+     "n": 4,
+     "model": 0.642,
+     "actual": 0.75,
+     "wins": 3
     }
    ]
   }
@@ -734,102 +734,102 @@
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "atd",
    "label": "Jahmyr Gibbs ATD -340",
-   "result": "pending",
    "conf": 4,
-   "bucket": "lockedIn"
+   "bucket": "lockedIn",
+   "result": "win"
   },
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "atd",
    "label": "Jahmyr Gibbs ATD",
-   "result": "pending",
    "est": 0.741,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "win"
   },
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "atd",
    "label": "Amon-Ra St. Brown ATD",
-   "result": "pending",
    "est": 0.51,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "atd",
    "label": "Cam Skattebo ATD",
-   "result": "pending",
    "est": 0.378,
-   "bucket": "top3"
+   "bucket": "top3",
+   "result": "loss"
   },
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "td2",
    "label": "Jahmyr Gibbs 2+ TD",
-   "result": "pending",
    "est": 0.5084428059409488,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "win"
   },
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "td2",
    "label": "Amon-Ra St. Brown 2+ TD",
-   "result": "pending",
    "est": 0.20859612142205491,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "td2",
    "label": "Cam Skattebo 2+ TD",
-   "result": "pending",
    "est": 0.08266495415688047,
-   "bucket": "td2"
+   "bucket": "td2",
+   "result": "loss"
   },
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "atd",
    "label": "Tyrone Tracy Jr. ATD",
-   "result": "pending",
    "est": 0.222,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "atd",
    "label": "Jared Goff ATD",
-   "result": "pending",
    "est": 0.097,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "nyg-det",
    "gameLabel": "NYG@DET",
-   "final": null,
+   "final": "NYG 10, DET 17",
    "type": "atd",
    "label": "Isiah Pacheco ATD",
-   "result": "pending",
    "est": 0.129,
-   "bucket": "value"
+   "bucket": "value",
+   "result": "loss"
   },
   {
    "game": "sf-kc",
